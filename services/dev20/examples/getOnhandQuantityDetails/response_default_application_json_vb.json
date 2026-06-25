@@ -1,0 +1,30 @@
+{
+    "items": [
+        {
+            "OrganizationCode": "001",
+            "OnhandQuantity": 14,
+            "ReservedQuantity": null,
+            "SubinventoryCode": "Stores",
+            "ItemNumber": "AS00106"
+        },
+        {
+            "OrganizationCode": "001",
+            "OnhandQuantity": 35,
+            "ReservedQuantity": null,
+            "SubinventoryCode": "Completed",
+            "ItemNumber": "AS00106"
+        }
+    ],
+    "count": 2,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/onhandQuantityDetails",
+            "name": "onhandQuantityDetails",
+            "kind": "collection"
+        }
+    ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Supply Plan Exceptions",
+  "description": "Supply / plan exceptions needing attention. View-only grid. Best-effort load from businessObjects/getall_SupplyExceptions (does not exist in this app yet); empty state shown when unavailable.",
+  "variables": {
+    "pageTitle": { "type": "string", "defaultValue": "Supply Plan Exceptions" },
+    "pageSubtitle": { "type": "string", "defaultValue": "Supply / plan exceptions needing attention" },
+
+    "exceptionsArray": { "type": "any[]", "defaultValue": [] },
+    "exceptionsAllArray": { "type": "any[]", "defaultValue": [] },
+    "exceptionsADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "data": "{{ $page.variables.exceptionsArray }}" }
+    },
+
+    "filterCriterion": { "type": "any" },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": { "url": "[[ $application.path + 'resources/data/supply-plan-exceptions-search-config.json' ]]" }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": { "$search": { "filters": {} } }
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": { "chains": [ { "chain": "vbEnterChain" } ] },
+    "goToParentChain": { "chains": [ { "chain": "goToParentChain" } ] },
+    "primaryActionChain": { "chains": [ { "chain": "primaryActionChain" } ] },
+    "filterCriterionChanged": { "chains": [ { "chain": "filterChain" } ] }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": { "path": "oj-sp/general-overview-page/loader" },
+      "oj-sp-smart-search": { "path": "oj-sp/smart-search/loader" },
+      "oj-table": { "path": "ojs/ojtable" },
+      "oj-bind-text": { "path": "ojs/ojknockout" },
+      "oj-bind-if": { "path": "ojs/ojknockout" }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "description": "Oracle Requisition smart search configuration (project + requisition scoped; read-only Fusion requisition lines from ORDS getPDSCPRViewOnlyForm)",
+  "options": { "keyword": "on" },
+  "filters": {
+    "ProjectNumberFilter": {
+      "type": "oj-sp/smart-search/default-filters/SelectSingleFilter",
+      "label": "Project Number",
+      "options": { "field": "projectNumber",
+        "optionsData": "[[ $search.filters.ProjectNumberFilter.options.optionsData ]]",
+        "optionsKeys": "[[ $search.filters.ProjectNumberFilter.options.optionsKeys ]]" },
+      "data": {}
+    },
+    "RequisitionNumberFilter": {
+      "type": "oj-sp/smart-search/default-filters/TextFilter",
+      "label": "Requisition Number",
+      "options": { "field": "requisitionNumber", "suggestionsProvider": "none" },
+      "data": {}
+    }
+  }
+}

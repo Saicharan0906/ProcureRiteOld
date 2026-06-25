@@ -1,0 +1,333 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Expedite Workbench — Redwood oj-sp-general-overview-page, structured like the Cost
+     Tracker / Procurement Execution pages. Smart search in the banner (Project Number +
+     Business Unit); pre-receipt expedite lines from ORDS getPDSCExpediteWorkbench,
+     project-scoped. Multi-row selection feeds the banner actions (Create Execution Project /
+     Hold / Release Hold). Export primary action -> placeholder toast. -->
+
+<oj-sp-general-overview-page
+  id="oj_exp_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.label="Export"
+  primary-action.display="on"
+  secondary-actions="[[ $variables.secondaryActions ]]"
+  on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  on-sp-secondary-action="[[ $listeners.secondaryActionChain ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by item, supplier, PO number, task...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- Toolbar: Enable Trace toggle (UI-only) + trace id display + Print. -->
+    <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+      style="gap:14px;padding:8px 16px 0 16px;flex-wrap:wrap;">
+      <oj-switch id="enableTraceSwitch" value="{{ $variables.enableTrace }}" label-hint="Enable Trace"
+        label-edge="inside" style="min-width:150px;"></oj-switch>
+      <span class="oj-typography-body-sm" style="color:#5a6b7b;"
+        :class.is-hidden="[[ !$variables.enableTrace ]]">
+        Trace: <oj-bind-text value="[[ ($application.variables && $application.variables.traceIdDisplay) || 'on' ]]"></oj-bind-text>
+      </span>
+      <oj-button chroming="borderless" on-oj-action="[[ $listeners.printPage ]]" title="Print">
+        <span slot="startIcon" class="oj-ux-ico-print"></span>Print
+      </oj-button>
+    </div>
+
+    <!-- KPI summary band (Oracle metrics strip). Hidden until a project is selected. -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.expediteLinesAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Distinct POs</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.expediteLinesAllArray, 'purchasing_document_number') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Suppliers</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.expediteLinesAllArray, 'supplier') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Open</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.openCount($variables.expediteLinesAllArray, 'line_status') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <oj-table
+      id="expediteLinesTable"
+      data="[[ $variables.expediteLinesADP ]]"
+      style="width:calc(100vw - 64px);height:calc(100vh - 300px);min-height:460px;"
+      horizontal-grid-visible="enabled"
+      vertical-grid-visible="disabled"
+      scroll-policy="loadMoreOnScroll"
+      scroll-policy-options.fetch-size="25"
+      selection-mode='{"row": "multiple", "column": "none"}'
+      selected.row="{{ $variables.selectedKeys }}"
+      columns='[[ $application.functions.fitColumns([
+        {"headerText": "Communication",        "template": "commTemplate",             "headerClassName": "list-header-label", "width": 185},
+        {"headerText": "Documents",            "template": "docsTemplate",             "headerClassName": "list-header-label", "width": 150},
+        {"headerText": "PO Activities",        "template": "poActTemplate",            "headerClassName": "list-header-label", "width": 180},
+        {"headerText": "Task Number",          "field": "task_number",                "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Task Name",            "field": "task_name",                   "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "PO Number",            "template": "poNumTemplate",            "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Execution Project Name","template": "execProjTemplate",        "headerClassName": "list-header-label", "width": 220},
+        {"headerText": "Status",               "template": "statusTemplate",           "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Item",                 "field": "item",                        "headerClassName": "list-header-label", "width": 130},
+        {"headerText": "Item Description",     "template": "itemDescTemplate",         "headerClassName": "list-header-label", "width": 250},
+        {"headerText": "Item Category",        "field": "item_category",               "headerClassName": "list-header-label", "width": 200},
+        {"headerText": "Quantity",             "field": "quantity",                    "headerClassName": "list-header-label", "width": 130},
+        {"headerText": "UOM",                  "field": "uom",                         "headerClassName": "list-header-label", "width": 130},
+        {"headerText": "Supplier",             "field": "supplier",                    "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Buyer",                "field": "buyer",                       "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Expenditure Type",     "field": "expenditure_type",            "headerClassName": "list-header-label", "width": 200}
+      ]) ]]'>
+
+      <template slot="itemDescTemplate" data-oj-as="cell">
+        <span class="oj-typography-body-md oj-typography-semi-bold">
+          <oj-bind-text value="[[ cell.row.item_desc ]]"></oj-bind-text>
+        </span>
+      </template>
+
+      <template slot="statusTemplate" data-oj-as="cell">
+        <span :class="[[ $functions.statusClass(cell.row.line_status) ]]">
+          <oj-bind-text value="[[ cell.row.line_status ]]"></oj-bind-text>
+        </span>
+      </template>
+
+      <template slot="commTemplate" data-oj-as="cell">
+        <oj-button class="oj-button-sm" chroming="borderless" display="icons" title="Communication History"
+          :data-row="[[ JSON.stringify(cell.row) ]]" on-oj-action="[[ $listeners.openComms ]]">
+          <span slot="startIcon" class="oj-ux-ico-email"></span>Communication
+        </oj-button>
+        <oj-bind-if test="[[ cell.row._commHas ]]">
+          <span class="pr-pill pr-pill-green" style="margin-left:4px;" title="Communications recorded">●</span>
+        </oj-bind-if>
+      </template>
+
+      <template slot="docsTemplate" data-oj-as="cell">
+        <oj-button class="oj-button-sm" chroming="borderless" display="icons" title="Documents"
+          :data-row="[[ JSON.stringify(cell.row) ]]" on-oj-action="[[ $listeners.openDocs ]]">
+          <span slot="startIcon" class="oj-ux-ico-attachment"></span>Documents
+        </oj-button>
+      </template>
+
+      <template slot="poNumTemplate" data-oj-as="cell">
+        <span style="cursor:pointer;color:#1a4f8a;text-decoration:underline;" title="Open PO Activities"
+          :data-row="[[ JSON.stringify(cell.row) ]]" on-click="[[ $listeners.openPoActivities ]]">
+          <oj-bind-text value="[[ cell.row.purchasing_document_number ]]"></oj-bind-text>
+        </span>
+      </template>
+
+      <template slot="poActTemplate" data-oj-as="cell">
+        <span style="cursor:pointer;color:#1a4f8a;text-decoration:underline;"
+          :data-row="[[ JSON.stringify(cell.row) ]]" on-click="[[ $listeners.openPoActivities ]]">View</span>
+        <oj-bind-if test="[[ cell.row._poActCount > 0 ]]">
+          <span class="pr-pill pr-pill-green" style="margin-left:6px;">
+            <oj-bind-text value="[[ cell.row._poActCount ]]"></oj-bind-text>
+          </span>
+        </oj-bind-if>
+      </template>
+
+      <template slot="execProjTemplate" data-oj-as="cell">
+        <span style="cursor:pointer;color:#1a4f8a;text-decoration:underline;" :title="[[ cell.row.execution_project_name ]]"
+          :data-row="[[ JSON.stringify(cell.row) ]]" on-click="[[ $listeners.openExecProject ]]">
+          <oj-bind-text value="[[ cell.row.execution_project_name ]]"></oj-bind-text>
+        </span>
+      </template>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">
+            <oj-bind-text value="[[ $variables.planHeader.projectNumber ? 'No expedite lines for this project (or your Business Unit access).' : 'Select a Project Number to load its expedite lines.' ]]"></oj-bind-text>
+          </div>
+        </div>
+      </template>
+
+    </oj-table>
+
+  </div>
+  </div>
+
+  <!-- ═══ Communication History — Redwood side drawer. Opened from the row "Communication"
+       button. Read-only log from ORDS getPDSCCommunicationLog (P_EXPEDITE_WORKBENCH_ID). ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.commsDrawerOpen }}" style="width: min(1100px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">Communication History</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closeComms ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <oj-table
+          id="commsTable"
+          data="[[ $variables.commsADP ]]"
+          style="width:100%;"
+          horizontal-grid-visible="enabled"
+          vertical-grid-visible="disabled"
+          columns='[[ $application.functions.fitColumns([
+            {"headerText": "Subject",        "field": "subject",               "headerClassName": "list-header-label", "width": 200},
+            {"headerText": "Status",         "field": "communication_method",  "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "From",           "field": "created_by",            "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "From Company",   "field": "from_company",          "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "To",             "field": "email_to",              "headerClassName": "list-header-label", "width": 200},
+            {"headerText": "Date",           "field": "creation_date",         "headerClassName": "list-header-label", "width": 160}
+          ]) ]]'>
+          <template slot="noData">
+            <div style="padding:20px;text-align:center;color:#5a6b7b;">No communication log for this line.</div>
+          </template>
+        </oj-table>
+
+        <!-- Add Note: posts a Notes-type communication entry for this line. -->
+        <div style="margin-top:18px;padding-top:14px;border-top:1px solid #e5e7eb;">
+          <div class="oj-typography-body-md oj-typography-semi-bold" style="margin-bottom:8px;">Add Note</div>
+          <oj-text-area id="commNoteInput" value="{{ $variables.commNote }}"
+            placeholder="Type a note for this expedite line…" rows="3" style="width:100%;"></oj-text-area>
+          <div class="oj-flex oj-sm-justify-content-flex-end" style="margin-top:8px;">
+            <oj-button chroming="callToAction" on-oj-action="[[ $listeners.addCommNote ]]">
+              <span slot="startIcon" class="oj-ux-ico-plus"></span>Add Note
+            </oj-button>
+          </div>
+        </div>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closeComms ]]">Close</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- ═══ PO Activities — Redwood side drawer. Opened from the row "View" link. Read-only
+       activities from ORDS getPDSCPOAdditonalDetails (p_expedite_workbench_id). ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.poActDrawerOpen }}" style="width: min(1100px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">PO Activities</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closePoActivities ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <oj-table
+          id="poActTable"
+          data="[[ $variables.poActADP ]]"
+          style="width:100%;"
+          horizontal-grid-visible="enabled"
+          vertical-grid-visible="disabled"
+          columns='[[ $application.functions.fitColumns([
+            {"headerText": "Activity",          "field": "ACTION_DETAILS",   "headerClassName": "list-header-label", "width": 200},
+            {"headerText": "Assignee",          "field": "ASSIGNEE",         "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "Planned Date",      "field": "PLANNED_DATE",     "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "Status",            "field": "STATUS",           "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "Outcome / Remarks", "field": "OUTCOME_REMARKS",  "headerClassName": "list-header-label", "width": 220},
+            {"headerText": "Actual Date",       "field": "ACTUAL_DATE",      "headerClassName": "list-header-label", "width": 160}
+          ]) ]]'>
+          <template slot="noData">
+            <div style="padding:20px;text-align:center;color:#5a6b7b;">No PO activities for this line.</div>
+          </template>
+        </oj-table>
+
+        <!-- Add Activity: posts a new PO additional-details row for this line. -->
+        <div style="margin-top:18px;padding-top:14px;border-top:1px solid #e5e7eb;">
+          <div class="oj-typography-body-md oj-typography-semi-bold" style="margin-bottom:10px;">Add Activity</div>
+          <div class="oj-flex oj-sm-flex-wrap-wrap" style="gap:12px;">
+            <oj-input-text id="actActivity" class="oj-flex-item" style="flex:1 1 240px;"
+              label-hint="Activity" value="{{ $variables.poActForm.ACTION_DETAILS }}"></oj-input-text>
+            <oj-input-text id="actAssignee" class="oj-flex-item" style="flex:1 1 180px;"
+              label-hint="Assignee" value="{{ $variables.poActForm.ASSIGNEE }}"></oj-input-text>
+            <oj-input-date id="actPlanned" class="oj-flex-item" style="flex:1 1 180px;"
+              label-hint="Planned Date" value="{{ $variables.poActForm.PLANNED_DATE }}"></oj-input-date>
+            <oj-input-text id="actStatus" class="oj-flex-item" style="flex:1 1 160px;"
+              label-hint="Status" value="{{ $variables.poActForm.STATUS }}"></oj-input-text>
+            <oj-input-date id="actActual" class="oj-flex-item" style="flex:1 1 180px;"
+              label-hint="Actual Date" value="{{ $variables.poActForm.ACTUAL_DATE }}"></oj-input-date>
+            <oj-input-text id="actRemarks" class="oj-flex-item" style="flex:2 1 280px;"
+              label-hint="Outcome / Remarks" value="{{ $variables.poActForm.OUTCOME_REMARKS }}"></oj-input-text>
+          </div>
+          <div class="oj-flex oj-sm-justify-content-flex-end" style="margin-top:10px;">
+            <oj-button chroming="callToAction" on-oj-action="[[ $listeners.savePoActivity ]]">
+              <span slot="startIcon" class="oj-ux-ico-save"></span>Save Activity
+            </oj-button>
+          </div>
+        </div>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closePoActivities ]]">Close</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- ═══ Documents — Redwood side drawer. Opened from the row "Documents" button. Read-only
+       document list from ORDS getPDSCExpediteDocuments (expedite_workbench_id). ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.docsDrawerOpen }}" style="width: min(860px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">Documents</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closeDocs ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <oj-table
+          id="docsTable"
+          data="[[ $variables.docsADP ]]"
+          style="width:100%;"
+          horizontal-grid-visible="enabled"
+          vertical-grid-visible="disabled"
+          columns='[[ $application.functions.fitColumns([
+            {"headerText": "Document Name", "field": "document_name", "headerClassName": "list-header-label", "width": 300},
+            {"headerText": "Category",      "field": "category",      "headerClassName": "list-header-label", "width": 200},
+            {"headerText": "Type",          "field": "file_type",     "headerClassName": "list-header-label", "width": 160},
+            {"headerText": "Download",      "template": "downloadTemplate", "headerClassName": "list-header-label", "width": 130}
+          ]) ]]'>
+          <template slot="downloadTemplate" data-oj-as="cell">
+            <oj-bind-if test="[[ $functions.hasDownload(cell.row) ]]">
+              <span style="cursor:pointer;color:#1a4f8a;text-decoration:underline;" title="Download document"
+                on-click="[[ function() { $functions.downloadDoc(cell.row); } ]]">
+                <span class="oj-ux-ico-download" style="margin-right:4px;"></span>Download
+              </span>
+            </oj-bind-if>
+            <oj-bind-if test="[[ !$functions.hasDownload(cell.row) ]]">
+              <span style="color:#9aa6b2;"><oj-bind-text value="[[ cell.row.document_name ]]"></oj-bind-text></span>
+            </oj-bind-if>
+          </template>
+          <template slot="noData">
+            <div style="padding:20px;text-align:center;color:#5a6b7b;">No documents for this line.</div>
+          </template>
+        </oj-table>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closeDocs ]]">Close</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+</oj-sp-general-overview-page>

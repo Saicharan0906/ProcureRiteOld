@@ -1,0 +1,148 @@
+-- module=PDSC template=pdsc_egp_items method=POST source_type=plsql/block items_per_page=0
+-- captured 20260625T101939Z
+
+DECLARE
+    v_count NUMBER;
+BEGIN
+
+    SELECT COUNT(*)
+    INTO v_count
+    FROM rite_pdsc_egp_items
+    WHERE INVENTORY_ITEM_ID = :INVENTORY_ITEM_ID
+    AND ORGANIZATION_ID = :ORGANIZATION_ID
+    AND ITEM_NUMBER =:ITEM_NUMBER;
+
+    IF v_count > 0 THEN
+
+        UPDATE rite_pdsc_egp_items
+        SET
+            ITEM_NUMBER = :ITEM_NUMBER,
+            PURCHASING_ITEM_FLAG = :PURCHASING_ITEM_FLAG,
+            SHIPPABLE_ITEM_FLAG = :SHIPPABLE_ITEM_FLAG,
+            CUSTOMER_ORDER_FLAG = :CUSTOMER_ORDER_FLAG,
+            INVENTORY_ITEM_FLAG = :INVENTORY_ITEM_FLAG,
+            PURCHASING_ENABLED_FLAG = :PURCHASING_ENABLED_FLAG,
+            CUSTOMER_ORDER_ENABLED_FLAG = :CUSTOMER_ORDER_ENABLED_FLAG,
+            SO_TRANSACTIONS_FLAG = :SO_TRANSACTIONS_FLAG,
+            STOCK_ENABLED_FLAG = :STOCK_ENABLED_FLAG,
+            INVENTORY_ITEM_STATUS_CODE = :INVENTORY_ITEM_STATUS_CODE,
+            INVENTORY_PLANNING_CODE = :INVENTORY_PLANNING_CODE,
+            PLANNING_MAKE_BUY_CODE = :PLANNING_MAKE_BUY_CODE,
+            DESCRIPTION = :DESCRIPTION,
+            ATTRIBUTE1 = :ATTRIBUTE1,
+            ATTRIBUTE2 = :ATTRIBUTE2,
+            ATTRIBUTE3 = :ATTRIBUTE3,
+            ATTRIBUTE4 = :ATTRIBUTE4,
+            ATTRIBUTE5 = :ATTRIBUTE5,
+            ATTRIBUTE6 = :ATTRIBUTE6,
+            ATTRIBUTE7 = :ATTRIBUTE7,
+            ATTRIBUTE8 = :ATTRIBUTE8,
+            ATTRIBUTE9 = :ATTRIBUTE9,
+            ATTRIBUTE10 = :ATTRIBUTE10,
+            ATTRIBUTE11 = :ATTRIBUTE11,
+            ATTRIBUTE12 = :ATTRIBUTE12,
+            ATTRIBUTE13 = :ATTRIBUTE13,
+            ATTRIBUTE14 = :ATTRIBUTE14,
+            ATTRIBUTE15 = :ATTRIBUTE15,
+            LAST_UPDATE_DATE = :LAST_UPDATE_DATE,
+            LAST_UPDATED_BY = :LAST_UPDATED_BY,
+            LAST_UPDATE_LOGIN = :LAST_UPDATE_LOGIN,
+            FULL_LEAD_TIME = :FULL_LEAD_TIME,
+            POSTPROCESSING_LEAD_TIME = :POSTPROCESSING_LEAD_TIME,
+            PREPROCESSING_LEAD_TIME = :PREPROCESSING_LEAD_TIME,
+            VARIABLE_LEAD_TIME = :VARIABLE_LEAD_TIME
+        WHERE
+            INVENTORY_ITEM_ID = :INVENTORY_ITEM_ID
+        AND ORGANIZATION_ID = :ORGANIZATION_ID
+        AND ITEM_NUMBER = :ITEM_NUMBER;
+
+    ELSE
+
+        INSERT INTO rite_pdsc_egp_items
+        (
+            ITEM_NUMBER,
+            INVENTORY_ITEM_ID,
+            ORGANIZATION_ID,
+            PURCHASING_ITEM_FLAG,
+            SHIPPABLE_ITEM_FLAG,
+            CUSTOMER_ORDER_FLAG,
+            INVENTORY_ITEM_FLAG,
+            PURCHASING_ENABLED_FLAG,
+            CUSTOMER_ORDER_ENABLED_FLAG,
+            SO_TRANSACTIONS_FLAG,
+            STOCK_ENABLED_FLAG,
+            INVENTORY_ITEM_STATUS_CODE,
+            INVENTORY_PLANNING_CODE,
+            PLANNING_MAKE_BUY_CODE,
+            DESCRIPTION,
+            ATTRIBUTE1,
+            ATTRIBUTE2,
+            ATTRIBUTE3,
+            ATTRIBUTE4,
+            ATTRIBUTE5,
+            ATTRIBUTE6,
+            ATTRIBUTE7,
+            ATTRIBUTE8,
+            ATTRIBUTE9,
+            ATTRIBUTE10,
+            ATTRIBUTE11,
+            ATTRIBUTE12,
+            ATTRIBUTE13,
+            ATTRIBUTE14,
+            ATTRIBUTE15,
+            CREATION_DATE,
+            LAST_UPDATE_DATE,
+            LAST_UPDATED_BY,
+            CREATED_BY,
+            LAST_UPDATE_LOGIN,
+            FULL_LEAD_TIME,
+            POSTPROCESSING_LEAD_TIME,
+            PREPROCESSING_LEAD_TIME,
+            VARIABLE_LEAD_TIME
+        )
+        VALUES
+        (
+            :ITEM_NUMBER,
+            :INVENTORY_ITEM_ID,
+            :ORGANIZATION_ID,
+            :PURCHASING_ITEM_FLAG,
+            :SHIPPABLE_ITEM_FLAG,
+            :CUSTOMER_ORDER_FLAG,
+            :INVENTORY_ITEM_FLAG,
+            :PURCHASING_ENABLED_FLAG,
+            :CUSTOMER_ORDER_ENABLED_FLAG,
+            :SO_TRANSACTIONS_FLAG,
+            :STOCK_ENABLED_FLAG,
+            :INVENTORY_ITEM_STATUS_CODE,
+            :INVENTORY_PLANNING_CODE,
+            :PLANNING_MAKE_BUY_CODE,
+            :DESCRIPTION,
+            :ATTRIBUTE1,
+            :ATTRIBUTE2,
+            :ATTRIBUTE3,
+            :ATTRIBUTE4,
+            :ATTRIBUTE5,
+            :ATTRIBUTE6,
+            :ATTRIBUTE7,
+            :ATTRIBUTE8,
+            :ATTRIBUTE9,
+            :ATTRIBUTE10,
+            :ATTRIBUTE11,
+            :ATTRIBUTE12,
+            :ATTRIBUTE13,
+            :ATTRIBUTE14,
+            :ATTRIBUTE15,
+            :CREATION_DATE,
+            :LAST_UPDATE_DATE,
+            :LAST_UPDATED_BY,
+            :CREATED_BY,
+            :LAST_UPDATE_LOGIN,
+            :FULL_LEAD_TIME,
+            :POSTPROCESSING_LEAD_TIME,
+            :PREPROCESSING_LEAD_TIME,
+            :VARIABLE_LEAD_TIME
+        );
+
+    END IF;
+
+END;

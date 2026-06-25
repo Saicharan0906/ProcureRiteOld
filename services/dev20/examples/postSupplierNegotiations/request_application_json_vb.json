@@ -1,0 +1,48 @@
+{
+    "NegotiationType": "Auction", 
+    "NegotiationTitle": "Office Supplies Procurement", 
+    // "ProcurementBUId": 300000046987012,
+    "ProcurementBU": "US1 Business Unit",    
+    "CloseDate": "2027-02-15T17:00:00+00:00",
+    //  "AwardByDate": "2025-02-27",
+     "OpenDate":"2026-02-27",
+    "CurrencyCode": "USD",
+    //   "BuyerId": 300001690698681,
+   "Buyer" : "Developer, Rite", 
+    "NegotiationStyleId" : 1, 
+    "PricePrecision" : 2,  
+    "NegotiationLayoutName" : "Negotiation Layout",  
+    "ResponseLayoutName" : "Response Layout",  
+    "ResponseVisibilityCode" : "SEALED_BIDDING", 
+    "RankingMethod" : "Price only",  
+    "Outcome" : "Purchase Order",   
+    "ContractTermsLayout" : "ContractTermsProcurement",
+    "lines": [
+        {
+            "SequenceNumber": 1,
+            "GroupType": "Lot",
+            "LineType": "Goods",
+            //  "ShipToLocationId": 300000047013150,
+            "ShipToLocation": "Headquarters",
+            "LineDescription": "Ergonomic Desks",
+            "CategoryName": "205.53 Desktops",
+            // "CategoryId": 300000076308554,
+            "Quantity": 50,
+            "UOM": "Ea"
+           
+        }        
+    ],
+    "suppliers": [
+        {
+            "Supplier": "FEC"
+         // "SupplierId": 300001690766427,
+         // "SupplierContact": "FEC, John" 
+        //  "SupplierContactId": 300001690766433,  
+       //   "SupplierSite": "FEC NY",
+        //  "SupplierSiteId": 5058,
+          //"SupplierNumber": 300001690766429
+           
+           
+        }        
+    ]    
+}

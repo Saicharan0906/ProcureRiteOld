@@ -1,0 +1,1000 @@
+{
+    "items": [
+        {
+            "ExpenditureTypeId": 300000092852105,
+            "ExpenditureTypeName": "Intercompany Charge"
+        },
+        {
+            "ExpenditureTypeId": 300000101276152,
+            "ExpenditureTypeName": "Faculty Salaries"
+        },
+        {
+            "ExpenditureTypeId": 300000101276156,
+            "ExpenditureTypeName": "Staff Salaries"
+        },
+        {
+            "ExpenditureTypeId": 300000101276160,
+            "ExpenditureTypeName": "Graduate Students"
+        },
+        {
+            "ExpenditureTypeId": 300000047429450,
+            "ExpenditureTypeName": "Administrative"
+        },
+        {
+            "ExpenditureTypeId": 300000047429455,
+            "ExpenditureTypeName": "Administrative Costs"
+        },
+        {
+            "ExpenditureTypeId": 300000047429459,
+            "ExpenditureTypeName": "Airfare"
+        },
+        {
+            "ExpenditureTypeId": 300000047429465,
+            "ExpenditureTypeName": "Computers"
+        },
+        {
+            "ExpenditureTypeId": 300000047429469,
+            "ExpenditureTypeName": "Contract Services"
+        },
+        {
+            "ExpenditureTypeId": 300000047429474,
+            "ExpenditureTypeName": "Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000047429478,
+            "ExpenditureTypeName": "Fee"
+        },
+        {
+            "ExpenditureTypeId": 300000047429482,
+            "ExpenditureTypeName": "Fringe"
+        },
+        {
+            "ExpenditureTypeId": 300000047429486,
+            "ExpenditureTypeName": "Hardware"
+        },
+        {
+            "ExpenditureTypeId": 300000047429491,
+            "ExpenditureTypeName": "Hotel"
+        },
+        {
+            "ExpenditureTypeId": 300000047429509,
+            "ExpenditureTypeName": "Material"
+        },
+        {
+            "ExpenditureTypeId": 300000047429515,
+            "ExpenditureTypeName": "Material Handling"
+        },
+        {
+            "ExpenditureTypeId": 300000047429519,
+            "ExpenditureTypeName": "Meals"
+        },
+        {
+            "ExpenditureTypeId": 300000047429525,
+            "ExpenditureTypeName": "Miscellaneous"
+        },
+        {
+            "ExpenditureTypeId": 300000047429530,
+            "ExpenditureTypeName": "Miscellaneous Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000047429535,
+            "ExpenditureTypeName": "Overhead"
+        },
+        {
+            "ExpenditureTypeId": 300000047429539,
+            "ExpenditureTypeName": "Proceeds from Sale"
+        },
+        {
+            "ExpenditureTypeId": 300000047429543,
+            "ExpenditureTypeName": "Professional"
+        },
+        {
+            "ExpenditureTypeId": 300000047429548,
+            "ExpenditureTypeName": "Purchased Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000047429553,
+            "ExpenditureTypeName": "Software"
+        },
+        {
+            "ExpenditureTypeId": 300000047429558,
+            "ExpenditureTypeName": "Supplies"
+        },
+        {
+            "ExpenditureTypeId": 300000101276164,
+            "ExpenditureTypeName": "Architects Fees"
+        },
+        {
+            "ExpenditureTypeId": 300000101276168,
+            "ExpenditureTypeName": "Surveyors Fees"
+        },
+        {
+            "ExpenditureTypeId": 300000047429498,
+            "ExpenditureTypeName": "Interest"
+        },
+        {
+            "ExpenditureTypeId": 300000101276172,
+            "ExpenditureTypeName": "Solicitors Fees"
+        },
+        {
+            "ExpenditureTypeId": 300000101276176,
+            "ExpenditureTypeName": "Professional Services"
+        },
+        {
+            "ExpenditureTypeId": 300000101276180,
+            "ExpenditureTypeName": "Subcontract 1"
+        },
+        {
+            "ExpenditureTypeId": 300000101276184,
+            "ExpenditureTypeName": "Subcontract 2"
+        },
+        {
+            "ExpenditureTypeId": 300000101276188,
+            "ExpenditureTypeName": "Construction"
+        },
+        {
+            "ExpenditureTypeId": 300000101276200,
+            "ExpenditureTypeName": "Computer Supplies"
+        },
+        {
+            "ExpenditureTypeId": 300000101276204,
+            "ExpenditureTypeName": "Minor Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000101276208,
+            "ExpenditureTypeName": "Electrical Works"
+        },
+        {
+            "ExpenditureTypeId": 300000101276220,
+            "ExpenditureTypeName": "Roofing Works"
+        },
+        {
+            "ExpenditureTypeId": 300000101276224,
+            "ExpenditureTypeName": "Office Furniture"
+        },
+        {
+            "ExpenditureTypeId": 300000101276228,
+            "ExpenditureTypeName": "Computer Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000101276246,
+            "ExpenditureTypeName": "Project Administration"
+        },
+        {
+            "ExpenditureTypeId": 300000101276250,
+            "ExpenditureTypeName": "Project Management"
+        },
+        {
+            "ExpenditureTypeId": 300000101276232,
+            "ExpenditureTypeName": "Communication Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000101276236,
+            "ExpenditureTypeName": "Taxi"
+        },
+        {
+            "ExpenditureTypeId": 300000101276241,
+            "ExpenditureTypeName": "Foreign Travel"
+        },
+        {
+            "ExpenditureTypeId": 300000101276212,
+            "ExpenditureTypeName": "Building Works"
+        },
+        {
+            "ExpenditureTypeId": 300000101276216,
+            "ExpenditureTypeName": "Landscaping"
+        },
+        {
+            "ExpenditureTypeId": 300000101276192,
+            "ExpenditureTypeName": "Lab Supplies"
+        },
+        {
+            "ExpenditureTypeId": 300000101276196,
+            "ExpenditureTypeName": "Chemicals and Gasses"
+        },
+        {
+            "ExpenditureTypeId": 300000101276254,
+            "ExpenditureTypeName": "Books and Publications"
+        },
+        {
+            "ExpenditureTypeId": 300000101276258,
+            "ExpenditureTypeName": "Printing and Publishing"
+        },
+        {
+            "ExpenditureTypeId": 300000101276262,
+            "ExpenditureTypeName": "Other Expenses"
+        },
+        {
+            "ExpenditureTypeId": 300000101276266,
+            "ExpenditureTypeName": "Telecommunications"
+        },
+        {
+            "ExpenditureTypeId": 300000106198392,
+            "ExpenditureTypeName": "Major Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000101410247,
+            "ExpenditureTypeName": "Student Wages"
+        },
+        {
+            "ExpenditureTypeId": 300000101410251,
+            "ExpenditureTypeName": "Other Pay"
+        },
+        {
+            "ExpenditureTypeId": 300000146405089,
+            "ExpenditureTypeName": "Medical Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000158273942,
+            "ExpenditureTypeName": "Fixtures"
+        },
+        {
+            "ExpenditureTypeId": 300000163903710,
+            "ExpenditureTypeName": "Participant Payments"
+        },
+        {
+            "ExpenditureTypeId": 300000146405300,
+            "ExpenditureTypeName": "Contingencies"
+        },
+        {
+            "ExpenditureTypeId": 300000110623109,
+            "ExpenditureTypeName": "F&A"
+        },
+        {
+            "ExpenditureTypeId": 300000110990105,
+            "ExpenditureTypeName": "Allocation"
+        },
+        {
+            "ExpenditureTypeId": 300000146405303,
+            "ExpenditureTypeName": "Permits"
+        },
+        {
+            "ExpenditureTypeId": 300000158409569,
+            "ExpenditureTypeName": "Contractor Fees"
+        },
+        {
+            "ExpenditureTypeId": 300000158273936,
+            "ExpenditureTypeName": "Furniture"
+        },
+        {
+            "ExpenditureTypeId": 300000194985647,
+            "ExpenditureTypeName": "Retainage"
+        },
+        {
+            "ExpenditureTypeId": 300000194985653,
+            "ExpenditureTypeName": "Payroll"
+        },
+        {
+            "ExpenditureTypeId": 300000195964648,
+            "ExpenditureTypeName": "Heavy Equipment.Stringing Truck"
+        },
+        {
+            "ExpenditureTypeId": 300000195964654,
+            "ExpenditureTypeName": "Heavy Equipment.Excavator"
+        },
+        {
+            "ExpenditureTypeId": 300000195964663,
+            "ExpenditureTypeName": "Heavy Equipment.Crane"
+        },
+        {
+            "ExpenditureTypeId": 300000195964688,
+            "ExpenditureTypeName": "Air Compressor"
+        },
+        {
+            "ExpenditureTypeId": 300000195964699,
+            "ExpenditureTypeName": "Casing Pipe"
+        },
+        {
+            "ExpenditureTypeId": 300000195964704,
+            "ExpenditureTypeName": "Valves"
+        },
+        {
+            "ExpenditureTypeId": 300000195964722,
+            "ExpenditureTypeName": "Welding Supplies"
+        },
+        {
+            "ExpenditureTypeId": 300000195964728,
+            "ExpenditureTypeName": "Electrical Supplies"
+        },
+        {
+            "ExpenditureTypeId": 300000195964693,
+            "ExpenditureTypeName": "HVAC"
+        },
+        {
+            "ExpenditureTypeId": 300000195964710,
+            "ExpenditureTypeName": "Pipe Fittings"
+        },
+        {
+            "ExpenditureTypeId": 300000195964669,
+            "ExpenditureTypeName": "Heavy Equipment.Forklift"
+        },
+        {
+            "ExpenditureTypeId": 300000195964716,
+            "ExpenditureTypeName": "Bulk Materials"
+        },
+        {
+            "ExpenditureTypeId": 300000195964676,
+            "ExpenditureTypeName": "Heavy Equipment.Road Grader"
+        },
+        {
+            "ExpenditureTypeId": 300000195964682,
+            "ExpenditureTypeName": "Generator"
+        },
+        {
+            "ExpenditureTypeId": 300000202450220,
+            "ExpenditureTypeName": "Supply Chain Resources"
+        },
+        {
+            "ExpenditureTypeId": 300000224897786,
+            "ExpenditureTypeName": "Rent"
+        },
+        {
+            "ExpenditureTypeId": 300000224897789,
+            "ExpenditureTypeName": "Rent Allocation"
+        },
+        {
+            "ExpenditureTypeId": 300000251791395,
+            "ExpenditureTypeName": "PPM Airfare"
+        },
+        {
+            "ExpenditureTypeId": 300000202450196,
+            "ExpenditureTypeName": "Supply Chain Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000202450204,
+            "ExpenditureTypeName": "Supply Chain Overhead"
+        },
+        {
+            "ExpenditureTypeId": 300000266780987,
+            "ExpenditureTypeName": "Employee Gifts"
+        },
+        {
+            "ExpenditureTypeId": 300000266780997,
+            "ExpenditureTypeName": "Entertainment Gifts"
+        },
+        {
+            "ExpenditureTypeId": 300000251791405,
+            "ExpenditureTypeName": "PPM Misc"
+        },
+        {
+            "ExpenditureTypeId": 300000251791410,
+            "ExpenditureTypeName": "PPM-Professional"
+        },
+        {
+            "ExpenditureTypeId": 300000251791416,
+            "ExpenditureTypeName": "PPM Overtime"
+        },
+        {
+            "ExpenditureTypeId": 300000266780992,
+            "ExpenditureTypeName": "Entertainment"
+        },
+        {
+            "ExpenditureTypeId": 300000271944036,
+            "ExpenditureTypeName": "DPW Airfare"
+        },
+        {
+            "ExpenditureTypeId": 300000266781007,
+            "ExpenditureTypeName": "Equipment Hire"
+        },
+        {
+            "ExpenditureTypeId": 300000269989326,
+            "ExpenditureTypeName": "Depreciation On Computer-Laptop-Desktop PC"
+        },
+        {
+            "ExpenditureTypeId": 300000251791424,
+            "ExpenditureTypeName": "PPM Non-Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000266781002,
+            "ExpenditureTypeName": "Equipment Maintenance"
+        },
+        {
+            "ExpenditureTypeId": 300000251791400,
+            "ExpenditureTypeName": "PPM Cab Exps"
+        },
+        {
+            "ExpenditureTypeId": 300000251791413,
+            "ExpenditureTypeName": "PPM-Contractors"
+        },
+        {
+            "ExpenditureTypeId": 300000253109618,
+            "ExpenditureTypeName": "PPM Burden"
+        },
+        {
+            "ExpenditureTypeId": 300000287507646,
+            "ExpenditureTypeName": "INTELLI_TRAVEL"
+        },
+        {
+            "ExpenditureTypeId": 300000299199025,
+            "ExpenditureTypeName": "PAVAN CO LABOUR INTERNAL"
+        },
+        {
+            "ExpenditureTypeId": 300000287507659,
+            "ExpenditureTypeName": "INTELLI_NON_LABOUR"
+        },
+        {
+            "ExpenditureTypeId": 300000299199020,
+            "ExpenditureTypeName": "PAVAN CO MISCELLANEOUS"
+        },
+        {
+            "ExpenditureTypeId": 300000287507666,
+            "ExpenditureTypeName": "INTELLI_NON_LABOUR_2"
+        },
+        {
+            "ExpenditureTypeId": 300000299199028,
+            "ExpenditureTypeName": "PAVAN CO LABOUR EXTERNAL"
+        },
+        {
+            "ExpenditureTypeId": 300000287507649,
+            "ExpenditureTypeName": "INTELLI_LABOUR"
+        },
+        {
+            "ExpenditureTypeId": 300000297457887,
+            "ExpenditureTypeName": "ASL Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000297457890,
+            "ExpenditureTypeName": "ASL Misc"
+        },
+        {
+            "ExpenditureTypeId": 300000271944041,
+            "ExpenditureTypeName": "DPW Depreciation"
+        },
+        {
+            "ExpenditureTypeId": 300000297457895,
+            "ExpenditureTypeName": "ASL Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300000297457901,
+            "ExpenditureTypeName": "ASL Travel"
+        },
+        {
+            "ExpenditureTypeId": 300000297457915,
+            "ExpenditureTypeName": "ASL Non Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000299199008,
+            "ExpenditureTypeName": "PAVAN CO AIRFARE"
+        },
+        {
+            "ExpenditureTypeId": 300000299199015,
+            "ExpenditureTypeName": "PAVAN CO CABS EXPENSES"
+        },
+        {
+            "ExpenditureTypeId": 300000304086765,
+            "ExpenditureTypeName": "OAK_BURDEN"
+        },
+        {
+            "ExpenditureTypeId": 300000356932468,
+            "ExpenditureTypeName": "Rite Cab Expense"
+        },
+        {
+            "ExpenditureTypeId": 300000366848680,
+            "ExpenditureTypeName": "Rite Contractor"
+        },
+        {
+            "ExpenditureTypeId": 300000302543642,
+            "ExpenditureTypeName": "OAK_CONTRACTORS"
+        },
+        {
+            "ExpenditureTypeId": 300000302543645,
+            "ExpenditureTypeName": "OAK_OVERTIME"
+        },
+        {
+            "ExpenditureTypeId": 300000299199040,
+            "ExpenditureTypeName": "USAGES"
+        },
+        {
+            "ExpenditureTypeId": 300000302543624,
+            "ExpenditureTypeName": "OAK_ADMINISTRATIVE"
+        },
+        {
+            "ExpenditureTypeId": 300000302543625,
+            "ExpenditureTypeName": "OAK_AIRFEE"
+        },
+        {
+            "ExpenditureTypeId": 300000299199031,
+            "ExpenditureTypeName": "PAVAN CO OVERTIME"
+        },
+        {
+            "ExpenditureTypeId": 300000299199034,
+            "ExpenditureTypeName": "PAVAN CO MATERIAL"
+        },
+        {
+            "ExpenditureTypeId": 300000366848664,
+            "ExpenditureTypeName": "Rite Airfare"
+        },
+        {
+            "ExpenditureTypeId": 300000366848669,
+            "ExpenditureTypeName": "Rite Misc"
+        },
+        {
+            "ExpenditureTypeId": 300000299199037,
+            "ExpenditureTypeName": "PAVAN CO BURDEN"
+        },
+        {
+            "ExpenditureTypeId": 300000300243298,
+            "ExpenditureTypeName": "PAVAN CO USAGES"
+        },
+        {
+            "ExpenditureTypeId": 300000302543634,
+            "ExpenditureTypeName": "OAK_MISC"
+        },
+        {
+            "ExpenditureTypeId": 300000302543635,
+            "ExpenditureTypeName": "OAK_PROFESS_CHARGES"
+        },
+        {
+            "ExpenditureTypeId": 300000302543654,
+            "ExpenditureTypeName": "OAK_NON_LABOUR"
+        },
+        {
+            "ExpenditureTypeId": 300000304129976,
+            "ExpenditureTypeName": "PPPM Airfare"
+        },
+        {
+            "ExpenditureTypeId": 300000377529686,
+            "ExpenditureTypeName": "Rite Nonlabour"
+        },
+        {
+            "ExpenditureTypeId": 300001495228230,
+            "ExpenditureTypeName": "Retention Labor"
+        },
+        {
+            "ExpenditureTypeId": 300000399475991,
+            "ExpenditureTypeName": "Volks Labor Contractor"
+        },
+        {
+            "ExpenditureTypeId": 300000689989109,
+            "ExpenditureTypeName": "ASL Equipment123"
+        },
+        {
+            "ExpenditureTypeId": 300001514994463,
+            "ExpenditureTypeName": "10001 - Specialty Modules"
+        },
+        {
+            "ExpenditureTypeId": 300001514994471,
+            "ExpenditureTypeName": "10002 Compartments"
+        },
+        {
+            "ExpenditureTypeId": 300001514994479,
+            "ExpenditureTypeName": "10003 Toilets"
+        },
+        {
+            "ExpenditureTypeId": 300001514994486,
+            "ExpenditureTypeName": "1001 General Contractor"
+        },
+        {
+            "ExpenditureTypeId": 300000391217148,
+            "ExpenditureTypeName": "VOLKS Labour"
+        },
+        {
+            "ExpenditureTypeId": 300000391217149,
+            "ExpenditureTypeName": "Volks Travel"
+        },
+        {
+            "ExpenditureTypeId": 300000391217150,
+            "ExpenditureTypeName": "Volks Misc"
+        },
+        {
+            "ExpenditureTypeId": 300000391217293,
+            "ExpenditureTypeName": "Rite PPM G&A"
+        },
+        {
+            "ExpenditureTypeId": 300000399475997,
+            "ExpenditureTypeName": "Volks NonLabor2"
+        },
+        {
+            "ExpenditureTypeId": 300000396144585,
+            "ExpenditureTypeName": "Volks Non Labour"
+        },
+        {
+            "ExpenditureTypeId": 300000426523362,
+            "ExpenditureTypeName": "VOLKS G&A"
+        },
+        {
+            "ExpenditureTypeId": 300001495227767,
+            "ExpenditureTypeName": "CONSERV Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001514994545,
+            "ExpenditureTypeName": "1006 Permitting"
+        },
+        {
+            "ExpenditureTypeId": 300001514994552,
+            "ExpenditureTypeName": "1007 Allowances"
+        },
+        {
+            "ExpenditureTypeId": 300001514994559,
+            "ExpenditureTypeName": "1008 Contingencies"
+        },
+        {
+            "ExpenditureTypeId": 300001514994508,
+            "ExpenditureTypeName": "1002 - Project Scheduling OT"
+        },
+        {
+            "ExpenditureTypeId": 300001514994567,
+            "ExpenditureTypeName": "11001 Transportation Vehicles"
+        },
+        {
+            "ExpenditureTypeId": 300001514994516,
+            "ExpenditureTypeName": "1003 - Engineering Services"
+        },
+        {
+            "ExpenditureTypeId": 300001514994580,
+            "ExpenditureTypeName": "11003 Generators"
+        },
+        {
+            "ExpenditureTypeId": 300001514994585,
+            "ExpenditureTypeName": "11004 Hauling Vehicles"
+        },
+        {
+            "ExpenditureTypeId": 300001514994589,
+            "ExpenditureTypeName": "11005 Heavy Vehicles"
+        },
+        {
+            "ExpenditureTypeId": 300001514994574,
+            "ExpenditureTypeName": "11002 Small Tools"
+        },
+        {
+            "ExpenditureTypeId": 300001515008607,
+            "ExpenditureTypeName": "15001 Mechanical Insulation"
+        },
+        {
+            "ExpenditureTypeId": 300001514994501,
+            "ExpenditureTypeName": "1002 Project Scheduling"
+        },
+        {
+            "ExpenditureTypeId": 300001514994538,
+            "ExpenditureTypeName": "1005 Traffic Controls"
+        },
+        {
+            "ExpenditureTypeId": 300001515008601,
+            "ExpenditureTypeName": "11006 Transportation Vehicle Mileage"
+        },
+        {
+            "ExpenditureTypeId": 300001514994523,
+            "ExpenditureTypeName": "1003 - Engineering Services OT"
+        },
+        {
+            "ExpenditureTypeId": 300001514994531,
+            "ExpenditureTypeName": "1004 - Site Services"
+        },
+        {
+            "ExpenditureTypeId": 300001515008647,
+            "ExpenditureTypeName": "16003 Low Voltage Electricals"
+        },
+        {
+            "ExpenditureTypeId": 300001515008698,
+            "ExpenditureTypeName": "2003 Excavation Labor OT"
+        },
+        {
+            "ExpenditureTypeId": 300001515008629,
+            "ExpenditureTypeName": "15004 Plumbing"
+        },
+        {
+            "ExpenditureTypeId": 300001515008637,
+            "ExpenditureTypeName": "16001 Electrical Contractor"
+        },
+        {
+            "ExpenditureTypeId": 300001515008663,
+            "ExpenditureTypeName": "16004 - Electrical Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300001515008620,
+            "ExpenditureTypeName": "15003 HVAC"
+        },
+        {
+            "ExpenditureTypeId": 300001515008668,
+            "ExpenditureTypeName": "17001 - Unit Billing"
+        },
+        {
+            "ExpenditureTypeId": 300001515008613,
+            "ExpenditureTypeName": "15002 Fire Protection"
+        },
+        {
+            "ExpenditureTypeId": 300001515008675,
+            "ExpenditureTypeName": "2001 - Site Preparation"
+        },
+        {
+            "ExpenditureTypeId": 300001515008642,
+            "ExpenditureTypeName": "16002 Site Electrical Distribution"
+        },
+        {
+            "ExpenditureTypeId": 300001515008690,
+            "ExpenditureTypeName": "2002 Site Direct Labor OT"
+        },
+        {
+            "ExpenditureTypeId": 300001515008680,
+            "ExpenditureTypeName": "2002 Site Direct Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001515008694,
+            "ExpenditureTypeName": "2003 Excavation"
+        },
+        {
+            "ExpenditureTypeId": 300001515008684,
+            "ExpenditureTypeName": "2002 Site Direct Labor DT"
+        },
+        {
+            "ExpenditureTypeId": 300001515008706,
+            "ExpenditureTypeName": "2004 Dewatering"
+        },
+        {
+            "ExpenditureTypeId": 300001515008710,
+            "ExpenditureTypeName": "2005 Excavation Equipment"
+        },
+        {
+            "ExpenditureTypeId": 300001515008723,
+            "ExpenditureTypeName": "2008 Soil Treatment"
+        },
+        {
+            "ExpenditureTypeId": 300001515008746,
+            "ExpenditureTypeName": "21003 SUI"
+        },
+        {
+            "ExpenditureTypeId": 300001515008719,
+            "ExpenditureTypeName": "2007 Paving Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001515008739,
+            "ExpenditureTypeName": "21002 FUI"
+        },
+        {
+            "ExpenditureTypeId": 300001515008775,
+            "ExpenditureTypeName": "3001 Concrete Materials"
+        },
+        {
+            "ExpenditureTypeId": 300001515008784,
+            "ExpenditureTypeName": "3003 Formwork"
+        },
+        {
+            "ExpenditureTypeId": 300001515008799,
+            "ExpenditureTypeName": "4001 Stone Work"
+        },
+        {
+            "ExpenditureTypeId": 300001515008788,
+            "ExpenditureTypeName": "3004 Concrete Reinforcement"
+        },
+        {
+            "ExpenditureTypeId": 300001515008793,
+            "ExpenditureTypeName": "3005 Precast Concrete"
+        },
+        {
+            "ExpenditureTypeId": 300001515008732,
+            "ExpenditureTypeName": "21001 - FICA"
+        },
+        {
+            "ExpenditureTypeId": 300001515008753,
+            "ExpenditureTypeName": "21004 Workers Comp"
+        },
+        {
+            "ExpenditureTypeId": 300001515008760,
+            "ExpenditureTypeName": "21005 General Liability Insurance"
+        },
+        {
+            "ExpenditureTypeId": 300001515008715,
+            "ExpenditureTypeName": "2006 Demolition Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001515008767,
+            "ExpenditureTypeName": "21006  Union Dues"
+        },
+        {
+            "ExpenditureTypeId": 300001515008727,
+            "ExpenditureTypeName": "2009 Landscapting"
+        },
+        {
+            "ExpenditureTypeId": 300001515008780,
+            "ExpenditureTypeName": "3002 Concrete Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001515008803,
+            "ExpenditureTypeName": "4002 Masonry"
+        },
+        {
+            "ExpenditureTypeId": 300001515008840,
+            "ExpenditureTypeName": "7001 Waterproofing"
+        },
+        {
+            "ExpenditureTypeId": 300001515008844,
+            "ExpenditureTypeName": "7002 Insulation"
+        },
+        {
+            "ExpenditureTypeId": 300001515008848,
+            "ExpenditureTypeName": "7003 Fire Protection"
+        },
+        {
+            "ExpenditureTypeId": 300001515008807,
+            "ExpenditureTypeName": "5001 Structural Framing"
+        },
+        {
+            "ExpenditureTypeId": 300001515008811,
+            "ExpenditureTypeName": "5002 Metal Welding"
+        },
+        {
+            "ExpenditureTypeId": 300001515008830,
+            "ExpenditureTypeName": "6002 Structural Lumber"
+        },
+        {
+            "ExpenditureTypeId": 300001515008815,
+            "ExpenditureTypeName": "5003 Metal Fabrications"
+        },
+        {
+            "ExpenditureTypeId": 300001515008835,
+            "ExpenditureTypeName": "6003 Fabricated Wood"
+        },
+        {
+            "ExpenditureTypeId": 300001515008873,
+            "ExpenditureTypeName": "9002 Plaster"
+        },
+        {
+            "ExpenditureTypeId": 300001515008819,
+            "ExpenditureTypeName": "5004 Metal Materials"
+        },
+        {
+            "ExpenditureTypeId": 300001515008864,
+            "ExpenditureTypeName": "8003 Overhead Doors"
+        },
+        {
+            "ExpenditureTypeId": 300001515008869,
+            "ExpenditureTypeName": "9001 Sheetrock"
+        },
+        {
+            "ExpenditureTypeId": 300001515008826,
+            "ExpenditureTypeName": "6001 Carpentry"
+        },
+        {
+            "ExpenditureTypeId": 300001515008852,
+            "ExpenditureTypeName": "7004 Roofing"
+        },
+        {
+            "ExpenditureTypeId": 300001515008856,
+            "ExpenditureTypeName": "8001 Metal Doors and Frames"
+        },
+        {
+            "ExpenditureTypeId": 300001515008860,
+            "ExpenditureTypeName": "8002 Access Doors and Gates"
+        },
+        {
+            "ExpenditureTypeId": 300001515008877,
+            "ExpenditureTypeName": "9003 Flooring"
+        },
+        {
+            "ExpenditureTypeId": 300001690455293,
+            "ExpenditureTypeName": "MMX-Other Expenses"
+        },
+        {
+            "ExpenditureTypeId": 300001690548293,
+            "ExpenditureTypeName": "MBH Materials"
+        },
+        {
+            "ExpenditureTypeId": 300001690893249,
+            "ExpenditureTypeName": "MMX Project Services"
+        },
+        {
+            "ExpenditureTypeId": 300001697251016,
+            "ExpenditureTypeName": "AA_STALLION_ET"
+        },
+        {
+            "ExpenditureTypeId": 300001697251334,
+            "ExpenditureTypeName": "BOULT AUDIO EXPENDITURE TYPES"
+        },
+        {
+            "ExpenditureTypeId": 300001516108329,
+            "ExpenditureTypeName": "ROV Rental Operation Day"
+        },
+        {
+            "ExpenditureTypeId": 300001690072890,
+            "ExpenditureTypeName": "TEST_N_L"
+        },
+        {
+            "ExpenditureTypeId": 300001515008892,
+            "ExpenditureTypeName": "11001 Transportation Vehicles_"
+        },
+        {
+            "ExpenditureTypeId": 300001515008901,
+            "ExpenditureTypeName": "11005 Heavy Vehicles_"
+        },
+        {
+            "ExpenditureTypeId": 300001515008913,
+            "ExpenditureTypeName": "11006 Transportation Vehicle Mileage_"
+        },
+        {
+            "ExpenditureTypeId": 300001690072842,
+            "ExpenditureTypeName": "OAK_N_Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001690548290,
+            "ExpenditureTypeName": "MBH Labor"
+        },
+        {
+            "ExpenditureTypeId": 300001691567986,
+            "ExpenditureTypeName": "MMX Supplier Cost"
+        },
+        {
+            "ExpenditureTypeId": 300001695573171,
+            "ExpenditureTypeName": "AA_STL_EXP_TYPE"
+        },
+        {
+            "ExpenditureTypeId": 300001515008881,
+            "ExpenditureTypeName": "9004 Painting"
+        },
+        {
+            "ExpenditureTypeId": 300001690455288,
+            "ExpenditureTypeName": "MMX-Miscellaneous Exp"
+        },
+        {
+            "ExpenditureTypeId": 300001699958315,
+            "ExpenditureTypeName": "Pipe Assembly & Welding"
+        },
+        {
+            "ExpenditureTypeId": 300001697504158,
+            "ExpenditureTypeName": "MMX Manufacturing Vessels"
+        },
+        {
+            "ExpenditureTypeId": 300001699958310,
+            "ExpenditureTypeName": "Pipe Cutting & Preparation"
+        },
+        {
+            "ExpenditureTypeId": 300001700925236,
+            "ExpenditureTypeName": "RITE_IN_CLOUD_ET"
+        },
+        {
+            "ExpenditureTypeId": 300001717878989,
+            "ExpenditureTypeName": "Equipment Rental"
+        },
+        {
+            "ExpenditureTypeId": 300001697629789,
+            "ExpenditureTypeName": "ASL Equipment "
+        },
+        {
+            "ExpenditureTypeId": 300001698349532,
+            "ExpenditureTypeName": "BOULT EXPENDITIRE TYPE"
+        },
+        {
+            "ExpenditureTypeId": 300001731849931,
+            "ExpenditureTypeName": "Employee Time Hours"
+        },
+        {
+            "ExpenditureTypeId": 300001705323191,
+            "ExpenditureTypeName": "Stallion Expenditure Type"
+        },
+        {
+            "ExpenditureTypeId": 300001705323249,
+            "ExpenditureTypeName": "Stal expenditure"
+        },
+        {
+            "ExpenditureTypeId": 300001748957137,
+            "ExpenditureTypeName": "Products"
+        },
+        {
+            "ExpenditureTypeId": 300001748957140,
+            "ExpenditureTypeName": "Item"
+        },
+        {
+            "ExpenditureTypeId": 300001701064563,
+            "ExpenditureTypeName": "CELLO LABOR"
+        },
+        {
+            "ExpenditureTypeId": 300001717878938,
+            "ExpenditureTypeName": "Equipment1"
+        },
+        {
+            "ExpenditureTypeId": 300001704151529,
+            "ExpenditureTypeName": "OTL-Expenditure Type"
+        }
+    ],
+    "count": 246,
+    "hasMore": false,
+    "limit": 300,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/expenditureTypesLOV",
+            "name": "expenditureTypesLOV",
+            "kind": "collection"
+        }
+    ]
+}

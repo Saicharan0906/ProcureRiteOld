@@ -1,0 +1,107 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Delivery Tracker — Redwood oj-sp-general-overview-page, structured like the Procurement
+     Execution page. Smart search in the banner; delivery lines from ORDS getPDSCDeliveryTracker
+     (project-scoped); project -> BU/Org cascade seeded from the ORDS project header. -->
+
+<oj-sp-general-overview-page
+  id="oj_dt_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.label="Refresh"
+  primary-action.display="on"
+  on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by PO number, item, supplier...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band (Oracle "Import and Load Data" metrics strip). -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.deliveryAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Distinct POs</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.deliveryAllArray, 'po_number') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Suppliers</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.deliveryAllArray, 'supplier') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Open Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.openLineCount($variables.deliveryAllArray) ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <!-- ═══ Read-only oj-data-grid (parity with the Plan / Execution / Cost Tracker grids — no oj-table).
+         Provider: ArrayDataProvider(deliveryArray, key @index) -> RowDataGridProvider
+         ($functions.initDeliveryGridData, rebuilt in filterChain + on sort). Columns are not editable. ═══ -->
+    <oj-data-grid
+      id="deliveryLinesGrid"
+      aria-label="Delivery Tracker lines"
+      data="[[ $variables.deliveryGridData ]]"
+      style="width:100%;height:calc(100vh - 300px);min-height:460px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="list-header-label">
+
+      <!-- Clickable header = client-side sort (toggles asc/desc, shows a caret), like the Plan grid. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortDeliveryByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.deliverySortField && $variables.deliverySortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.deliverySortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]" style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+        <!-- 3 item_description (semibold) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 3 ]]">
+          <span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 5 line_status / 8 document_status / 24 action_status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 5 || cell.item.columnIndex === 8 || cell.item.columnIndex === 24 ]]">
+          <span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- date columns: 13 po_creation_date, 14 submit_date, 15 approved_date, 16 revised_date,
+             17 need_by_date, 18 promised_date, 19 requested_ship_date, 20 promised_ship_date,
+             22 planned_date, 25 actual_date -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 13 || cell.item.columnIndex === 14 || cell.item.columnIndex === 15 || cell.item.columnIndex === 16 || cell.item.columnIndex === 17 || cell.item.columnIndex === 18 || cell.item.columnIndex === 19 || cell.item.columnIndex === 20 || cell.item.columnIndex === 22 || cell.item.columnIndex === 25 ]]">
+          <oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text>
+        </oj-bind-if>
+        <!-- everything else: plain text -->
+        <oj-bind-if test="[[ cell.item.columnIndex !== 3 && cell.item.columnIndex !== 5 && cell.item.columnIndex !== 8 && cell.item.columnIndex !== 24 && cell.item.columnIndex !== 13 && cell.item.columnIndex !== 14 && cell.item.columnIndex !== 15 && cell.item.columnIndex !== 16 && cell.item.columnIndex !== 17 && cell.item.columnIndex !== 18 && cell.item.columnIndex !== 19 && cell.item.columnIndex !== 20 && cell.item.columnIndex !== 22 && cell.item.columnIndex !== 25 ]]">
+          <oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text>
+        </oj-bind-if>
+      </template>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">
+            <oj-bind-text value="[[ $variables.planHeader.projectNumber ? 'No delivery lines for this project (or your Business Unit access).' : 'Select a Project Number to load its delivery lines.' ]]"></oj-bind-text>
+          </div>
+        </div>
+      </template>
+
+    </oj-data-grid>
+
+  </div>
+  </div>
+
+</oj-sp-general-overview-page>

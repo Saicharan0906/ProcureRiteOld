@@ -1,0 +1,20 @@
+{
+  "description": "Oracle PO (read-only) smart search configuration. Project-scoped (Project Number LOV) + free-text PO Number (TextFilter on field poNumber).",
+  "options": { "keyword": "on" },
+  "filters": {
+    "ProjectNumberFilter": {
+      "type": "oj-sp/smart-search/default-filters/SelectSingleFilter",
+      "label": "Project Number",
+      "options": { "field": "projectNumber",
+        "optionsData": "[[ $search.filters.ProjectNumberFilter.options.optionsData ]]",
+        "optionsKeys": "[[ $search.filters.ProjectNumberFilter.options.optionsKeys ]]" },
+      "data": {}
+    },
+    "PONumberFilter": {
+      "type": "oj-sp/smart-search/default-filters/TextFilter",
+      "label": "PO Number",
+      "options": { "field": "poNumber", "suggestionsProvider": "none" },
+      "data": {}
+    }
+  }
+}

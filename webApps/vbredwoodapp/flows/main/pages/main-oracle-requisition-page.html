@@ -1,0 +1,113 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Oracle Requisition — Redwood oj-sp-general-overview-page, structured like the Cost
+     Tracker page. Smart search in the banner (Project Number select + Requisition Number
+     text); read-only requisition lines from ORDS getPDSCPRViewOnlyForm, scoped by project
+     AND requisition number. Export primary action -> placeholder toast. -->
+
+<oj-sp-general-overview-page
+  id="oj_req_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.label="Export"
+  primary-action.display="on"
+  on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Select a Project Number and type a Requisition Number...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band (Oracle metrics strip). Hidden until a project is selected. -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.reqLinesAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Quantity</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.kpiSum($variables.reqLinesAllArray, 'quantity') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Amount</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.kpiSum($variables.reqLinesAllArray, 'distribution_amount') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <div class="oj-flex oj-sm-align-items-center" style="gap:6px;padding:8px 16px;">
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.refreshStatus ]]" title="Re-pull the current Oracle requisition status from Fusion (after approval)">
+        <span slot="startIcon" class="oj-ux-ico-refresh"></span>Refresh Status
+      </oj-button>
+    </div>
+
+    <!-- ═══ Read-only oj-data-grid (parity with the Plan / Execution / Cost Tracker grids — no oj-table).
+         Provider: ArrayDataProvider(reqLinesArray, key @index) -> RowDataGridProvider
+         ($functions.initReqGridData, rebuilt in filterChain + refreshStatusChain + on sort). Columns
+         are not editable. ═══ -->
+    <oj-data-grid
+      id="reqLinesGrid"
+      aria-label="Oracle requisition lines"
+      data="[[ $variables.reqGridData ]]"
+      style="width:100%;height:calc(100vh - 300px);min-height:460px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="list-header-label">
+
+      <!-- Clickable header = client-side sort (toggles asc/desc, shows a caret), like the Plan grid. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortReqByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.reqSortField && $variables.reqSortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.reqSortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]" style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+        <!-- 1 line_type (pill) / 11 line_status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 1 ]]">
+          <span :class="[[ $functions.lineTypeClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 3 item_description (semibold) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 3 ]]">
+          <span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 11 line_status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 11 ]]">
+          <span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 13 rate_date (date) / 17 need_by_date (date) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 13 || cell.item.columnIndex === 17 ]]">
+          <oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text>
+        </oj-bind-if>
+        <!-- everything else: plain text -->
+        <oj-bind-if test="[[ cell.item.columnIndex !== 1 && cell.item.columnIndex !== 3 && cell.item.columnIndex !== 11 && cell.item.columnIndex !== 13 && cell.item.columnIndex !== 17 ]]">
+          <oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text>
+        </oj-bind-if>
+      </template>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">
+            <oj-bind-text value="[[ $variables.planHeader.projectNumber ? 'No requisition lines for this project and requisition number.' : 'Select a Project Number (and enter a Requisition Number) to load its requisition lines.' ]]"></oj-bind-text>
+          </div>
+        </div>
+      </template>
+
+    </oj-data-grid>
+
+  </div>
+  </div>
+
+</oj-sp-general-overview-page>

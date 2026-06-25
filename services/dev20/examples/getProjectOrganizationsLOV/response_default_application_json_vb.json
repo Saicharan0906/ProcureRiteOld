@@ -1,0 +1,141 @@
+{
+    "items": [
+        {
+            "OrganizationName": "Human Resources UK",
+            "OrganizationId": 300000047597408,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Human Resources UK",
+            "OrganizationId": 300000047597408,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Accounting US",
+            "OrganizationId": 300000047013600,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Accounting US",
+            "OrganizationId": 300000047013600,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Accounting US",
+            "OrganizationId": 300000047013600,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Accounting US",
+            "OrganizationId": 300000047013600,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Consulting East US",
+            "OrganizationId": 300000047013630,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting East US",
+            "OrganizationId": 300000047013630,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting North US",
+            "OrganizationId": 300000047013635,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting North US",
+            "OrganizationId": 300000047013635,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting South US",
+            "OrganizationId": 300000047013640,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting South US",
+            "OrganizationId": 300000047013640,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting US",
+            "OrganizationId": 300000047013645,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting US",
+            "OrganizationId": 300000047013645,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting West US",
+            "OrganizationId": 300000047013650,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Consulting West US",
+            "OrganizationId": 300000047013650,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "US1 Business Unit",
+            "OrganizationId": 300000046987012,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "US1 Business Unit",
+            "OrganizationId": 300000046987012,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Human Resources US",
+            "OrganizationId": 300000047013715,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Human Resources US",
+            "OrganizationId": 300000047013715,
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "OrganizationName": "Human Resources US",
+            "OrganizationId": 300000047013715,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "Human Resources US",
+            "OrganizationId": 300000047013715,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "US1 Division",
+            "OrganizationId": 300000050619940,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "US1 Division",
+            "OrganizationId": 300000050619940,
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "OrganizationName": "111-FINANCE",
+            "OrganizationId": 300000304107099,
+            "BusinessUnitId": 300000301911646
+        }
+    ],
+    "count": 25,
+    "hasMore": true,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectOrganizationsLOV",
+            "name": "projectOrganizationsLOV",
+            "kind": "collection"
+        }
+    ]
+}

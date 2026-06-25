@@ -1,0 +1,46 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<oj-sp-general-overview-page id="oj_itm_gop" display-options.responsive-padding="on" display-mode="mixed"
+  page-title="[[ $variables.pageTitle ]]" page-subtitle="[[ $variables.pageSubtitle ]]"
+  primary-action.label="Create Item" primary-action.display="on"
+  primary-action.disabled="[[ $variables.submitting ]]"
+  badge="[[ $variables.badge ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]" on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  class="oj-sm-width-full" style="--oj-sp-general-overview-page-max-width: 100% !important;">
+
+  <div class="oj-flex oj-sm-flex-direction-column oj-sm-width-full" slot="main" style="max-width:100% !important;">
+    <div class="oj-panel oj-sm-padding-4x">
+      <oj-form-layout max-columns="3" label-edge="top" direction="row">
+        <oj-select-single label-hint="Business Unit" data="[[ $variables.businessUnitADP ]]" item-text="label"
+          value="{{ $variables.form.businessUnit }}" required="true"></oj-select-single>
+        <oj-select-single label-hint="Organization" data="[[ $variables.organizationADP ]]" item-text="label"
+          value="{{ $variables.form.organization }}" required="true"
+          on-value-item-changed="[[ $listeners.organizationChanged ]]"></oj-select-single>
+        <oj-select-single label-hint="Item Template (optional)" data="[[ $variables.templateADP ]]" item-text="label"
+          value="{{ $variables.form.template }}"></oj-select-single>
+        <oj-select-single label-hint="Lifecycle Phase" data="[[ $variables.lifecycleADP ]]" item-text="label"
+          value="{{ $variables.form.lifecycle }}" required="true"></oj-select-single>
+        <oj-select-single label-hint="Status" data="[[ $variables.statusADP ]]" item-text="label"
+          value="{{ $variables.form.status }}" required="true"></oj-select-single>
+        <oj-select-single label-hint="UOM" data="[[ $variables.uomADP ]]" item-text="label"
+          value="{{ $variables.form.uom }}" required="true"></oj-select-single>
+        <oj-input-text label-hint="Item Number (auto-generated — editable)" value="{{ $variables.form.itemNumber }}" required="true"></oj-input-text>
+        <oj-input-text label-hint="Description" value="{{ $variables.form.description }}" required="true"></oj-input-text>
+      </oj-form-layout>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-margin-2x-top" style="gap:16px;">
+        <oj-button label="Generate Number" chroming="outlined" on-oj-action="[[ $listeners.generateNumber ]]"
+          title="Generate a fresh unique item number">
+          <span slot="startIcon" class="oj-ux-ico-refresh"></span>
+          Generate Number
+        </oj-button>
+        <oj-button label="Reset" chroming="outlined" on-oj-action="[[ $listeners.resetForm ]]">
+          <span slot="startIcon" class="oj-ux-ico-reset-variable"></span>
+          Reset
+        </oj-button>
+        <oj-switch label-hint="Enable Trace" value="{{ $variables.enableTrace }}"
+          on-value-changed="[[ $listeners.traceChanged ]]"></oj-switch>
+        <b><oj-bind-text value='[[ $application.variables.traceIdDisplay ? "Trace ID: " + $application.variables.traceIdDisplay : "Trace ID" ]]'></oj-bind-text></b>
+      </div>
+    </div>
+  </div>
+</oj-sp-general-overview-page>

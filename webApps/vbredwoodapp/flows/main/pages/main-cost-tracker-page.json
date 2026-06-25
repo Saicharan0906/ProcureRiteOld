@@ -1,0 +1,172 @@
+{
+  "title": "Cost Tracker",
+  "description": "Planned vs actual spend per project line. Project LOV + Business Unit from ORDS; cost lines from ORDS getPDSCCostTracker (project-scoped). Mirrors the Procurement Execution page.",
+  "variables": {
+    "pageTitle": {
+      "type": "string",
+      "defaultValue": "Cost Tracker"
+    },
+    "pageSubtitle": {
+      "type": "string",
+      "defaultValue": "Planned vs actual spend per item / project"
+    },
+    "planHeader": {
+      "type": "object",
+      "defaultValue": {
+        "projectNumber": "",
+        "businessUnit": ""
+      }
+    },
+    "lastProjectNumber": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "costLinesArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "costLinesAllArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectNumberArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectNumberADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.projectNumberArray }}"
+      }
+    },
+    "businessUnitArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "businessUnitADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.businessUnitArray }}"
+      }
+    },
+    "filterCriterion": {
+      "type": "any"
+    },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": {
+        "url": "[[ $application.path + 'resources/data/cost-tracker-search-config.json' ]]"
+      }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": {
+        "$search": {
+          "filters": {
+            "ProjectNumberFilter": {
+              "label": "Project Number",
+              "options": {
+                "optionsData": "[[ $page.variables.projectNumberADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            },
+            "BusinessUnitFilter": {
+              "label": "Business Unit",
+              "options": {
+                "optionsData": "[[ $page.variables.businessUnitADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "costGridData": {
+      "type": "any"
+    },
+    "costSortField": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "costSortDir": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "costSelection": {
+      "type": "any"
+    },
+    "costAutoRefresh": {
+      "type": "boolean",
+      "defaultValue": false
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "vbEnterChain"
+        }
+      ]
+    },
+    "goToParentChain": {
+      "chains": [
+        {
+          "chain": "goToParentChain"
+        }
+      ]
+    },
+    "primaryActionChain": {
+      "chains": [
+        {
+          "chain": "primaryActionChain"
+        }
+      ]
+    },
+    "filterCriterionChanged": {
+      "chains": [
+        {
+          "chain": "filterChain"
+        }
+      ]
+    },
+    "refreshFusion": {
+      "chains": [
+        {
+          "chain": "refreshFusionChain"
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": {
+        "path": "oj-sp/general-overview-page/loader"
+      },
+      "oj-sp-smart-search": {
+        "path": "oj-sp/smart-search/loader"
+      },
+      "oj-table": {
+        "path": "ojs/ojtable"
+      },
+      "oj-bind-text": {
+        "path": "ojs/ojknockout"
+      },
+      "oj-bind-if": {
+        "path": "ojs/ojknockout"
+      }
+    }
+  }
+}

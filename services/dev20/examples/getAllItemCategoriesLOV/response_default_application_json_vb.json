@@ -1,0 +1,730 @@
+{
+    "items": [
+        {
+            "CategoryName": "1P0A05-FITTING CARBON STEEL (ELBOW & BEND & RETURN)",
+            "CategoryId": 300001776640077,
+            "CategoryCode": "1P0A05-FITTING_CARBON_STEEL_(ELBOW_&_BEND_&_RETURN)",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "AMGreenCost",
+            "CategoryId": 300001517348574,
+            "CategoryCode": "AMGreenCost",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Audio Products",
+            "CategoryId": 300000047292701,
+            "CategoryCode": "Component.Audio",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Batteries and Adaptors",
+            "CategoryId": 300000047292702,
+            "CategoryCode": "Electronic.Power",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Cables",
+            "CategoryId": 300000047292703,
+            "CategoryCode": "Component.Cables",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Capital Equipment",
+            "CategoryId": 300000143891798,
+            "CategoryCode": "Capital.Equipment",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Cardio Fitness",
+            "CategoryId": 300000180147017,
+            "CategoryCode": "Cardio_Fitness",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Casual Apparel",
+            "CategoryId": 300000047292716,
+            "CategoryCode": "Apl.Casual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Computer Accessories",
+            "CategoryId": 300000047292704,
+            "CategoryCode": "Computer.Accessory",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Computer Components",
+            "CategoryId": 300000047534039,
+            "CategoryCode": "Computer.Components",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Computer Monitors",
+            "CategoryId": 300000047292705,
+            "CategoryCode": "Peripheral.Monitors",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Computer Servers",
+            "CategoryId": 300000047292706,
+            "CategoryCode": "Computer.Servers",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Consigned",
+            "CategoryId": 300000077079040,
+            "CategoryCode": "Computer.Consigned",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Consulting",
+            "CategoryId": 300000078996105,
+            "CategoryCode": "Services.Consulting",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Cost",
+            "CategoryId": 300001768887641,
+            "CategoryCode": "Cost",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Desktop",
+            "CategoryId": 300000078996084,
+            "CategoryCode": "Computer.Desktop",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Diagnostic Supplies",
+            "CategoryId": 300000163484705,
+            "CategoryCode": "Diagnostic_Supplies",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Digital Cameras",
+            "CategoryId": 300000047292707,
+            "CategoryCode": "Electronic.Camera",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Digital Photo Frames",
+            "CategoryId": 300000047558112,
+            "CategoryCode": "Digital Photo Frames",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Drink Ingredients",
+            "CategoryId": 300000181657422,
+            "CategoryCode": "Drink_Ingredients",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Drink Ingredients (Lot)",
+            "CategoryId": 300000234414919,
+            "CategoryCode": "Drink_Ingredients_(Lot)",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Drink Products",
+            "CategoryId": 300000181657421,
+            "CategoryCode": "Drink_Products",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Electronic Accessories",
+            "CategoryId": 300000047292708,
+            "CategoryCode": "Electronic.Accessory",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Electronics",
+            "CategoryId": 300001712324646,
+            "CategoryCode": "Electronics",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Elliptical",
+            "CategoryId": 300000180147016,
+            "CategoryCode": "Elliptical",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Elliptical (Actual)",
+            "CategoryId": 300000192570924,
+            "CategoryCode": "Elliptical_(Actual)",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Accessories (Actual)",
+            "CategoryId": 300000180279940,
+            "CategoryCode": "FE_Accessories_Actual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Accessories (Avg)",
+            "CategoryId": 300000180279945,
+            "CategoryCode": "FE_Accessories_Avg",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Accessories (Serial)",
+            "CategoryId": 300000234414920,
+            "CategoryCode": "FE_Accessories_(Serial)",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Accessories (Std)",
+            "CategoryId": 300000180153110,
+            "CategoryCode": "FE_Accessories_Std",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Assembly (Actual)",
+            "CategoryId": 300000180280287,
+            "CategoryCode": "FE_Assembly_Actual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Assembly (Avg)",
+            "CategoryId": 300000180280288,
+            "CategoryCode": "FE_Assembly_Avg",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Assembly (Std)",
+            "CategoryId": 300000180153081,
+            "CategoryCode": "FE_Assembly_Std",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Component (Actual)",
+            "CategoryId": 300000180279918,
+            "CategoryCode": "FE_Component_Actual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Component (Avg)",
+            "CategoryId": 300000180279923,
+            "CategoryCode": "FE_Component_Avg",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Component (Std)",
+            "CategoryId": 300000180153080,
+            "CategoryCode": "FE_Component_Std",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Office Equipment (Std)",
+            "CategoryId": 300000205740758,
+            "CategoryCode": "FE_Office_Equipment_Std",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Phantom",
+            "CategoryId": 300000180153082,
+            "CategoryCode": "FE_Phantom",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Software (Actual)",
+            "CategoryId": 300000180279934,
+            "CategoryCode": "FE_Software_Actual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Software (Avg)",
+            "CategoryId": 300000180279933,
+            "CategoryCode": "FE_Software_Avg",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Software (Std)",
+            "CategoryId": 300000180153083,
+            "CategoryCode": "FE_Software_Std",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Subscription",
+            "CategoryId": 300000180153114,
+            "CategoryCode": "FE_Subscription",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Warranty",
+            "CategoryId": 300000180153113,
+            "CategoryCode": "FE_Warranty",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "FE Warranty (Actual)",
+            "CategoryId": 300000192544150,
+            "CategoryCode": "FE_Warranty_Actual",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Fasteners",
+            "CategoryId": 300000154512677,
+            "CategoryCode": "Fasteners",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Food - Ingredients",
+            "CategoryId": 300000217379290,
+            "CategoryCode": "FoodIngredients",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Food and Beverages",
+            "CategoryId": 300000217613404,
+            "CategoryCode": "Food_and_Beverage",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Gas Turbine",
+            "CategoryId": 300000143977371,
+            "CategoryCode": "Gas_Turbine",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Gloves - Medical",
+            "CategoryId": 300000078996091,
+            "CategoryCode": "Healthcare.Gloves",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Grocery Canned Products",
+            "CategoryId": 300000047292709,
+            "CategoryCode": "Grocery.Canned",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Grocery Dairy Products",
+            "CategoryId": 300000047292710,
+            "CategoryCode": "Grocery.Dairy",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Grocery Meat Products",
+            "CategoryId": 300000047292711,
+            "CategoryCode": "Grocery.Meat",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Grocery Soft Drinks",
+            "CategoryId": 300000047292712,
+            "CategoryCode": "Grocery.Soft Drink",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Healthcare Plans",
+            "CategoryId": 300000078996092,
+            "CategoryCode": "Healthcare.Plans",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Implants and Devices",
+            "CategoryId": 300000163484708,
+            "CategoryCode": "Implants_and_Devices",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Industrial",
+            "CategoryId": 300000202874644,
+            "CategoryCode": "Industrial_Product",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Integrated Computer Camera",
+            "CategoryId": 300000047292713,
+            "CategoryCode": "Peripheral.Camera",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Internet Devices",
+            "CategoryId": 300000047292714,
+            "CategoryCode": "Computer.Internet",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "JIO_CATEGORY_NEW",
+            "CategoryId": 300001379927850,
+            "CategoryCode": "JIO_CATEGORY_NEW",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "JIO_ITEM_CATEGORY",
+            "CategoryId": 300001379927759,
+            "CategoryCode": "JIO_ITEM_CATEGORY",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Keyboards",
+            "CategoryId": 300000047292715,
+            "CategoryCode": "Peripheral.Keyboards",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Ladies Coats",
+            "CategoryId": 300000047292717,
+            "CategoryCode": "Ladies Apl.Coats",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Ladies Denim",
+            "CategoryId": 300000047292718,
+            "CategoryCode": "Ladies Apl.Denim",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Ladies Shirts",
+            "CategoryId": 300000047292719,
+            "CategoryCode": "Ladies Apl.Shirts",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Ladies Trousers",
+            "CategoryId": 300000047292720,
+            "CategoryCode": "Ladies Apl.Trousers",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Laptop",
+            "CategoryId": 300000047533159,
+            "CategoryCode": "Computer.Laptop",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Maintenance ",
+            "CategoryId": 300000152243361,
+            "CategoryCode": "Maintenance",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Medical Devices",
+            "CategoryId": 300000167938728,
+            "CategoryCode": "Medical_Devices",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Medical Devices Maintenance",
+            "CategoryId": 300000219190307,
+            "CategoryCode": "Medical_Devices_Maintenance",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Memory Products",
+            "CategoryId": 300000047292721,
+            "CategoryCode": "Component.Memory",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Misc Components",
+            "CategoryId": 300000047292722,
+            "CategoryCode": "Component.Misc",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Network Products",
+            "CategoryId": 300000047292744,
+            "CategoryCode": "Peripheral.Network",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Non-categorized",
+            "CategoryId": 300000047292745,
+            "CategoryCode": "New.Misc",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Non_Categorized Computer Products",
+            "CategoryId": 300000047292746,
+            "CategoryCode": "Computer.Misc",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Office Supplies",
+            "CategoryId": 300000202874640,
+            "CategoryCode": "Office_Supplies",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Oro Wearables",
+            "CategoryId": 300000180147138,
+            "CategoryCode": "Oro_Wearables",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Partner Programs",
+            "CategoryId": 300000078996106,
+            "CategoryCode": "Services.Programs",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Pharmaceuticals",
+            "CategoryId": 300000167938722,
+            "CategoryCode": "LS_Pharmaceuticals",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Platino Wearable",
+            "CategoryId": 300000180147147,
+            "CategoryCode": "Platino_Wearable",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Pointer Products",
+            "CategoryId": 300000047292748,
+            "CategoryCode": "Peripheral.Pointers",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Printers and Printer Products",
+            "CategoryId": 300000047292749,
+            "CategoryCode": "Peripheral.Printers",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Projectors",
+            "CategoryId": 300000047292750,
+            "CategoryCode": "Electronic.Projectors",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "STEQUIP",
+            "CategoryId": 300000202800677,
+            "CategoryCode": "STEQUIP",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Server Software",
+            "CategoryId": 300000047292751,
+            "CategoryCode": "Software.Server",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Servers (StdCst)",
+            "CategoryId": 300000130548112,
+            "CategoryCode": "Computer.ServersStC",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Smartphones",
+            "CategoryId": 300000047292752,
+            "CategoryCode": "Electronic.Smartphone",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Storage Products",
+            "CategoryId": 300000047292753,
+            "CategoryCode": "Peripheral.Storage",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Support",
+            "CategoryId": 300000078996107,
+            "CategoryCode": "Services.Support",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Supremo Wearable",
+            "CategoryId": 300000180147148,
+            "CategoryCode": "Supremo_Wearable",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablet Accessory (StdCst)",
+            "CategoryId": 300000116266343,
+            "CategoryCode": "Accessory.Tablet_Acc",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablet Assemblies (StdCst)",
+            "CategoryId": 300000116535163,
+            "CategoryCode": "Computer.TabletAss",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablet Component (StdCst)",
+            "CategoryId": 300000116266341,
+            "CategoryCode": "Computer.Tablet Cmp",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablet Computers",
+            "CategoryId": 300000047292754,
+            "CategoryCode": "Computer.Tablets",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablet Option Class",
+            "CategoryId": 300000116266346,
+            "CategoryCode": "Component.TabletOpCl",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Tablets (StdCst)",
+            "CategoryId": 300000116266384,
+            "CategoryCode": "Computer.TabletsStC",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Treadmill",
+            "CategoryId": 300000180147015,
+            "CategoryCode": "Treadmill",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "VR Trainer",
+            "CategoryId": 300000180476114,
+            "CategoryCode": "VR_Trainer",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "WT Components LS",
+            "CategoryId": 300000186203212,
+            "CategoryCode": "WT_Components_LS",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Warranty",
+            "CategoryId": 300000078996178,
+            "CategoryCode": "Warranty.Warranty",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Wind Turbine",
+            "CategoryId": 300000143977370,
+            "CategoryCode": "Wind_Turbine",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Wind Turbine LS",
+            "CategoryId": 300000186203211,
+            "CategoryCode": "Wind_Turbine_LS",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        },
+        {
+            "CategoryName": "Wind Turbine PM",
+            "CategoryId": 300000201748569,
+            "CategoryCode": "Wind_Turbine_PM",
+            "FunctionalAreaId": 5,
+            "StructureInstanceNumber": 23
+        }
+    ],
+    "count": 102,
+    "hasMore": false,
+    "limit": 500,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/allItemCategoriesLOV",
+            "name": "allItemCategoriesLOV",
+            "kind": "collection"
+        }
+    ]
+}

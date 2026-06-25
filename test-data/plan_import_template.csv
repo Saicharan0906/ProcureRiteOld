@@ -1,0 +1,6 @@
+Line #,Task Number,Task Name,Item Number,Item Description,Item Category,Tag Number,Critical,Line Type,Planned Qty,UOM,Planned Cost,Currency,Buyer,Supplier,Expenditure Type,Strategy Objective,Inventory Organization,Destination Type,Enable Expediting,Planned Start Date,Planned Finish Date,Requested Delivery Date,Status,Item On Hand
+,1.0,,PROCUREAI-TEST-ITEM-01,ProcureAI Test item,Miscellaneous,,No,Goods,100,Ea,1000,USD,"Dunbar, John",EIP Inc,Equipment,,,Expense,No,,,2026-07-15,Draft,
+,2.1,,PROCUREAI-TEST-ITEM-01,ProcureAI Test item,Miscellaneous,,No,Goods,25,Ea,2500,USD,"Dunbar, John",EIP Inc,Equipment,,,Expense,No,,,2026-07-20,Draft,
+,5.0,,PROCUREAI-TEST-ITEM-01,ProcureAI Test item,Miscellaneous,,Yes,Goods,5,Ea,8000,USD,"Dunbar, John",EIP Inc,Equipment,,,Expense,No,,,2026-07-25,Draft,
+,5.1,,PROCUREAI-TEST-ITEM-01,ProcureAI Test item,Miscellaneous,,No,Goods,12,Ea,1500,USD,"Dunbar, John",EIP Inc,Equipment,,,Expense,No,,,2026-07-30,Draft,
+,1.0,,PROCUREAI-TEST-ITEM-01,ProcureAI Test item,Miscellaneous,,No,Goods,50,Ea,500,USD,"Dunbar, John",EIP Inc,Equipment,,,Expense,No,,,2026-08-05,Draft,

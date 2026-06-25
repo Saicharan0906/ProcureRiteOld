@@ -1,0 +1,102 @@
+{
+    "items": [
+        {
+            "LookupType": "EGP_LIFECYCLE_PHASES",
+            "ViewApplicationId": 0,
+            "ApplicationShortName": "FND",
+            "ApplicationId": 0,
+            "ModuleId": "61ECAF4AAB84E990E040449821C61C97",
+            "Meaning": "Lifecycle Phase Types",
+            "Description": "Lifecycle phase types of an item associated to item class.",
+            "CustomizationLevel": "S",
+            "RestAccessSecured": "AUTH",
+            "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+            "CreationDate": "2013-08-08T06:33:56.234+00:00",
+            "LastUpdateDate": "2025-07-24T08:30:52.675+00:00",
+            "LastUpdateLogin": "-1",
+            "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+            "BossAppPackageName": null,
+            "BossAppPackageVersion": null,
+            "BossModuleName": null,
+            "BossIdentifier": null,
+            "lookupCodes": [
+                {
+                    "LookupCode": "100",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Design",
+                    "Description": "Phase of the item when in design stage.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:33:56.242+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "200",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Preproduction or prototype",
+                    "Description": "Phase of the item in preproduction or prototyping stage.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:33:56.248+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "300",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Production",
+                    "Description": "Lifecycle phase of the item when it is in production or mass manufacturing.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:33:56.251+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "400",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Obsolete",
+                    "Description": "End of Life of the item.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:33:56.255+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                }
+            ]
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups",
+            "name": "genericLookups",
+            "kind": "collection"
+        }
+    ]
+}

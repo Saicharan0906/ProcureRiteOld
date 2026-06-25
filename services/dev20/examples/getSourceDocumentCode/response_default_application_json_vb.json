@@ -1,0 +1,352 @@
+{
+    "items": [
+        {
+            "LookupType": "RCV_SOURCE_DOCUMENT_TYPE",
+            "ViewApplicationId": 0,
+            "ApplicationShortName": "FND",
+            "ApplicationId": 0,
+            "ModuleId": "61ECAF4AAABFE990E040449821C61C97",
+            "Meaning": "Source Document Type",
+            "Description": "Configure the source document type against which receipt is created.",
+            "CustomizationLevel": "S",
+            "RestAccessSecured": "AUTH",
+            "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+            "CreationDate": "2013-08-08T06:31:08.785+00:00",
+            "LastUpdateDate": "2025-07-24T08:30:52.675+00:00",
+            "LastUpdateLogin": "-1",
+            "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+            "BossAppPackageName": null,
+            "BossAppPackageVersion": null,
+            "BossModuleName": null,
+            "BossIdentifier": null,
+            "lookupCodes": [
+                {
+                    "LookupCode": "ASN",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Advanced shipment notice",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:31:08.792+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/ASN",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/ASN",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/ASN/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/ASN/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "LookupCode": "INVENTORY",
+                    "ViewApplicationId": 0,
+                    "Meaning": "In-transit shipment",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:31:08.798+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/INVENTORY",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/INVENTORY",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/INVENTORY/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/INVENTORY/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "LookupCode": "PO",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Purchase order",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:31:08.802+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/PO",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/PO",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/PO/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/PO/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "LookupCode": "RMA",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Return material authorization",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:31:08.807+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/RMA",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/RMA",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/RMA/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/RMA/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "LookupCode": "TRANSFER",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Transfer",
+                    "Description": "Material transfer document from the logistics service provider customer.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T06:31:08.811+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                },
+                {
+                    "LookupCode": "TRANSFER ORDER",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Transfer order",
+                    "Description": "Transfer order document type.",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2014-07-16T15:24:31.256+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "links": [
+                        {
+                            "rel": "self",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER%20ORDER",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "canonical",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER%20ORDER",
+                            "name": "lookupCodes",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "parent",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                            "name": "genericLookups",
+                            "kind": "item"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER%20ORDER/child/lookupsDFF",
+                            "name": "lookupsDFF",
+                            "kind": "collection"
+                        },
+                        {
+                            "rel": "child",
+                            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes/TRANSFER%20ORDER/child/translations",
+                            "name": "translations",
+                            "kind": "collection"
+                        }
+                    ]
+                }
+            ],
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                    "name": "genericLookups",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000",
+                    "name": "genericLookups",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/lookupCodes",
+                    "name": "lookupCodes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/0002000000185243565F534F555243455F444F43554D454E545F545950450000000EACED000577080000000000000000/child/translations",
+                    "name": "translations",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups",
+            "name": "genericLookups",
+            "kind": "collection"
+        }
+    ]
+}

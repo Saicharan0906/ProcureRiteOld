@@ -1,0 +1,86 @@
+{
+    "items": [
+        {
+            "LookupType": "ORA_VCS_PLAN_BUCKET_TYPE",
+            "ViewApplicationId": 0,
+            "ApplicationShortName": "FND",
+            "ApplicationId": 0,
+            "ModuleId": "145D3F3D2556FA94E050F00A17203D54",
+            "Meaning": "Bucket Type",
+            "Description": "This is a list of bucket types that are allowed.",
+            "CustomizationLevel": "S",
+            "RestAccessSecured": "AUTH",
+            "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+            "CreationDate": "2017-09-19T17:51:42.871+00:00",
+            "LastUpdateDate": "2025-07-24T08:30:52.675+00:00",
+            "LastUpdateLogin": "-1",
+            "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+            "BossAppPackageName": null,
+            "BossAppPackageVersion": null,
+            "BossModuleName": null,
+            "BossIdentifier": null,
+            "lookupCodes": [
+                {
+                    "LookupCode": "ORA_VCS_DAILY",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Daily",
+                    "Description": "Daily bucket",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": 1,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2017-09-19T17:51:42.895+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "ORA_VCS_WEEKLY",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Weekly",
+                    "Description": "Weekly bucket",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": 2,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2017-09-19T17:51:42.947+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "ORA_VCS_MONTHLY",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Monthly",
+                    "Description": "Monthly bucket",
+                    "EnabledFlag": "Y",
+                    "StartDateActive": "1959-01-01",
+                    "EndDateActive": null,
+                    "DisplaySequence": 3,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2017-09-19T17:51:42.923+00:00",
+                    "LastUpdateDate": "2025-07-24T08:31:07.841+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                }
+            ]
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups",
+            "name": "genericLookups",
+            "kind": "collection"
+        }
+    ]
+}

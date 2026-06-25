@@ -1,0 +1,79 @@
+{
+    "ProcurementBU": "US1 Business Unit",
+     "RequisitioningBU": "US1 Business Unit",
+    "Buyer": "Developer, Rite",
+      "Supplier": "EIP Inc",
+    "Currency": "US Dollar",
+"BillToLocation": "Seattle",
+ 
+    "SupplierSite": "EIP US1",
+    //   "BillToLocation": "Seattle",
+    // "DefaultShipToLocation": "Seattle",
+    "RequiredAcknowledgment": "None",
+    "Description":"Marketing Assistance",
+    "SupplierCommunicationMethod": "EMAIL",
+    "SupplierEmailAddress": "john.kim@noreply.com",
+    "BuyerManagedTransportFlag": true,
+    "PayOnReceiptFlag": "N",
+    "PaymentTerms": "Net 30",
+    // "FreightTerms": "Buyer pays freight",
+    // "FOB": "Destination",
+    // "NoteToReceiver": "This is a note to Receiver",
+    // "NoteToSupplier": "This is a note to Supplier",
+    //  "Carrier": "UPS",
+    // "ServiceLevel": "2nd day air",
+    // "ModeOfTransportCode": "PARCEL",
+    "lines":[{
+        "LineNumber": 1,
+        "LineType": "Goods",
+        "Item": "AS00107",
+         "Category": "Software.Server",
+         "Description": "Marketing Assistance",
+        "Quantity": 10,
+        "Price": 20,
+        "UOM": "Ea",
+        "schedules":[
+        {
+            "ScheduleNumber":1,
+            "Quantity":10,
+            "ShipToLocation":"Seattle",
+            "ShipToOrganization":"Seattle",
+             "ReceiptCloseTolerancePercent":0,
+            "InvoiceMatchOptionCode":"R",
+            // "EarlyReceiptToleranceDays":60,
+             "InvoiceCloseTolerancePercent":0,
+           
+            // "LateReceiptToleranceDays":60,
+            // "AccrueAtReceiptFlag":false,
+             "InspectionRequiredFlag":false,
+             "ReceiptRequiredFlag":true,
+"RequestedDeliveryDate": "2025-12-12",
+             "ReceiptRoutingId":3,
+            "DestinationType":"Inventory",
+"RequestedShipDate": "2025-11-12",
+            // "Carrier": "UPS",
+            // "ServiceLevel": "2nd day air",
+            // "ModeOfTransportCode": "PARCEL",
+            "distributions": [
+            {
+                "DistributionNumber": 1,
+                 "DeliverToLocation": "Seattle",
+                // "POChargeAccountId": 10254,
+                "Quantity": 10,
+                "projectDFF": [
+                                {
+                                    "_PROJECT_ID": 300000325247470,
+                                    "__FLEX_Context": "PO_Purchase_Order",
+                                    "_ORGANIZATION_ID": 300000301890664,
+                                    "_TASK_ID": 100002491831048,
+                                    "_EXPENDITURE_ITEM_DATE":"2025-12-12",
+                                    "_EXPENDITURE_TYPE_ID": 300000047429525
+                                }
+                            ]
+            }
+            ]
+        }
+        ]
+    }
+    ]
+}

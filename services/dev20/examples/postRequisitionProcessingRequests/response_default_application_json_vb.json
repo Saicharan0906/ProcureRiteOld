@@ -1,0 +1,88 @@
+{
+    "RequestHeaderId": 300001769363423,
+    "ProcurementBUId": 300000046987012,
+    "ProcurementBU": "US1 Business Unit",
+    "RequisitioningBUId": 300000046987012,
+    "RequisitioningBU": "US1 Business Unit",
+    "Type": "New Order",
+    "SoldToLegalEntityId": null,
+    "SoldToLegalEntity": null,
+    "SupplierId": 300001690766429,
+    "Supplier": "FEC",
+    "SupplierSiteId": 1,
+    "SupplierSite": "FEC1",
+    "DocumentStyleId": null,
+    "DocumentStyle": null,
+    "SourceAgreementId": null,
+    "SourceAgreement": null,
+    "CurrencyCode": null,
+    "Currency": null,
+    "ConversionRateTypeCode": null,
+    "ConversionRateType": null,
+    "ConversionRateDate": null,
+    "ConversionRate": null,
+    "BuyerId": null,
+    "Buyer": null,
+    "GroupRequisitionLines": null,
+    "OrderNumber": null,
+    "POHeaderId": null,
+    "lines": [
+        {
+            "RequestLineId": 300001769363424,
+            "RequestHeaderId": 300001769363423,
+            "RequisitionLineId": 300001769363417,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423/child/lines/300001769363424",
+                    "name": "lines",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423/child/lines/300001769363424",
+                    "name": "lines",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423",
+                    "name": "requisitionProcessingRequests",
+                    "kind": "item"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423",
+            "name": "requisitionProcessingRequests",
+            "kind": "item",
+            "properties": {
+                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+            }
+        },
+        {
+            "rel": "canonical",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423",
+            "name": "requisitionProcessingRequests",
+            "kind": "item"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423/child/lines",
+            "name": "lines",
+            "kind": "collection"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/requisitionProcessingRequests/300001769363423/action/processRequest",
+            "name": "processRequest",
+            "kind": "other"
+        }
+    ]
+}

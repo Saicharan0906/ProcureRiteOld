@@ -1,0 +1,21 @@
+{
+    "items": [
+        {
+            "Agent": "Curtis, Karen",
+            "AgentId": 300000047400441,
+            "AgentEmail": "karen.curtis_etao-dev20@oraclepdemos.com"
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/procurementAgents",
+            "name": "procurementAgents",
+            "kind": "collection"
+        }
+    ]
+}

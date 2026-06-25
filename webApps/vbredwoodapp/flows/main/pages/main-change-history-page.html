@@ -1,0 +1,114 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Change History (Audit Log) — Redwood oj-sp-general-overview-page, structured like the
+     Cost Tracker page. Smart search in the banner (Project Number); read-only audit grid
+     from ORDS getPDSCPlanDetailsAuditLog, project-scoped. Export primary action -> toast. -->
+
+<oj-sp-general-overview-page
+  id="oj_ch_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.label="Export"
+  primary-action.display="on"
+  on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by item, task, buyer, user, modified value...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band. Hidden until a project is selected. -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Changes</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.auditLinesAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Distinct Items</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.auditLinesAllArray, 'item_number') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Critical</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.count($variables.auditLinesAllArray, 'critical_flag', 'Yes') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Updaters</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.auditLinesAllArray, 'updated_by') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <!-- ═══ Read-only oj-data-grid (parity with the Plan / Execution / Cost Tracker grids — no
+         oj-table). Provider: ArrayDataProvider(auditLinesArray, key @index) -> RowDataGridProvider
+         ($functions.initAuditGridData, rebuilt in filterChain + on sort). Columns are not
+         editable. ═══ -->
+    <oj-data-grid
+      id="auditLinesGrid"
+      aria-label="Change history lines"
+      data="[[ $variables.auditGridData ]]"
+      style="width:100%;height:calc(100vh - 300px);min-height:460px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="list-header-label">
+
+      <!-- Clickable header = client-side sort (toggles asc/desc, shows a caret), like the Plan grid. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortAuditByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.auditSortField && $variables.auditSortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.auditSortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]" style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+        <!-- 1 item_desc (semibold) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 1 ]]">
+          <span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 6 line_type (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 6 ]]">
+          <span :class="[[ $functions.lineTypeClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 7 status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 7 ]]">
+          <span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 15 critical_flag (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 15 ]]">
+          <span :class="[[ $functions.criticalClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 18 modified_value (wrapped text) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 18 ]]">
+          <span class="oj-typography-body-sm" style="white-space:normal;line-height:1.35;display:block;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- everything else: plain text -->
+        <oj-bind-if test="[[ cell.item.columnIndex !== 1 && cell.item.columnIndex !== 6 && cell.item.columnIndex !== 7 && cell.item.columnIndex !== 15 && cell.item.columnIndex !== 18 ]]">
+          <oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text>
+        </oj-bind-if>
+      </template>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">
+            <oj-bind-text value="[[ $variables.planHeader.projectNumber ? 'No change history for this project (or your access).' : 'Select a Project Number to load its change history.' ]]"></oj-bind-text>
+          </div>
+        </div>
+      </template>
+
+    </oj-data-grid>
+
+  </div>
+  </div>
+
+</oj-sp-general-overview-page>

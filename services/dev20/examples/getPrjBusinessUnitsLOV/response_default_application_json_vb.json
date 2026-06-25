@@ -1,0 +1,72 @@
+{
+    "items": [
+        {
+            "BusinessUnitName": "AA_STALLION_BU",
+            "BusinessUnitId": 300001695520413
+        },
+        {
+            "BusinessUnitName": "AA_STALLION_BU2",
+            "BusinessUnitId": 300001695548083
+        },
+        {
+            "BusinessUnitName": "BOULT AUDIO BUSINESS UNITS",
+            "BusinessUnitId": 300001517359011
+        },
+        {
+            "BusinessUnitName": "India Business Unit 01",
+            "BusinessUnitId": 300000047826665
+        },
+        {
+            "BusinessUnitName": "MMX India Business Unit",
+            "BusinessUnitId": 300001690071768
+        },
+        {
+            "BusinessUnitName": "Oak USA BU1",
+            "BusinessUnitId": 300000301911646
+        },
+        {
+            "BusinessUnitName": "Progress US Business Unit",
+            "BusinessUnitId": 300000075888561
+        },
+        {
+            "BusinessUnitName": "RITE INDIA BUSINESS UNIT",
+            "BusinessUnitId": 300001700886676
+        },
+        {
+            "BusinessUnitName": "RITE US BUSINESS UNIT",
+            "BusinessUnitId": 300001700886727
+        },
+        {
+            "BusinessUnitName": "RS IN BU",
+            "BusinessUnitId": 300001729214835
+        },
+        {
+            "BusinessUnitName": "RS IN LLP BU",
+            "BusinessUnitId": 300001729214768
+        },
+        {
+            "BusinessUnitName": "Stallion BusinessUnit",
+            "BusinessUnitId": 300001705126393
+        },
+        {
+            "BusinessUnitName": "US1 Business Unit",
+            "BusinessUnitId": 300000046987012
+        },
+        {
+            "BusinessUnitName": "ZEPTO BUSINESS UNIT",
+            "BusinessUnitId": 300001619777694
+        }
+    ],
+    "count": 14,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/prjBusinessUnitsLOV",
+            "name": "prjBusinessUnitsLOV",
+            "kind": "collection"
+        }
+    ]
+}

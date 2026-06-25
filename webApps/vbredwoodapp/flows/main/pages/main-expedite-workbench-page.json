@@ -1,0 +1,112 @@
+{
+  "title": "Expedite Workbench",
+  "description": "Pre-receipt PO expedite lines per project. Project LOV + Business Unit from ORDS; expedite lines from ORDS getPDSCExpediteWorkbench (project-scoped). Mirrors the Cost Tracker / Procurement Execution pages.",
+  "variables": {
+    "pageTitle": { "type": "string", "defaultValue": "Expedite Workbench" },
+    "pageSubtitle": { "type": "string", "defaultValue": "Track supplier communication, schedule, documents and inspection per PO line" },
+
+    "secondaryActions": {
+      "type": "object[]",
+      "defaultValue": [
+        { "id": "createExecutionProject", "label": "Create Execution Project", "display": "on" },
+        { "id": "hold", "label": "Hold", "display": "on" },
+        { "id": "releaseHold", "label": "Release Hold", "display": "on" },
+        { "id": "print", "label": "Print", "display": "on" }
+      ]
+    },
+
+    "enableTrace": { "type": "boolean", "defaultValue": false },
+
+    "planHeader": {
+      "type": "object",
+      "defaultValue": { "projectNumber": "", "businessUnit": "" }
+    },
+    "lastProjectNumber": { "type": "string", "defaultValue": "" },
+    "selectedKeys": { "type": "any" },
+
+    "expediteLinesArray": { "type": "any[]", "defaultValue": [] },
+    "expediteLinesAllArray": { "type": "any[]", "defaultValue": [] },
+    "expediteLinesADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "data": "{{ $page.variables.expediteLinesArray }}" }
+    },
+
+    "commsDrawerOpen": { "type": "boolean", "defaultValue": false },
+    "commsArray": { "type": "any[]", "defaultValue": [] },
+    "commsADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "data": "{{ $page.variables.commsArray }}" } },
+    "commsRow": { "type": "object", "defaultValue": {} },
+    "commNote": { "type": "string", "defaultValue": "" },
+
+    "poActDrawerOpen": { "type": "boolean", "defaultValue": false },
+    "poActArray": { "type": "any[]", "defaultValue": [] },
+    "poActADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "data": "{{ $page.variables.poActArray }}" } },
+    "poActRow": { "type": "object", "defaultValue": {} },
+    "poActForm": {
+      "type": "object",
+      "defaultValue": { "ACTION_DETAILS": "", "ASSIGNEE": "", "PLANNED_DATE": "", "STATUS": "", "OUTCOME_REMARKS": "", "ACTUAL_DATE": "" }
+    },
+
+    "docsDrawerOpen": { "type": "boolean", "defaultValue": false },
+    "docsArray": { "type": "any[]", "defaultValue": [] },
+    "docsADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "data": "{{ $page.variables.docsArray }}" } },
+
+    "projectNumberArray": { "type": "any[]", "defaultValue": [] },
+    "projectNumberADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.projectNumberArray }}" } },
+    "businessUnitArray": { "type": "any[]", "defaultValue": [] },
+    "businessUnitADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.businessUnitArray }}" } },
+
+    "filterCriterion": { "type": "any" },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": { "url": "[[ $application.path + 'resources/data/expedite-workbench-search-config.json' ]]" }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": {
+        "$search": {
+          "filters": {
+            "ProjectNumberFilter": { "label": "Project Number", "options": { "optionsData": "[[ $page.variables.projectNumberADP ]]", "optionsKeys": { "label": "label", "value": "value" } } },
+            "BusinessUnitFilter": { "label": "Business Unit", "options": { "optionsData": "[[ $page.variables.businessUnitADP ]]", "optionsKeys": { "label": "label", "value": "value" } } }
+          }
+        }
+      }
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": { "chains": [ { "chain": "vbEnterChain" } ] },
+    "goToParentChain": { "chains": [ { "chain": "goToParentChain" } ] },
+    "primaryActionChain": { "chains": [ { "chain": "primaryActionChain" } ] },
+    "secondaryActionChain": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "filterCriterionChanged": { "chains": [ { "chain": "filterChain" } ] },
+
+    "openComms": { "chains": [ { "chain": "openComms", "parameters": { "event": "{{ $event }}" } } ] },
+    "openDocs": { "chains": [ { "chain": "openDocs", "parameters": { "event": "{{ $event }}" } } ] },
+    "openPoActivities": { "chains": [ { "chain": "openPoActivities", "parameters": { "event": "{{ $event }}" } } ] },
+    "openExecProject": { "chains": [ { "chain": "openExecProject", "parameters": { "event": "{{ $event }}" } } ] },
+    "closeComms": { "chains": [ { "chain": "closeComms" } ] },
+    "closeDocs": { "chains": [ { "chain": "closeDocs" } ] },
+    "closePoActivities": { "chains": [ { "chain": "closePoActivities" } ] },
+
+    "addCommNote": { "chains": [ { "chain": "addCommNote" } ] },
+    "savePoActivity": { "chains": [ { "chain": "savePoActivity" } ] },
+    "printPage": { "chains": [ { "chain": "printPage" } ] }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": { "path": "oj-sp/general-overview-page/loader" },
+      "oj-sp-smart-search": { "path": "oj-sp/smart-search/loader" },
+      "oj-table": { "path": "ojs/ojtable" },
+      "oj-button": { "path": "ojs/ojbutton" },
+      "oj-drawer-popup": { "path": "ojs/ojdrawerpopup" },
+      "oj-input-text": { "path": "ojs/ojinputtext" },
+      "oj-text-area": { "path": "ojs/ojinputtext" },
+      "oj-input-date": { "path": "ojs/ojdatetimepicker" },
+      "oj-switch": { "path": "ojs/ojswitch" },
+      "oj-bind-text": { "path": "ojs/ojknockout" },
+      "oj-bind-if": { "path": "ojs/ojknockout" }
+    }
+  }
+}

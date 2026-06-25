@@ -1,0 +1,1528 @@
+{
+    "items": [
+        {
+            "TemplateName": "Pharmaceutical"
+        },
+        {
+            "TemplateName": "Medical Devices"
+        },
+        {
+            "TemplateName": "LS Documentation"
+        },
+        {
+            "TemplateName": "Subscription - Fitness"
+        },
+        {
+            "TemplateName": "Documentation"
+        },
+        {
+            "TemplateName": "S1 - Assemblies Class"
+        },
+        {
+            "TemplateName": "S1 Component Class"
+        },
+        {
+            "TemplateName": "Electronics And Computers"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "ATO Model"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "S1 - ATO Model Mfg"
+        },
+        {
+            "TemplateName": "S1 - ATO Options"
+        },
+        {
+            "TemplateName": "S1 - Assemblies"
+        },
+        {
+            "TemplateName": "S1 - Purchased Component"
+        },
+        {
+            "TemplateName": "S1 - ATO Model Class"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "S1 Option Class"
+        },
+        {
+            "TemplateName": "Finance_Items"
+        },
+        {
+            "TemplateName": "Healthcare"
+        },
+        {
+            "TemplateName": "Retail"
+        },
+        {
+            "TemplateName": "Medical_Supplies"
+        },
+        {
+            "TemplateName": "Service (Non Inv)"
+        },
+        {
+            "TemplateName": "Software"
+        },
+        {
+            "TemplateName": "Warranty_and_Services"
+        },
+        {
+            "TemplateName": "Fittings And Fastners"
+        },
+        {
+            "TemplateName": "WT Components"
+        },
+        {
+            "TemplateName": "PD Tablets"
+        },
+        {
+            "TemplateName": "Server Assembly"
+        },
+        {
+            "TemplateName": "Servers Mfg"
+        },
+        {
+            "TemplateName": "Ultra Server"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "WT Assembly"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "Robot Arm Assemblies"
+        },
+        {
+            "TemplateName": "Server Hard Disk"
+        },
+        {
+            "TemplateName": "Tablet Accessories"
+        },
+        {
+            "TemplateName": "Tablet Assemblies"
+        },
+        {
+            "TemplateName": "Slimline Tablet"
+        },
+        {
+            "TemplateName": "Slimline 002"
+        },
+        {
+            "TemplateName": "Vision Server Options"
+        },
+        {
+            "TemplateName": "Power Server - Serial Controlled"
+        },
+        {
+            "TemplateName": "Robot Arm Parts"
+        },
+        {
+            "TemplateName": "FG - Design Items"
+        },
+        {
+            "TemplateName": "Needle and Blood"
+        },
+        {
+            "TemplateName": "Paint"
+        },
+        {
+            "TemplateName": "Tablet Cases"
+        },
+        {
+            "TemplateName": "Commerce Cloud"
+        },
+        {
+            "TemplateName": "Tablet Components"
+        },
+        {
+            "TemplateName": "Printers"
+        },
+        {
+            "TemplateName": "Maintenance Items"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "WT ATO"
+        },
+        {
+            "TemplateName": "WT Option Class"
+        },
+        {
+            "TemplateName": "WT PTO"
+        },
+        {
+            "TemplateName": "Asset/Expense Item"
+        },
+        {
+            "TemplateName": "Tablet Slimline Models"
+        },
+        {
+            "TemplateName": "Tablet ATO Option Class"
+        },
+        {
+            "TemplateName": "SlimlineAir Template"
+        },
+        {
+            "TemplateName": "SlimlineMini Template"
+        },
+        {
+            "TemplateName": "Slimline Tablet Template"
+        },
+        {
+            "TemplateName": "Server Components"
+        },
+        {
+            "TemplateName": "Service Items (Time Unit)"
+        },
+        {
+            "TemplateName": "Server Chassis"
+        },
+        {
+            "TemplateName": "Server Processors"
+        },
+        {
+            "TemplateName": "Electronic Components"
+        },
+        {
+            "TemplateName": "Server RAM"
+        },
+        {
+            "TemplateName": "Cardio Equipment"
+        },
+        {
+            "TemplateName": "Fitness Accessories"
+        },
+        {
+            "TemplateName": "VR Trainers"
+        },
+        {
+            "TemplateName": "Ellipticals"
+        },
+        {
+            "TemplateName": "Platino"
+        },
+        {
+            "TemplateName": "Fitness Phantom"
+        },
+        {
+            "TemplateName": "Drink Ingredients"
+        },
+        {
+            "TemplateName": "Fitness Components"
+        },
+        {
+            "TemplateName": "Fitness Assembly"
+        },
+        {
+            "TemplateName": "Treadmills"
+        },
+        {
+            "TemplateName": "Oro"
+        },
+        {
+            "TemplateName": "Drink Products"
+        },
+        {
+            "TemplateName": "Supremo"
+        },
+        {
+            "TemplateName": "Warranty Fitnes"
+        },
+        {
+            "TemplateName": "Fitness Option Class"
+        },
+        {
+            "TemplateName": "FB Consumer Products"
+        },
+        {
+            "TemplateName": "FB Formulas"
+        },
+        {
+            "TemplateName": "Strength Training"
+        },
+        {
+            "TemplateName": "FB Ingredients"
+        },
+        {
+            "TemplateName": "FB Packaging"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Service Item"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ANAND PO ITEM"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Test"
+        },
+        {
+            "TemplateName": "001_Purchased Item"
+        },
+        {
+            "TemplateName": "APPU_PO_ITEM"
+        },
+        {
+            "TemplateName": "Polo - Short Sleeve"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Planning Item"
+        },
+        {
+            "TemplateName": "Kit"
+        },
+        {
+            "TemplateName": "Phantom Item"
+        },
+        {
+            "TemplateName": "Reference Item"
+        },
+        {
+            "TemplateName": "ATO Item"
+        },
+        {
+            "TemplateName": "Freight"
+        },
+        {
+            "TemplateName": "Product Family"
+        },
+        {
+            "TemplateName": "Configured Item"
+        },
+        {
+            "TemplateName": "ATO Model - Purchased"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Finished Goods"
+        },
+        {
+            "TemplateName": "Contract Manufacturing Service Component"
+        },
+        {
+            "TemplateName": "ATO Model - Manufactured"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        },
+        {
+            "TemplateName": "PTO Model"
+        },
+        {
+            "TemplateName": "ATO Option Class"
+        },
+        {
+            "TemplateName": "PTO Option Class"
+        },
+        {
+            "TemplateName": "Finished Goods"
+        },
+        {
+            "TemplateName": "Purchased Item"
+        },
+        {
+            "TemplateName": "Supply Item"
+        },
+        {
+            "TemplateName": "Outside Processing Item"
+        },
+        {
+            "TemplateName": "Subassembly"
+        }
+    ],
+    "count": 500,
+    "hasMore": true,
+    "limit": 500,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemTemplates",
+            "name": "itemTemplates",
+            "kind": "collection"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemTemplates/action/copyTemplates",
+            "name": "copyTemplates",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemTemplates/action/createSeededTemplate",
+            "name": "createSeededTemplate",
+            "kind": "other"
+        }
+    ]
+}

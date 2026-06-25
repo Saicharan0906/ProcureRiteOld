@@ -1,0 +1,18 @@
+{
+    "parameters":
+    {
+        // "ProcurementBUId": 300000046987012,
+        "ProcurementBU": "US1 Business Unit",  
+        // "NegotiationTypeId": "5",
+        "NegotiationType": "RFQ",
+        // "NegotiationStyleId": "1",
+        "NegotiationStyle": "Standard Negotiation",
+        "NegotiationTemplate": "IT Upgrade - Team Scoring",
+        "CurrencyCode": "USD",
+        // "OpenDate":"2025-05-27",
+        "Currency": "US Dollar",
+        "Buyer" : "Developer, Rite",
+        //  "CloseDate": "2025-07-27",
+        "TwoStageEvaluationFlag": false
+    }
+}

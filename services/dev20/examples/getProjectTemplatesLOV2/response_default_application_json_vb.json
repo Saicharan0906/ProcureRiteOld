@@ -1,0 +1,2136 @@
+{
+    "items": [
+        {
+            "ProjectTemplateId": 300001444304541,
+            "TemplateName": "Excel Utility Project Template Updation",
+            "TemplateNumber": "EUPTU",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001444304541",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001444304541",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000642305206,
+            "TemplateName": "Testning 2",
+            "TemplateNumber": "Test2",
+            "OrganizationName": "Accounting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000642305206",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000642305206",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001583622854,
+            "TemplateName": "Project Template2",
+            "TemplateNumber": "PT2",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622854",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622854",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001583622878,
+            "TemplateName": "Project Template4",
+            "TemplateNumber": "PT4",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622878",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622878",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000640934948,
+            "TemplateName": "HTL India COR Capitalization in Pro",
+            "TemplateNumber": "T, HTL IN COR CAP INPR 01",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000640934948",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000640934948",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001583622887,
+            "TemplateName": "Project Template3",
+            "TemplateNumber": "PT3",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622887",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622887",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690941154,
+            "TemplateName": "MMX Project Template",
+            "TemplateNumber": "MMX Project Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690941154",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690941154",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001583622897,
+            "TemplateName": "Project Template5",
+            "TemplateNumber": "PT5",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622897",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583622897",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697913091,
+            "TemplateName": "P_Billable with no burden",
+            "TemplateNumber": "TEMP2025",
+            "OrganizationName": "Consulting South US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697913091",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697913091",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690947094,
+            "TemplateName": "Project Template Test",
+            "TemplateNumber": "Project Template Test",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690947094",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690947094",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001698003113,
+            "TemplateName": "Resource Template",
+            "TemplateNumber": "Resource Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001698003113",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001698003113",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701048963,
+            "TemplateName": "RITE_Project template_billing ,burden_US",
+            "TemplateNumber": "2022",
+            "OrganizationName": "RITE US PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048963",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048963",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701422875,
+            "TemplateName": "Sample Project Template",
+            "TemplateNumber": "SPT123",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701422875",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701422875",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000594846127,
+            "TemplateName": "T-Template",
+            "TemplateNumber": "T-Template",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000594846127",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000594846127",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690515939,
+            "TemplateName": "INDIA-Capitalization",
+            "TemplateNumber": "1000",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690515939",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690515939",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001700862288,
+            "TemplateName": "RR_SAMPLE_PROJECT",
+            "TemplateNumber": "RR_SAMPLE_PROJECT",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862288",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862288",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701048983,
+            "TemplateName": "RITE_Project template_billing ,burden_IND",
+            "TemplateNumber": "2023",
+            "OrganizationName": "RITE IND PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048983",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048983",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001709160008,
+            "TemplateName": "ISRO Project Template",
+            "TemplateNumber": "ISRO Project Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001709160008",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001709160008",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001699195770,
+            "TemplateName": "OAK PPM Project Template",
+            "TemplateNumber": "OAK PPM Project Template",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001699195770",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001699195770",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001705323331,
+            "TemplateName": "Stallion Project Template",
+            "TemplateNumber": "Stallion Project Template",
+            "OrganizationName": "Bangalore",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001705323331",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001705323331",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001709159964,
+            "TemplateName": "TEST13052025",
+            "TemplateNumber": "TEST1305",
+            "OrganizationName": "RITE IND PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001709159964",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001709159964",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001731850090,
+            "TemplateName": "RS IN Project Template",
+            "TemplateNumber": "RS IN Project Template",
+            "OrganizationName": "Staffing India",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001731850090",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001731850090",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690455301,
+            "TemplateName": "MMX-Capital-Template",
+            "TemplateNumber": "MMX-Capital-Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690455301",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690455301",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001497715297,
+            "TemplateName": "Test Template",
+            "TemplateNumber": "Test Template",
+            "OrganizationName": "Consulting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001497715297",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001497715297",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690543640,
+            "TemplateName": "billing-123-project",
+            "TemplateNumber": "123",
+            "OrganizationName": "111-FINANCE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690543640",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690543640",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001583610130,
+            "TemplateName": "Project Test1",
+            "TemplateNumber": "PT1",
+            "OrganizationName": "US1 Business Unit",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583610130",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001583610130",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697682869,
+            "TemplateName": "Test_Template",
+            "TemplateNumber": "Test_Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697682869",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697682869",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001699958577,
+            "TemplateName": "AA_STL",
+            "TemplateNumber": "AA_STL",
+            "OrganizationName": "AA_STL_Department1",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001699958577",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001699958577",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001700862248,
+            "TemplateName": "RR_SAMPLE_TEMPLATE",
+            "TemplateNumber": "RR_SAMPLE_TEMPLATE",
+            "OrganizationName": "BOULT AUDIO BUSINESS UNITS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862248",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862248",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001706126183,
+            "TemplateName": "Creation of Project Templates with Excel Utility",
+            "TemplateNumber": "COPTWEU",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126183",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126183",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690947208,
+            "TemplateName": "Test Template BC",
+            "TemplateNumber": "Test Template BC",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690947208",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690947208",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000642305189,
+            "TemplateName": "testing",
+            "TemplateNumber": "test_123",
+            "OrganizationName": "Accounting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000642305189",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000642305189",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001696342290,
+            "TemplateName": "Demo Project Template",
+            "TemplateNumber": "Demo Project Template",
+            "OrganizationName": "Accounting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001696342290",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001696342290",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001696949516,
+            "TemplateName": "Precision Project Template",
+            "TemplateNumber": "Precision Project Temp",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001696949516",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001696949516",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697219455,
+            "TemplateName": "Precision Template",
+            "TemplateNumber": "Precision Template",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697219455",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697219455",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697683058,
+            "TemplateName": "Oil Rig Manufacturing Template",
+            "TemplateNumber": "Oil Rig Manufacturing Tem",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697683058",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697683058",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697912974,
+            "TemplateName": "P_US1 Billable with no burden",
+            "TemplateNumber": "123123",
+            "OrganizationName": "Consulting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697912974",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697912974",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701048900,
+            "TemplateName": "RITE_PROJECT TEMPLATE_BILLING_IND",
+            "TemplateNumber": "2020",
+            "OrganizationName": "RITE IND PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048900",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048900",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701048919,
+            "TemplateName": "RITE_PROJECT TEMPLATE_BILLING_US",
+            "TemplateNumber": "2021",
+            "OrganizationName": "RITE US PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048919",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701048919",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697251208,
+            "TemplateName": "BOULT AUDIO PROJECT TEMPLATE",
+            "TemplateNumber": "BOULT AUDIO PROJECT TEMPL",
+            "OrganizationName": "BOULT AUDIO BUSINESS UNITS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697251208",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697251208",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001697913124,
+            "TemplateName": "T Billable Projects",
+            "TemplateNumber": "T_Billable_Project",
+            "OrganizationName": "AA_STL_Department1",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697913124",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001697913124",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701049033,
+            "TemplateName": "RITE_Project Template_Capitalization_IND",
+            "TemplateNumber": "2024",
+            "OrganizationName": "RITE IND PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701049033",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701049033",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701063742,
+            "TemplateName": "N M,",
+            "TemplateNumber": "NM",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701063742",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701063742",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001706126200,
+            "TemplateName": "Excel Utility Project Template Creation",
+            "TemplateNumber": "EUPTC",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126200",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126200",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001701049055,
+            "TemplateName": "RITE_Project Template_Capitalization_US",
+            "TemplateNumber": "2025",
+            "OrganizationName": "RITE US PU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701049055",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001701049055",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001762829444,
+            "TemplateName": "RS IN LLP Billing Template",
+            "TemplateNumber": "RS IN LLP Billing Templat",
+            "OrganizationName": "Managed Services Oracle",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001762829444",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001762829444",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001515009289,
+            "TemplateName": "Test Temp1",
+            "TemplateNumber": "Test Temp1",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001515009289",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001515009289",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001516233951,
+            "TemplateName": "US Capital Project Template",
+            "TemplateNumber": "US Capital Project Templa",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001516233951",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001516233951",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001517105733,
+            "TemplateName": "INDIA Capital Project Tem",
+            "TemplateNumber": "INDIA Capital Project Tem",
+            "OrganizationName": "OAK Purchasing",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001517105733",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001517105733",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001517112214,
+            "TemplateName": "INDIA Billing Project Template",
+            "TemplateNumber": "INDIA Billing Project Tem",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001517112214",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001517112214",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690455493,
+            "TemplateName": "MMX-Billing-Template",
+            "TemplateNumber": "MMX-Billing-Template",
+            "OrganizationName": "MMX-Mobile Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690455493",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690455493",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001690934738,
+            "TemplateName": "MMX Budgetary Control Billable Template",
+            "TemplateNumber": "MMX Budgetary Control Bil",
+            "OrganizationName": "MMX-Operational Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690934738",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001690934738",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001691635994,
+            "TemplateName": "ORG-TEMPLATE",
+            "TemplateNumber": "ORG-TEMPLATE",
+            "OrganizationName": "ORG-PROJECT & EXP ORG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001691635994",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001691635994",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001700862317,
+            "TemplateName": "TT_SAMPLE",
+            "TemplateNumber": "TT_SAMPLE",
+            "OrganizationName": "Accounting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862317",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001700862317",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001706126382,
+            "TemplateName": "TEST for DELETE",
+            "TemplateNumber": "TED",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126382",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001706126382",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300001745723492,
+            "TemplateName": "RS IN LLP Project Template",
+            "TemplateNumber": "RS IN LLP Project Templat",
+            "OrganizationName": "Managed Services Oracle",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001745723492",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300001745723492",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000309120137,
+            "TemplateName": "OAK_BURDENING",
+            "TemplateNumber": "OAK_BURDENING",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000309120137",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000309120137",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000311530600,
+            "TemplateName": "OAK_GROUP",
+            "TemplateNumber": "OAK_GROUP",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311530600",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311530600",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000303435660,
+            "TemplateName": "OAK_CAPITAL",
+            "TemplateNumber": "OAK_CAPITAL",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303435660",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303435660",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000303726638,
+            "TemplateName": "OAK_BILLING",
+            "TemplateNumber": "OAK_BILLING",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303726638",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303726638",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000311531094,
+            "TemplateName": "OAK_EXP_TYPE_GROUP",
+            "TemplateNumber": "OAK_EXP_TYPE_GROUP",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311531094",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311531094",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000311876926,
+            "TemplateName": "OAK_CAP_SG_Y",
+            "TemplateNumber": "OAK_CAP_SG_Y",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311876926",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000311876926",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000303726714,
+            "TemplateName": "OAK_BILLING_V1",
+            "TemplateNumber": "OAK_BILLING_V1",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303726714",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303726714",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000310697764,
+            "TemplateName": "OAK_CAPITAL_MERGE",
+            "TemplateNumber": "OAK_CAPITAL_MERGE",
+            "OrganizationName": "OAK PPM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000310697764",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000310697764",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000303435611,
+            "TemplateName": "OAK_INDIRECT",
+            "TemplateNumber": "OAK_INDIRECT",
+            "OrganizationName": "OAK_FIN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303435611",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000303435611",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000192856104,
+            "TemplateName": "US Internal no Burden- Business HR Transformation",
+            "TemplateNumber": "TIS10007",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000192856104",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000192856104",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000216161120,
+            "TemplateName": "US_Internal_no_Burden_EPM_Integration",
+            "TemplateNumber": "TIS10009",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000216161120",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000216161120",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000222093066,
+            "TemplateName": "US Internal Capital Upstream Well Pad Construction Template",
+            "TemplateNumber": "TIS10025",
+            "OrganizationName": "Global Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222093066",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222093066",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000222104692,
+            "TemplateName": "US_Internal_Capital_Upstream_Well_Drilling_and_Completion_no_burden",
+            "TemplateNumber": "TIS10020",
+            "OrganizationName": "Global Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222104692",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222104692",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000224897758,
+            "TemplateName": "US Billable with Multilevel PRBS for PEM Integration",
+            "TemplateNumber": "TCS10009",
+            "OrganizationName": "Consulting South US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000224897758",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000224897758",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000222126483,
+            "TemplateName": "US Internal Capital Upstream Separator & Storage Tanks Project Template",
+            "TemplateNumber": "TIS10030",
+            "OrganizationName": "Global Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222126483",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000222126483",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000216161138,
+            "TemplateName": "US_Internal_Capital_no_Burden_EPM_Integration",
+            "TemplateNumber": "TIS10010",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000216161138",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000216161138",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000069460922,
+            "TemplateName": "US Internal Billable Capital no Burden",
+            "TemplateNumber": "TIS10001",
+            "OrganizationName": "Global Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069460922",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069460922",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000069461683,
+            "TemplateName": "US Internal Capital with Burden",
+            "TemplateNumber": "TIS10005",
+            "OrganizationName": "Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461683",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461683",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052496705,
+            "TemplateName": "US East Billable no burden",
+            "TemplateNumber": "TCS10002",
+            "OrganizationName": "Consulting East US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052496705",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052496705",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000069461373,
+            "TemplateName": "US Internal Capital no Burden",
+            "TemplateNumber": "TIS10003",
+            "OrganizationName": "Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461373",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461373",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000069461525,
+            "TemplateName": "US Internal with Burden",
+            "TemplateNumber": "TIS10004",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461525",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461525",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000105606105,
+            "TemplateName": "US Billable no burden - Capital",
+            "TemplateNumber": "TCSCP001",
+            "OrganizationName": "Consulting South US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000105606105",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000105606105",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000049854111,
+            "TemplateName": "US South Billable no burden",
+            "TemplateNumber": "TCS10001",
+            "OrganizationName": "Consulting South US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000049854111",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000049854111",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052497309,
+            "TemplateName": "US North Billable no Burden",
+            "TemplateNumber": "TCS10004",
+            "OrganizationName": "Consulting North US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497309",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497309",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052608797,
+            "TemplateName": "US Billable with Burden",
+            "TemplateNumber": "TCS10005",
+            "OrganizationName": "Consulting West US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052608797",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052608797",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052609230,
+            "TemplateName": "US Billable no Burden - Integrated",
+            "TemplateNumber": "TCSIP001",
+            "OrganizationName": "Consulting East US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052609230",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052609230",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052497144,
+            "TemplateName": "US West Billable no Burden",
+            "TemplateNumber": "TCS10003",
+            "OrganizationName": "Consulting West US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497144",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497144",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000085878132,
+            "TemplateName": "US South Billable no Burden - Document Space",
+            "TemplateNumber": "TCS10006",
+            "OrganizationName": "Consulting South US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000085878132",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000085878132",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000052497461,
+            "TemplateName": "DO NOT USE",
+            "TemplateNumber": "DO NOT USE",
+            "OrganizationName": "Consulting West US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497461",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000052497461",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000069461224,
+            "TemplateName": "US Internal no Burden",
+            "TemplateNumber": "TIS10002",
+            "OrganizationName": "Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461224",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000069461224",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000106302106,
+            "TemplateName": "US Billable - Integrated Reduced Plan",
+            "TemplateNumber": "TCSIP002",
+            "OrganizationName": "Consulting East US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000106302106",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000106302106",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000122896398,
+            "TemplateName": "US1 Billable with Burden",
+            "TemplateNumber": "TCS10007",
+            "OrganizationName": "Consulting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000122896398",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000122896398",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000122896427,
+            "TemplateName": "US1 Billable no Burden",
+            "TemplateNumber": "TCS10008",
+            "OrganizationName": "Consulting US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000122896427",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000122896427",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000163918699,
+            "TemplateName": "US Internal capital with Capital Tasks - no burden",
+            "TemplateNumber": "TIS10006",
+            "OrganizationName": "Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000163918699",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000163918699",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000184965639,
+            "TemplateName": "IN South Billable no burden",
+            "TemplateNumber": "TCSIN10001",
+            "OrganizationName": "Consulting South IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000184965639",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000184965639",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092167,
+            "TemplateName": "IN Billable no burden - Capital",
+            "TemplateNumber": "TCSINCP001",
+            "OrganizationName": "Consulting South IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092167",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092167",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092313,
+            "TemplateName": "IN South Billable no Burden - Document Space",
+            "TemplateNumber": "TCSIN10006",
+            "OrganizationName": "Consulting South IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092313",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092313",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092346,
+            "TemplateName": "IN Internal Billable Capital no Burden",
+            "TemplateNumber": "TISIN10001",
+            "OrganizationName": "India Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092346",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092346",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185150983,
+            "TemplateName": "IN Internal no Burden",
+            "TemplateNumber": "TISIN10002",
+            "OrganizationName": "India Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185150983",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185150983",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185151380,
+            "TemplateName": "IN Internal with Burden",
+            "TemplateNumber": "TISIN10004",
+            "OrganizationName": "India Applications and Services",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185151380",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185151380",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092072,
+            "TemplateName": "IN West Billable no Burden",
+            "TemplateNumber": "TCSIN10003",
+            "OrganizationName": "Consulting West IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092072",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092072",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185098215,
+            "TemplateName": "Do not use -  IN",
+            "TemplateNumber": "Do not use -  IN",
+            "OrganizationName": "India Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185098215",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185098215",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185792264,
+            "TemplateName": "IN Billable with Burden",
+            "TemplateNumber": "TCSIN10005",
+            "OrganizationName": "Consulting West IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185792264",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185792264",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092031,
+            "TemplateName": "IN East Billable no burden",
+            "TemplateNumber": "TCSIN10002",
+            "OrganizationName": "Consulting East IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092031",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092031",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185092111,
+            "TemplateName": "IN North Billable no Burden",
+            "TemplateNumber": "TCSIN10004",
+            "OrganizationName": "Consulting North IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092111",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185092111",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185098267,
+            "TemplateName": "IN  Internal capital with Capital Tasks - no burden",
+            "TemplateNumber": "TISIN10006",
+            "OrganizationName": "India Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185098267",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185098267",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185146396,
+            "TemplateName": "IN Internal Capital no Burden",
+            "TemplateNumber": "TISIN10003",
+            "OrganizationName": "India Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185146396",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185146396",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185148541,
+            "TemplateName": "IN Internal Capital with Burden",
+            "TemplateNumber": "TISIN10005",
+            "OrganizationName": "India Data Center Operations",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185148541",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185148541",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000185809238,
+            "TemplateName": "IN Billable no Burden - Integrated",
+            "TemplateNumber": "TCSINIP001",
+            "OrganizationName": "Consulting East IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185809238",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000185809238",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "ProjectTemplateId": 300000195965271,
+            "TemplateName": "US Internal Billable Capital no Burden with Updated RBS",
+            "TemplateNumber": "TIS10008",
+            "OrganizationName": "Global Networks",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000195965271",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV/300000195965271",
+                    "name": "projectTemplatesLOV",
+                    "kind": "item"
+                }
+            ]
+        }
+    ],
+    "count": 106,
+    "hasMore": false,
+    "limit": 110,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/projectTemplatesLOV",
+            "name": "projectTemplatesLOV",
+            "kind": "collection"
+        }
+    ]
+}

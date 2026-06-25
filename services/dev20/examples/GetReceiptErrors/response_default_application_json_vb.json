@@ -1,0 +1,78 @@
+{
+    "items": [
+        {
+            "InterfaceErrorId": 98114,
+            "InterfaceHeaderId": 300001701984500,
+            "InterfaceLineId": 300001701984501,
+            "BatchId": 567613,
+            "ErrorMessage": "You cannot receive PO shipment  because it is not in Approved status.",
+            "ErrorMessageName": "RCV_ASN_SHIPMT_NOT_APPROVED",
+            "ErrorType": "ERROR",
+            "ColumnName": "DOCUMENT_SHIPMENT_LINE_NUM",
+            "TableName": "RCV_TRANSACTIONS_INTERFACE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501/child/processingErrors/98114",
+                    "name": "processingErrors",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501/child/processingErrors/98114",
+                    "name": "processingErrors",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501",
+                    "name": "lines",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "InterfaceErrorId": 98115,
+            "InterfaceHeaderId": 300001701984500,
+            "InterfaceLineId": 300001701984501,
+            "BatchId": 567613,
+            "ErrorMessage": "The ship-to location  must match the ship-to location on the purchase order.",
+            "ErrorMessageName": "RCV_ASN_INVAL_SHIP_TO_LOC",
+            "ErrorType": "ERROR",
+            "ColumnName": "SHIP_TO_LOCATION_CODE",
+            "TableName": "RCV_TRANSACTIONS_INTERFACE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501/child/processingErrors/98115",
+                    "name": "processingErrors",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501/child/processingErrors/98115",
+                    "name": "processingErrors",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501",
+                    "name": "lines",
+                    "kind": "item"
+                }
+            ]
+        }
+    ],
+    "count": 2,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/receivingReceiptRequests/300001701984500/child/lines/300001701984501/child/processingErrors",
+            "name": "processingErrors",
+            "kind": "collection"
+        }
+    ]
+}

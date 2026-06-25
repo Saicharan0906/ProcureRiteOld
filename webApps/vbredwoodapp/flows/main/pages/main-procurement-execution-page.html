@@ -1,0 +1,362 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Procurement Execution — Redwood oj-sp-general-overview-page, structured like the
+     Project Procurement Plan page. Smart search in the banner; execution lines from ORDS
+     getPDSCExecuteDetails; project->BU/Org cascade from direct Fusion REST (ORDS fallback).
+     Bulk Actions (Purchase Requisition / Purchase Order / Negotiation / Initiate Supply Plan)
+     act on the selected rows. PO/Req status is pulled LIVE from Fusion when the grid loads
+     (filterChain.enrichLiveStatus) — so there is no manual "Refresh ERP" button. -->
+
+<oj-sp-general-overview-page
+  id="oj_pexec_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.display="off"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by requisition / PO / negotiation number, item...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band (Oracle "Import and Load Data" metrics strip). -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.execLinesAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Requisitions</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.countTruthy($variables.execLinesAllArray, 'purchase_requisition') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Purchase Orders</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.countTruthy($variables.execLinesAllArray, 'purchase_order') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Negotiations</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.countTruthy($variables.execLinesAllArray, 'negotiation') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <!-- Grid action toolbar (CrewRite-style, matches the Plan page): bulk-action buttons here as
+         a row — NOT in the header "…". Acts on the rows selected in the data-grid. -->
+    <div class="oj-flex oj-sm-align-items-center" style="gap:6px;padding:8px 16px;border-bottom:1px solid #eceff1;flex-wrap:wrap;">
+      <!-- Left cluster = icon-only grid operations (CrewRite/CrewTime style); hover for labels. -->
+      <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.execTbRefresh ]]" title="Reload the project's execution lines">
+        <span slot="startIcon" class="oj-ux-ico-refresh"></span>Refresh
+      </oj-button>
+      <oj-button display="icons" chroming="outlined" on-oj-action="[[ function(event) { $page.functions.exportExecCsv($page.variables.execLinesArray) } ]]" title="Export to CSV (Excel)">
+        <span slot="startIcon" class="oj-ux-ico-download"></span>Export
+      </oj-button>
+      <span style="width:1px;align-self:stretch;background:#dfe3e8;margin:2px 4px;"></span>
+      <span class="oj-typography-body-sm" style="color:#5a6b7b;font-weight:600;white-space:nowrap;">
+        <oj-bind-text value="[[ ($variables.execLinesArray || []).length + ' items' ]]"></oj-bind-text>
+      </span>
+      <div style="flex:1 1 auto;"></div>
+      <!-- Right cluster = ALL actions as individual TEXT buttons (no 3-dot overflow, no icons). -->
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.execTbSupply ]]" title="Initiate Supply Plan for the selected lines">Initiate Supply Plan</oj-button>
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.execTbPr ]]" title="Create a Purchase Requisition for the selected lines">Purchase Requisition</oj-button>
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.execTbPo ]]" title="Create a Purchase Order for the selected lines">Purchase Order</oj-button>
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.execTbNeg ]]" title="Create a Negotiation for the selected lines">Negotiation</oj-button>
+    </div>
+
+    <!-- ═══ Read-only editable-style data-grid (parity with the Plan grid). Provider stack:
+         ArrayDataProvider(execLinesArray, key execute_id) -> RowDataGridProvider
+         ($page.functions.initExecGridData, rebuilt in filterChain). Row selection drives the
+         toolbar bulk actions via gridSelection -> execSelectedRows. Columns are not editable. ═══ -->
+    <oj-data-grid
+      id="execLinesGrid"
+      aria-label="Procurement Execution lines"
+      data="[[ $variables.execGridData ]]"
+      style="width:100%;height:calc(100vh - 300px);min-height:460px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      selection="{{ $variables.gridSelection }}"
+      selection-mode.row="multiple"
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="list-header-label">
+
+      <!-- Clickable header = client-side sort (toggles asc/desc, shows a caret), like the Plan grid. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortExecByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.execSortField && $variables.execSortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.execSortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]" style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+        <!-- 3 line_type (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 3 ]]">
+          <span :class="[[ $functions.lineTypeClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 6 item_desc (semibold) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 6 ]]">
+          <span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 13 status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 13 ]]">
+          <span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 22/23/24 dates -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 22 || cell.item.columnIndex === 23 || cell.item.columnIndex === 24 ]]">
+          <oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text>
+        </oj-bind-if>
+        <!-- 26 supply_plan_initiated (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 26 ]]">
+          <span :class="[[ $functions.yesNoClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- everything else: plain text -->
+        <oj-bind-if test="[[ cell.item.columnIndex !== 3 && cell.item.columnIndex !== 6 && cell.item.columnIndex !== 13 && cell.item.columnIndex !== 22 && cell.item.columnIndex !== 23 && cell.item.columnIndex !== 24 && cell.item.columnIndex !== 26 ]]">
+          <oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text>
+        </oj-bind-if>
+      </template>
+    </oj-data-grid>
+
+  </div>
+  </div>
+
+  <!-- ═══ Create Purchase Requisition — Redwood side drawer. Opened from the Actions menu
+       ("Purchase Requisition") on the selected ready lines. Preparer / Requester / Destination
+       Org apply to the whole requisition (one PR = one preparer); the staged lines are shown
+       read-only with their Order Qty (defaulted to each line's remaining quantity) and Price.
+       Create -> Fusion createRequisition (purchaseRequisitions POST), then ORDS sync
+       (postPDSCGetReqDetailsForExec) + optimistic grid update. ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.prDrawerOpen }}" style="width: min(860px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">Create Purchase Requisition</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closePrDrawer ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <div class="oj-typography-body-sm" style="color:#5a6b7b;margin-bottom:12px;">
+          <oj-bind-text value="[[ 'Requisitioning BU: ' + ($variables.planHeader.businessUnit || '-') + '   •   ' + $variables.prLinesArray.length + ' line(s)' ]]"></oj-bind-text>
+        </div>
+
+        <oj-form-layout label-edge="inside" max-columns="2" column-gap="20px">
+          <oj-select-single label-hint="Preparer" data="[[ $variables.personADP ]]"
+            item-text="person_name" value="{{ $variables.prForm.preparerId }}"
+            on-value-item-changed="[[ $listeners.prPreparerChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Requester" data="[[ $variables.personADP ]]"
+            item-text="person_name" value="{{ $variables.prForm.requesterId }}"
+            on-value-item-changed="[[ $listeners.prRequesterChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Destination Organization" data="[[ $variables.destOrgADP ]]"
+            item-text="organization_name" value="{{ $variables.prForm.destinationId }}"
+            on-value-item-changed="[[ $listeners.prDestOrgChanged ]]"></oj-select-single>
+        </oj-form-layout>
+
+        <div class="oj-typography-subheading-xs" style="margin:18px 0 6px;">Lines</div>
+        <oj-data-grid id="prLinesGrid" data="[[ $variables.prLinesGridData ]]"
+          style="width:100%;height:200px;min-height:120px;box-sizing:border-box;"
+          edit-mode="cellEdit" cell.editable="[[ $functions.lineCellEditable ]]"
+          on-oj-before-edit-end="[[ function(event) { $page.functions.onLineEditEnd(event, $page, 'pr') } ]]"
+          header.column.style="[[ $functions.lineColStyle ]]"
+          header.column.class-name="list-header-label">
+          <template slot="columnHeaderTemplate" data-oj-as="header">
+            <span style="white-space:nowrap;font-weight:600;"><oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text></span>
+          </template>
+          <template slot="cellTemplate" data-oj-as="cell">
+            <oj-bind-if test="[[ cell.item.columnIndex === 2 ]]">
+              <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-number class="editable" value="{{ cell.item.data.data }}" min="0"></oj-input-number></oj-bind-if>
+              <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+            </oj-bind-if>
+            <oj-bind-if test="[[ cell.item.columnIndex !== 2 ]]">
+              <span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+            </oj-bind-if>
+          </template>
+        </oj-data-grid>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closePrDrawer ]]">Cancel</oj-button>
+        <oj-button chroming="callToAction" on-oj-action="[[ $listeners.createRequisition ]]"
+          disabled="[[ $variables.prSaving ]]">Create Requisition</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- ═══ Create Purchase Order — Redwood side drawer. Opened from the Actions menu
+       ("Purchase Order") on the selected lines. Header (Currency / Buyer / Bill-To /
+       Supplier / Supplier Site / Supplier Email) applies to the whole PO; Supplier drives a
+       cascade that loads its Sites + Emails. Lines are shown read-only (Order Qty defaulted to
+       remaining). Create -> Fusion createPurchaseOrder (draftPurchaseOrders POST), then ORDS
+       sync (postPDSCGetPODetailsForExec) + optimistic grid update. ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.poDrawerOpen }}" style="width: min(900px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">Create Purchase Order</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closePoDrawer ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <div class="oj-typography-body-sm" style="color:#5a6b7b;margin-bottom:12px;">
+          <oj-bind-text value="[[ 'Procurement BU: ' + ($variables.planHeader.businessUnit || '-') + '   •   ' + $variables.poLinesArray.length + ' line(s)' ]]"></oj-bind-text>
+        </div>
+
+        <oj-form-layout label-edge="inside" max-columns="2" column-gap="20px">
+          <oj-select-single label-hint="Currency" data="[[ $variables.poCurrencyADP ]]"
+            item-text="CurrencyCode" value="{{ $variables.poForm.currencyCode }}"></oj-select-single>
+          <oj-select-single label-hint="Buyer" data="[[ $variables.poBuyerADP ]]"
+            item-text="Agent" value="{{ $variables.poForm.buyer }}"></oj-select-single>
+          <oj-select-single label-hint="Bill To Location" data="[[ $variables.poBillToADP ]]"
+            item-text="OrganizationName" value="{{ $variables.poForm.billToLocation }}"></oj-select-single>
+          <oj-select-single label-hint="Supplier" data="[[ $variables.poSupplierADP ]]"
+            item-text="vendor_name" value="{{ $variables.poForm.supplier }}"
+            on-value-item-changed="[[ $listeners.poSupplierChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Supplier Site" data="[[ $variables.poSiteADP ]]"
+            item-text="vendor_site_code" value="{{ $variables.poForm.supplierSite }}"></oj-select-single>
+          <oj-select-single label-hint="Supplier Email" data="[[ $variables.poEmailADP ]]"
+            item-text="supplier_email_address" value="{{ $variables.poForm.supplierEmailAddress }}"></oj-select-single>
+        </oj-form-layout>
+
+        <div class="oj-typography-subheading-xs" style="margin:18px 0 6px;">Lines</div>
+        <oj-data-grid id="poLinesGrid" data="[[ $variables.poLinesGridData ]]"
+          style="width:100%;height:200px;min-height:120px;box-sizing:border-box;"
+          edit-mode="cellEdit" cell.editable="[[ $functions.lineCellEditable ]]"
+          on-oj-before-edit-end="[[ function(event) { $page.functions.onLineEditEnd(event, $page, 'po') } ]]"
+          header.column.style="[[ $functions.lineColStyle ]]"
+          header.column.class-name="list-header-label">
+          <template slot="columnHeaderTemplate" data-oj-as="header">
+            <span style="white-space:nowrap;font-weight:600;"><oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text></span>
+          </template>
+          <template slot="cellTemplate" data-oj-as="cell">
+            <oj-bind-if test="[[ cell.item.columnIndex === 2 ]]">
+              <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-number class="editable" value="{{ cell.item.data.data }}" min="0"></oj-input-number></oj-bind-if>
+              <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+            </oj-bind-if>
+            <oj-bind-if test="[[ cell.item.columnIndex !== 2 ]]">
+              <span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+            </oj-bind-if>
+          </template>
+        </oj-data-grid>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closePoDrawer ]]">Cancel</oj-button>
+        <oj-button chroming="callToAction" on-oj-action="[[ $listeners.createPurchaseOrder ]]"
+          disabled="[[ $variables.poSaving ]]">Create Purchase Order</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- ═══ Create Negotiation / RFQ — Redwood side drawer. Opened from the Actions menu
+       ("Negotiation") on the selected lines. Type + Style drive a Template cascade. Create ->
+       Fusion createNegotiation (CreateNegotiationFromTemplate) -> updateNegotiation (title/dates)
+       -> addNegotiationLine per line -> ORDS postPDSCPopulateNegotiation, then optimistic grid
+       update. ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.negDrawerOpen }}" style="width: min(900px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">Create Negotiation</div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closeNegDrawer ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;min-height:0;overflow-y:auto;padding:16px 24px;">
+        <div class="oj-typography-body-sm" style="color:#5a6b7b;margin-bottom:12px;">
+          <oj-bind-text value="[[ 'Procurement BU: ' + ($variables.planHeader.businessUnit || '-') + '   •   ' + $variables.negLinesArray.length + ' line(s)' ]]"></oj-bind-text>
+        </div>
+
+        <oj-form-layout label-edge="inside" max-columns="2" column-gap="20px">
+          <oj-select-single label-hint="Negotiation Type" data="[[ $variables.negTypeADP ]]"
+            item-text="negotiation_display_name" value="{{ $variables.negForm.negotiationType }}"
+            on-value-item-changed="[[ $listeners.negTypeStyleChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Negotiation Style" data="[[ $variables.negStyleADP ]]"
+            item-text="style_name" value="{{ $variables.negForm.negotiationStyle }}"
+            on-value-item-changed="[[ $listeners.negTypeStyleChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Template" data="[[ $variables.negTemplateADP ]]"
+            item-text="auction_title" value="{{ $variables.negForm.negotiationTemplate }}"></oj-select-single>
+          <oj-select-single label-hint="Currency" data="[[ $variables.negCurrencyADP ]]"
+            item-text="CurrencyCode" value="{{ $variables.negForm.negotiationCurrency }}"></oj-select-single>
+          <oj-select-single label-hint="Buyer" data="[[ $variables.negBuyerADP ]]"
+            item-text="Agent" value="{{ $variables.negForm.buyer }}"></oj-select-single>
+          <oj-input-text label-hint="Title" value="{{ $variables.negForm.title }}"></oj-input-text>
+          <oj-input-date label-hint="Open Date" value="{{ $variables.negForm.opendate }}"></oj-input-date>
+          <oj-input-date label-hint="Close Date" value="{{ $variables.negForm.closedate }}"></oj-input-date>
+          <oj-input-text label-hint="Note to Suppliers" value="{{ $variables.negForm.notetoSupplier }}"></oj-input-text>
+        </oj-form-layout>
+
+        <div class="oj-typography-subheading-xs" style="margin:18px 0 6px;">Lines</div>
+        <oj-data-grid id="negLinesGrid" data="[[ $variables.negLinesGridData ]]"
+          style="width:100%;height:200px;min-height:120px;box-sizing:border-box;"
+          edit-mode="cellEdit" cell.editable="[[ $functions.lineCellEditable ]]"
+          on-oj-before-edit-end="[[ function(event) { $page.functions.onLineEditEnd(event, $page, 'neg') } ]]"
+          header.column.style="[[ $functions.lineColStyle ]]"
+          header.column.class-name="list-header-label">
+          <template slot="columnHeaderTemplate" data-oj-as="header">
+            <span style="white-space:nowrap;font-weight:600;"><oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text></span>
+          </template>
+          <template slot="cellTemplate" data-oj-as="cell">
+            <oj-bind-if test="[[ cell.item.columnIndex === 2 ]]">
+              <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-number class="editable" value="{{ cell.item.data.data }}" min="0"></oj-input-number></oj-bind-if>
+              <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+            </oj-bind-if>
+            <oj-bind-if test="[[ cell.item.columnIndex !== 2 ]]">
+              <span style="white-space:nowrap;"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+            </oj-bind-if>
+          </template>
+        </oj-data-grid>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-flex-end"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-button on-oj-action="[[ $listeners.closeNegDrawer ]]">Cancel</oj-button>
+        <oj-button chroming="callToAction" on-oj-action="[[ $listeners.createNegotiation ]]"
+          disabled="[[ $variables.negSaving ]]">Create Negotiation</oj-button>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- Initiate Supply Plan dialog: collects the forecast params; submitSupplyPlanChain builds the
+       full Forecast FBDI payload for the selected lines and posts to the OIC FORECAST_FBDI
+       integration (forecasts can only load via FBDI/OIC, not a synchronous Fusion REST). -->
+  <oj-dialog id="supplyPlanDialog" dialog-title="Initiate Supply Plan" style="width:min(620px,96vw);">
+    <div slot="body">
+      <div class="oj-typography-body-sm oj-sm-margin-2x-bottom" style="color:#5a6b7b;">
+        Loads a forecast for the selected line(s) into Oracle Supply Planning.
+      </div>
+      <oj-form-layout max-columns="2" label-edge="top" direction="row">
+        <oj-select-single label-hint="Source System Code" required="true" data="[[ $variables.sourceSystemADP ]]"
+          item-text="label" value="{{ $variables.supplyPlanForm.SourceSystemCode }}"></oj-select-single>
+        <oj-select-single label-hint="Bucket Type" required="true" data="[[ $variables.bucketTypeADP ]]"
+          item-text="label" value="{{ $variables.supplyPlanForm.BucketType }}"></oj-select-single>
+        <oj-select-single label-hint="Demand Class" data="[[ $variables.demandClassADP ]]"
+          item-text="label" value="{{ $variables.supplyPlanForm.DemandClass }}"></oj-select-single>
+        <oj-input-text label-hint="Forecast Designator" required="true"
+          value="{{ $variables.supplyPlanForm.ForecastDesignator }}"></oj-input-text>
+      </oj-form-layout>
+    </div>
+    <div slot="footer">
+      <oj-button chroming="callToAction" on-oj-action="[[ $listeners.submitSupplyPlan ]]">Create Supply Plan</oj-button>
+      <oj-button on-oj-action="[[ function() { document.getElementById('supplyPlanDialog').close(); } ]]">Close</oj-button>
+    </div>
+  </oj-dialog>
+
+</oj-sp-general-overview-page>

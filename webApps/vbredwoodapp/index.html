@@ -1,0 +1,228 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+
+<!DOCTYPE html>
+<html class="oj-html" lang="en">
+  <head>
+    <title>ProcureRite</title>
+    <meta charset="UTF-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link rel="icon" type="image/x-icon" href="resources/images/favicon-light.ico" />
+    <link rel="preconnect" href="https://static.oracle.com">
+    <!-- vb:inject id="headContent" theme="resources/css/dt.theme.redwood" -->
+    <style id="pr-overrides">
+      /* Taller teal banner to match Oracle SaaS proportions; keep the page within the
+         viewport so the wide grid scrolls inside its own area, not the whole page. */
+      oj-sp-general-overview-page {
+        --oj-sp-page-banner-height: 190px !important;
+        --oj-sp-theme-global-bkgd-banner-height: 260px !important;
+        max-width: 100% !important;
+      }
+      /* Full-width search bar (matches the Oracle "Import and Load Data" reference). The
+         container spans the banner; applied-filter pills wrap onto the row below it. */
+      oj-sp-smart-search .oj-sp-smart-search-container {
+        max-width: none !important;
+        width: 100% !important;
+      }
+      /* NOTE: do NOT put overflow-x:hidden on html/body or on the overview page —
+         it clips the banner's primary-action button (Add Line) at the right edge AND
+         suppresses the grid's horizontal scrollbar. The grid is instead contained by
+         giving oj-table its own bounded height (it scrolls internally), so the page
+         never needs to scroll/shift sideways. */
+      /* The white results surface is painted by oj-sp-collection-container, so the
+         floating-card treatment must go on THAT element (styling the slot wrapper did
+         nothing because the collection-container paints over it). L/R margin = the side
+         GAP (teal shows beside the card); negative top margin overlaps the banner;
+         rounded top corners + soft shadow = the elevated onboardrite look. slot=main
+         stays transparent and just contains the wide grid. */
+      oj-sp-general-overview-page [slot="main"] {
+        max-width: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box !important;
+        overflow-x: hidden !important;
+      }
+      /* Table column headers on ONE line + full cell text. These MUST live here in
+         index.html — the page-level .css file does not load in this app, so rules
+         placed there have no effect. oj-table is light-DOM so global CSS reaches it. */
+      #planLinesTable .list-header-label,
+      #planLinesTable .oj-table-column-header-text,
+      #planLinesTable .oj-table-column-header-cell {
+        white-space: nowrap !important;
+      }
+      #planLinesTable .oj-table-data-cell {
+        white-space: nowrap !important;
+      }
+      /* Header treatment for EVERY grid (global). nowrap on the header cell + label + text so
+         labels stay on one line; let the label sit in its own flex box (NO overflow:visible —
+         that made the label spill OVER the sort caret). Columns are sized wide enough that the
+         full label fits with the caret after it (see per-column widths). Never add padding/margin
+         to the header cell or sort-icon internals — that hides the columns. */
+      .list-header-label,
+      .oj-table-column-header-text,
+      .oj-table-column-header-cell {
+        white-space: nowrap !important;
+      }
+      .oj-table-data-cell { white-space: nowrap !important; }
+      /* Execution status pills (defined here; page .css does not load). */
+      .pexec-status { display:inline-block; padding:3px 10px; border-radius:12px; font-size:0.78rem; font-weight:600; white-space:nowrap; }
+      .pexec-status-ready { background:#e8f0fe; color:#174ea6; }
+      .pexec-status-req   { background:#fef7e0; color:#8a6d00; }
+      .pexec-status-nego  { background:#f3e8fd; color:#6b21a8; }
+      .pexec-status-po    { background:#e6f4ea; color:#137333; }
+      /* Generic semantic pills for grid cells (class-based — :style string bindings don't
+         apply in this app, so colour via :class). Used by the Plan grid for Critical /
+         Status / Line Type / Destination / Enable Expediting. */
+      .pr-pill { display:inline-block; padding:2px 10px; border-radius:12px; font-size:0.75rem; font-weight:600; line-height:1.5; white-space:nowrap; }
+      .pr-pill-red    { background:#fde7e7; color:#b3261e; }
+      .pr-pill-green  { background:#e3f3e6; color:#15683a; }
+      .pr-pill-amber  { background:#fdecd2; color:#8a5300; }
+      .pr-pill-blue   { background:#e3eefc; color:#1a4f8a; }
+      .pr-pill-grey   { background:#eceff1; color:#5a6b7b; }
+      .pr-pill-purple { background:#f3e8fd; color:#6b21a8; }
+      /* ── Editable Project Procurement Plan data-grid (#planLinesGrid) ──
+         Thin dark scrollbars (matches the user's reference): #475569 thumb on #e2e8f0
+         track, 12px webkit. Read-only cells/headers (Line #, Task #, Task Name, Item #)
+         get a subtle neutral tint so editable columns read as the active surface. */
+      #planLinesGrid .oj-datagrid-databody,
+      #planLinesGrid .oj-datagrid-scroller {
+        scrollbar-width: thin;
+        scrollbar-color: #475569 #e2e8f0;
+      }
+      #planLinesGrid .oj-datagrid-databody::-webkit-scrollbar,
+      #planLinesGrid .oj-datagrid-scroller::-webkit-scrollbar {
+        width: 12px; height: 12px;
+      }
+      #planLinesGrid .oj-datagrid-databody::-webkit-scrollbar-track,
+      #planLinesGrid .oj-datagrid-scroller::-webkit-scrollbar-track {
+        background: #e2e8f0;
+      }
+      #planLinesGrid .oj-datagrid-databody::-webkit-scrollbar-thumb,
+      #planLinesGrid .oj-datagrid-scroller::-webkit-scrollbar-thumb {
+        background: #475569; border-radius: 6px; border: 2px solid #e2e8f0;
+      }
+      #planLinesGrid .oj-read-only.oj-datagrid-cell,
+      #planLinesGrid .oj-datagrid-cell.oj-read-only {
+        background: #f6f8fa; color: #5a6b7b;
+      }
+      #planLinesGrid .oj-datagrid-header-cell-text { white-space: nowrap !important; }
+      /* Comfortable left/right inset for the banner content (title / search / chips /
+         Add Line), matching onboardrite's Programs page. The grid area (slot=main)
+         above gets the same 32px so the table lines up under the title. */
+      oj-sp-general-overview-page [class*="general-overview-page-header"] {
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+      }
+      /* Ensure the page-header color strip ("thread") stretches the full banner width */
+      [class*="header-strip"],
+      [class*="page-texture-strip"],
+      [class*="texture-strip"],
+      [class*="header-strip"] img,
+      [class*="texture-strip"] img {
+        background-size: 100% 100% !important;
+        background-repeat: no-repeat !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        object-fit: fill !important;
+      }
+      /* Quick-filter chips (Draft / Ready for Procurement / Critical). Defined here because
+         the page .css does not load and :style string bindings do not apply in this app;
+         class-based styling on light-DOM divs is reliable. */
+      .ppp-chiprow { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 32px 12px; align-items: center; }
+      .ppp-chiprow.is-hidden { display: none; }
+      .ppp-chip {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 5px 12px; border-radius: 16px; cursor: pointer;
+        font-size: 0.82rem; font-weight: 600; line-height: 1.1;
+        border: 1px solid #cfd6dd; background: #f1f4f6; color: #3a4a5a;
+        user-select: none; white-space: nowrap;
+      }
+      .ppp-chip:hover { background: #e6ebef; }
+      .ppp-chip.is-active { background: #0a4a5e; border-color: #0a4a5e; color: #ffffff; }
+      .ppp-chip.is-active-critical { background: #b3261e; border-color: #b3261e; color: #ffffff; }
+      /* KPI summary band (Oracle "Import and Load Data" metrics-strip pattern): a row of
+         info cards separated by vertical dividers, sitting at the TOP of the content card
+         above the quick-filter chips. Defined here because the page .css does not load. */
+      .ppp-kpi-row { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0; padding: 8px 32px 2px; }
+      .ppp-kpi-row.is-hidden { display: none; }
+      .ppp-kpi-card { padding: 1px 18px; border-right: 1px solid #e5e7eb; min-width: 92px; }
+      .ppp-kpi-card:first-child { padding-left: 0; }
+      .ppp-kpi-card:last-child { border-right: none; }
+      .ppp-kpi-label { font-size: 0.7rem; color: #5a6b7b; margin-bottom: 2px; white-space: nowrap; }
+      .ppp-kpi-value { font-size: 1.05rem; font-weight: 700; color: #1f2937; line-height: 1.1; white-space: nowrap; }
+      /* Side drawers (oj-drawer-popup edge="end") render full-viewport-height from the top,
+         which slid them UNDER the fixed ~48px global header bar and hid the drawer title.
+         Offset every side drawer to start just below the global header. Covers the likely
+         host class names + the element itself. */
+      oj-drawer-popup,
+      .oj-drawer-popup.oj-drawer-end,
+      .oj-drawer-popup.oj-drawer-popup-end,
+      .oj-drawer-popup-end {
+        top: 48px !important;
+        height: calc(100vh - 48px) !important;
+        max-height: calc(100vh - 48px) !important;
+      }
+      /* Left navigation drawer. shell-page.html references .ppp-nav-drawer / .ppp-nav-brand /
+         .ppp-nav-logo but they were never defined here (page .css does not load), so the drawer
+         collapsed to the logo's intrinsic size and the menu showed almost nothing. Give it a
+         fixed width + full height, and let the nav list fill and scroll. */
+      .ppp-nav-drawer {
+        width: 272px;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        background: #ffffff;
+        overflow: hidden;
+      }
+      .ppp-nav-brand {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        padding: 14px 20px !important;
+        border-bottom: 1px solid #eceff1 !important;
+      }
+      .ppp-nav-logo { width: auto !important; max-width: 188px !important; height: auto !important; max-height: 50px !important; object-fit: contain; display: block; }
+      .ppp-nav-drawer oj-navigation-list {
+        flex: 1 1 auto;
+        overflow-y: auto;
+        min-height: 0;
+        padding: 8px 0;
+      }
+      /* Menu rows (custom itemTemplate: li > a > icon + label). Comfortable rounded "pill"
+         rows with a clear teal selected state to match the app's dark-teal hero. */
+      .ppp-nav-drawer oj-navigation-list a {
+        display: flex; align-items: center; gap: 14px;
+        padding: 10px 16px; margin: 2px 8px; border-radius: 8px;
+        text-decoration: none; color: #3a4a5a; transition: background 0.12s ease;
+      }
+      .ppp-nav-drawer oj-navigation-list a:hover { background: #eef4f6; }
+      .ppp-nav-drawer .oj-navigationlist-item-icon { font-size: 1.2rem; color: #62748a; flex: 0 0 auto; }
+      .ppp-nav-drawer .oj-navigationlist-item-label { font-size: 0.9rem; font-weight: 600; color: #3a4a5a; letter-spacing: 0.1px; }
+      .ppp-nav-drawer .oj-selected a,
+      .ppp-nav-drawer .oj-navigationlist-item.oj-selected a { background: #e3f0f3; }
+      .ppp-nav-drawer .oj-selected .oj-navigationlist-item-icon { color: #0a4a5e; }
+      .ppp-nav-drawer .oj-selected .oj-navigationlist-item-label { color: #0a4a5e; font-weight: 700; }
+      /* ── Plan grid DETACHED (full-screen) view ──
+         Maximize the plan grid into a full-viewport overlay so users can see far more lines and
+         still add/edit/delete/save. Starts below the 48px global header. z-index 900 deliberately
+         keeps it BELOW the JET popup layer (~1000) so the Add/Edit drawer, inline-edit dropdowns
+         and the On-Hand dialog all float ABOVE the overlay and remain usable while detached.
+         Defined here because the page .css does not load and :style on oj-data-grid breaks its
+         initial height resolution (see PR-036) — a CSS class triggers JET's resize re-layout. */
+      .pp-detached-wrap {
+        position: fixed; top: 48px; left: 0; right: 0; bottom: 0;
+        z-index: 900; background: #ffffff;
+        padding: 10px 16px 16px; overflow: auto;
+        box-shadow: 0 -2px 12px rgba(0,0,0,.12);
+      }
+      .pp-detached-wrap oj-data-grid#planLinesGrid {
+        height: calc(100vh - 120px) !important;
+        min-height: 0 !important;
+      }
+    </style>
+  </head>
+  <body class="oj-body oj-rw-unified-app oj-sp-theme-global-mode-GH oj-sp-theme-global-pt-erp oj-sp-theme-global-mode-mixed"
+        style="--oj-sp-theme-global-texture-image-start: url('https://static.oracle.com/cdn/fnd/gallery/2604.0.2/images/background-shell-finance-start.png'); --oj-sp-theme-global-texture-image-end: url('https://static.oracle.com/cdn/fnd/gallery/2604.0.2/images/background-shell-finance-end.png'); --oj-sp-theme-guided-process-drawer-template-themed-image: url('https://static.oracle.com/cdn/fnd/gallery/2604.0.2/images/ill-guided-process-drawer-abstract-finance.png'); --oj-sp-theme-page-header-strip: url('https://static.oracle.com/cdn/fnd/gallery/2604.0.2/images/color-strip-finance-2x.webp'); --oj-core-bg-color-primary: #ffffff; --oj-core-bg-color-secondary: #f4f6f8; --oj-core-text-color-primary: #1f2937; --oj-core-text-color-secondary: #637387; --oj-core-brand-primary: #1B6ACB; background-color: #ffffff;">
+    <oj-vb-content config="[[vbApplication]]"></oj-vb-content>
+    <!-- visualBuilderScripts -->
+  </body>
+</html>

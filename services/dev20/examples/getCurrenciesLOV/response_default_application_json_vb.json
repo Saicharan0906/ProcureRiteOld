@@ -1,0 +1,4521 @@
+{
+    "items": [
+        {
+            "CurrencyCode": "ABC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ABC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ABC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ABCD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ABCD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ABCD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AFN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AFN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AFN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AFA",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AFA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AFA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "DZD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ADP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ADP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ADP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ARS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ARS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ARS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AMD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AWG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AWG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AWG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ARA",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ARA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ARA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AUD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AUD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AUD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AZN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AZN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AZN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AZM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AZM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AZM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BSD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BSD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BSD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BHD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BHD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BHD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "THB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/THB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/THB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PAB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PAB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PAB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BBD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BYN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BYB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BYR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BYR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BEF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BEF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BEF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BZD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BMD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "VEB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VEB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VEB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "VEF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VEF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VEF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "VES",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VES",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VES",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BOB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BOB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BOB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XBA",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XBB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XBD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XB5",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XB5",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XB5",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XBC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XBC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BRL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BRL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BRL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BND",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BGN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BGN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BGN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BGL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BGL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BGL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BIF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BIF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BIF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XOF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XOF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XOF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XAF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XPF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CAD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CVE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CVE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CVE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KYD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CLP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CLP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CLP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "COP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/COP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/COP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KMF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KMF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KMF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LUC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BAM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BAM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BAM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ESB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ESB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ESB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NIC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NIC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NIC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NIO",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NIO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NIO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CRC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CRC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CRC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HRD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HRK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HRK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HRK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BRC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BRC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BRC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CUP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CUP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CUP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CYP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CZK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CZK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CZK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GMD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "DKK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DKK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DKK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MKD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MKD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MKD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "DEM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DEM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DEM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "DJF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DJF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DJF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "STN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "STD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "DOP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/DOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "VND",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GRD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XCD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XCD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XCD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "EGP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EGP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EGP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SVC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SVC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SVC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ETB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ETB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ETB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "EUR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XEU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XEU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XEU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "FKP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FKP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FKP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "FJD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FJD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FJD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LUL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZAL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZAL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZAL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HUF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HUF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HUF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CDF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CDF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CDF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "FRF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FRF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FRF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GEK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GHS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GHS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GHS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GHC",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GHC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GHC",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GIP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GIP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GIP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XAU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HTG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HTG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HTG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PYG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PYG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PYG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GNF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GNF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GNF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GWP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GWP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GWP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GYD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HKD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HKD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HKD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UAH",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UAH",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UAH",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "IN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ISK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ISK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ISK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "INR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/INR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/INR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PEI",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PEI",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PEI",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "IRR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IRR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IRR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "IQD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IQD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IQD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "IEP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IEP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IEP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ITL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ITL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ITL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "JMD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JMD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "JOD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JOD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JOD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UAK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UAK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UAK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MWK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MWK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MWK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KES",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KES",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KES",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PGK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PGK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PGK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LAK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LAK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LAK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CSK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CSK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CSK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "EEK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/EEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KWD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AOA",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AOA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AOA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AOK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AOK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AOK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MMK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MMK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MMK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BUK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BUK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BUK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GEL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GEL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GEL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LVL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LVL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LVL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LVR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LVR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LVR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LBP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LBP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LBP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ALL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ALL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ALL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "HNL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HNL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/HNL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SLL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SLL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SLL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ROL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ROL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ROL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LRD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LYD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LYD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SZL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SZL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SZL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LTL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LTL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LTL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LSL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LSL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LSL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LUF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LUF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MAT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MAT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MAT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MGA",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MGA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MGA",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MGF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MGF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MGF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MYR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MYR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MYR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MTL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MTL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MTL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TMT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TMT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TMT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TMM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TMM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TMM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "FIM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FIM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/FIM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MUR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MZN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MZN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MZN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MZM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MZM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MZM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MXN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MXP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MXV",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MXV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MDL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MDL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MDL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MAD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BOV",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BOV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BOV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NGN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NGN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NGN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ERN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ERN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ERN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NAD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NAD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NPR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NPR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NPR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ANG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ANG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ANG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NLG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NLG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NLG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ILS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ILS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ILS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AON",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AON",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AON",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SLE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SLE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SLE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "RON",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RON",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RON",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TWD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TRY",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TRY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TRY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "YUD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZRN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZRN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZRN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NZD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NZD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BTN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BTN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BTN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XXX",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XXX",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XXX",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KPW",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KPW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KPW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "NOK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NOK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/NOK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PEN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PEN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PEN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MRU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MRU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MRU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MRO",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MRO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MRO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TOP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PKR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PKR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PKR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XPD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MOP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MOP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UYU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PHP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PHP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PHP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XPT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XPT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PTE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PTE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PTE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GBP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GBP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GBP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BWP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BWP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BWP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "QAR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/QAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/QAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "GTQ",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GTQ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/GTQ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZAR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "OMR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/OMR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/OMR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KHR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KHR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KHR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SUR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MVR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MVR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MVR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "IDR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IDR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/IDR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "RUB",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RUB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RUB",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "RUR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RUR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "RWF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RWF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RWF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XDR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XDR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XDR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SHP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SHP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SHP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SAR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SAR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ATS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ATS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ATS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "RSD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RSD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/RSD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SCR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SCR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SCR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XAG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XAG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SGD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SGD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SGD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SKK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SKK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SKK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SBD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SBD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KGS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KGS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KGS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SOS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SOS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SOS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TJS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TJS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TJS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SSP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SSP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SSP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ESP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ESP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ESP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XFO",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XFO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XFO",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "LKR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LKR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/LKR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "STAT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STAT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/STAT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ECS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ECS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ECS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SDD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SDG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SDP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SDP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SRD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SRD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SRG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SRG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SRG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SEK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SEK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CHF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SYP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TJR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TJR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TJR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "BDT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BDT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/BDT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "WST",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/WST",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/WST",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TZS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TZS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TZS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KZT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KZT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KZT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XTS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XTS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XTS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TPE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TPE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TPE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "SIT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SIT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/SIT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TTD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TTD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TTD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "MNT",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MNT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/MNT",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TND",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TND",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "TRL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TRL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/TRL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "AED",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AED",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/AED",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "XFU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XFU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/XFU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "US",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/US",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/US",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "USD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "USN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "USS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/USS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UGX",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UGX",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UGX",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UGS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UGS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UGS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UYW",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CLF",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CLF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CLF",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ECV",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ECV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ECV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "COU",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/COU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/COU",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UYI",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYI",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYI",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UYP",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UYP",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "UZS",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UZS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/UZS",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "VUV",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VUV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/VUV",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CHE",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHE",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CHW",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CHW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "KRW",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KRW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/KRW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "0091",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/0091",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/0091",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "YDD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YDD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YDD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "YER",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YER",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YER",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "JPY",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JPY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/JPY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "CNY",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CNY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/CNY",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "YUM",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUM",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "YUN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/YUN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZRZ",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZRZ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZRZ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZMW",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZMW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZMW",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZMK",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZMK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZMK",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZWL",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWL",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZWD",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWD",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZWR",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZWR",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "ZIG",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZIG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/ZIG",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PLN",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PLN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PLN",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "PLZ",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PLZ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/PLZ",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "CurrencyCode": "sandy",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/sandy",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV/sandy",
+                    "name": "currenciesLOV",
+                    "kind": "item"
+                }
+            ]
+        }
+    ],
+    "count": 265,
+    "hasMore": false,
+    "limit": 300,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/currenciesLOV",
+            "name": "currenciesLOV",
+            "kind": "collection"
+        }
+    ]
+}

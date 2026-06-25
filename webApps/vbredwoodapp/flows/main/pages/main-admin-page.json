@@ -1,0 +1,260 @@
+{
+  "title": "Application Maintenance",
+  "description": "Configure PR / PO / Receipt / RFQ default values per Business Unit. Reads config via PDSCBUDetails/getPDSCAppMaintenance, saves via PDSCBUDetails/postPDSCAppMaintenance. LOVs from dev20 (line types, generic lookups, price-break type, project templates).",
+  "variables": {
+    "pageTitle": {
+      "type": "string",
+      "defaultValue": "Application Maintenance"
+    },
+    "pageSubtitle": {
+      "type": "string",
+      "defaultValue": "Configure PR / PO / Receipt / RFQ default values per Business Unit"
+    },
+    "badge": {
+      "type": "object",
+      "defaultValue": {
+        "text": "Admin",
+        "status": "info"
+      }
+    },
+    "isenable": {
+      "type": "boolean",
+      "defaultValue": true
+    },
+    "headerObj": {
+      "type": {
+        "buname": "any",
+        "BusinessUnitID": "any",
+        "createdBy": "any",
+        "instance": "any",
+        "onHand": "any",
+        "projectTemplate": "any",
+        "purchaseOrder": {
+          "buyerManagedTransport": "any",
+          "inspectionRequired": "any",
+          "invoiceCloseTolerancepercent": "any",
+          "invoicematchoption": "any",
+          "invoiceMatchOptionCode": "any",
+          "payonreceipt": "any",
+          "receiptCloseTolerancePercent": "any",
+          "receiptRequired": "any",
+          "receiptRoutingId": "number",
+          "receiptRoutingName": "any",
+          "requiredAcknowledgment": "any",
+          "supplierCommunicationMethod": "any"
+        },
+        "purchaseReq": {
+          "externallmanaged": "any",
+          "NegotiatedByPreparer": "any"
+        },
+        "receipt": {
+          "autoTransactCode": "any",
+          "receiptSourceCode": "any",
+          "sourceDocumentCode": "any",
+          "transactionType": "any"
+        },
+        "rfq": {
+          "contractTermsLayout": "any",
+          "groupType": "any",
+          "grouptypecode": "any",
+          "linetype": "string",
+          "linetypeId": "any",
+          "negotiationLayoutName": "any",
+          "negotiationStyleId": "number",
+          "negotiationType": "any",
+          "outcome": "any",
+          "PriceBreakTypeCode": "string",
+          "pricePrecision": "any",
+          "rankingMethod": "any",
+          "responseLayoutName": "any",
+          "responseVisibility": "any",
+          "DisplayTargetPriceFlag": "any"
+        },
+        "sequence": "any"
+      },
+      "defaultValue": {
+        "purchaseOrder": {},
+        "purchaseReq": {},
+        "receipt": {},
+        "rfq": {}
+      }
+    },
+    "businessUnitArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "businessUnitADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "textFilterAttributes": [
+          "label"
+        ],
+        "data": "{{ $page.variables.businessUnitArray }}"
+      }
+    },
+    "booleanValuesArray": {
+      "type": "any[]",
+      "defaultValue": [
+        { "value": "true", "label": "true" },
+        { "value": "false", "label": "false" }
+      ]
+    },
+    "booleanValuesADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.booleanValuesArray }}"
+      }
+    },
+    "payOnReceiptArray": {
+      "type": "any[]",
+      "defaultValue": [
+        { "value": "Y", "label": "Y" },
+        { "value": "N", "label": "N" }
+      ]
+    },
+    "payOnReceiptADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.payOnReceiptArray }}"
+      }
+    },
+    "lineTypesArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "lineTypesADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "LineTypeCode",
+        "textFilterAttributes": [
+          "LineType"
+        ],
+        "data": "{{ $page.variables.lineTypesArray }}"
+      }
+    },
+    "groupTypeArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "groupTypeADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "LookupCode",
+        "textFilterAttributes": [
+          "LookupCode"
+        ],
+        "data": "{{ $page.variables.groupTypeArray }}"
+      }
+    },
+    "priceBreakTypeArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "priceBreakTypeADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "LookupCode",
+        "textFilterAttributes": [
+          "LookupCode"
+        ],
+        "data": "{{ $page.variables.priceBreakTypeArray }}"
+      }
+    },
+    "projectTemplatesArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectTemplatesADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "TemplateName",
+        "textFilterAttributes": [
+          "TemplateName"
+        ],
+        "data": "{{ $page.variables.projectTemplatesArray }}"
+      }
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "vbEnterChain"
+        }
+      ]
+    },
+    "goToParentChain": {
+      "chains": [
+        {
+          "chain": "goToParentChain"
+        }
+      ]
+    },
+    "primaryActionChain": {
+      "chains": [
+        {
+          "chain": "saveChain"
+        }
+      ]
+    },
+    "businessUnitChanged": {
+      "chains": [
+        {
+          "chain": "searchChain",
+          "parameters": {
+            "key": "{{ $event.detail.value ? $event.detail.value.key : null }}",
+            "data": "{{ $event.detail.value ? $event.detail.value.data : null }}"
+          }
+        }
+      ]
+    },
+    "lineTypeChanged": {
+      "chains": [
+        {
+          "chain": "lineTypeChangeChain",
+          "parameters": {
+            "data": "{{ $event.detail.value ? $event.detail.value.data : null }}"
+          }
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": {
+        "path": "oj-sp/general-overview-page/loader"
+      },
+      "oj-form-layout": {
+        "path": "ojs/ojformlayout"
+      },
+      "oj-select-single": {
+        "path": "ojs/ojselectsingle"
+      },
+      "oj-input-text": {
+        "path": "ojs/ojinputtext"
+      },
+      "oj-switch": {
+        "path": "ojs/ojswitch"
+      },
+      "oj-collapsible": {
+        "path": "ojs/ojcollapsible"
+      },
+      "oj-button": {
+        "path": "ojs/ojbutton"
+      }
+    }
+  }
+}

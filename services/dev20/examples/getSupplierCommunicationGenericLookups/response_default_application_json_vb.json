@@ -1,0 +1,63 @@
+{
+    "items": [
+        {
+            "LookupType": "DOCUMENT_COMMUNICATION_METHOD",
+            "ViewApplicationId": 201,
+            "ApplicationShortName": "PO",
+            "ApplicationId": 201,
+            "ModuleId": "61ECAF4AAAC5E990E040449821C61C97",
+            "Meaning": "Document Communication Method",
+            "Description": "Methods for communicating the document to the supplier.",
+            "CustomizationLevel": "S",
+            "RestAccessSecured": "AUTH",
+            "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+            "CreationDate": "2013-08-08T07:02:25.107+00:00",
+            "LastUpdateDate": "2025-07-24T08:30:52.675+00:00",
+            "LastUpdateLogin": "-1",
+            "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+            "BossAppPackageName": null,
+            "BossAppPackageVersion": null,
+            "BossModuleName": null,
+            "BossIdentifier": null,
+            "lookupCodes": [],
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/00020000001D444F43554D454E545F434F4D4D554E49434154494F4E5F4D4554484F440000000EACED0005770800000000000000C9",
+                    "name": "genericLookups",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/00020000001D444F43554D454E545F434F4D4D554E49434154494F4E5F4D4554484F440000000EACED0005770800000000000000C9",
+                    "name": "genericLookups",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/00020000001D444F43554D454E545F434F4D4D554E49434154494F4E5F4D4554484F440000000EACED0005770800000000000000C9/child/lookupCodes",
+                    "name": "lookupCodes",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups/00020000001D444F43554D454E545F434F4D4D554E49434154494F4E5F4D4554484F440000000EACED0005770800000000000000C9/child/translations",
+                    "name": "translations",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups",
+            "name": "genericLookups",
+            "kind": "collection"
+        }
+    ]
+}

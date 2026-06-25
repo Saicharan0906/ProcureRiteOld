@@ -1,0 +1,434 @@
+{
+    "items": [
+        {
+            "LineType": "Bill Only",
+            "LineTypeCode": "Bill Only",
+            "LineTypeId": 300000219356062,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D93E81DB9EFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D93E81DB9EFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "CELLO GOODS",
+            "LineTypeCode": "CELLO GOODS",
+            "LineTypeId": 300001517112105,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC0B29FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC0B29FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "CELLO SERVICES",
+            "LineTypeCode": "CELLO SERVICES",
+            "LineTypeId": 300001517112103,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC0B27FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC0B27FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Credit",
+            "LineTypeCode": "Credit",
+            "LineTypeId": 8,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000008FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000008FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Engineering Item",
+            "LineTypeCode": "Engineering_Item",
+            "LineTypeId": 300001693087807,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D99659383F00000003434D32FFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D99659383F00000003434D32FFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Engineering Item2",
+            "LineTypeCode": "Engineering_Item2",
+            "LineTypeId": 300001693087836,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D99659385CFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D99659385CFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Fixed Price Goods",
+            "LineTypeCode": "Fixed Priced Goods",
+            "LineTypeId": 300000211137653,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D93E047475FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D93E047475FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Fixed Price Services",
+            "LineTypeCode": "Fixed Price Services",
+            "LineTypeId": 6,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000006FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000006FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "General Hourly Services",
+            "LineTypeCode": "General Hourly Services",
+            "LineTypeId": 300000076086540,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D935F7BD0C000000037A7A74FFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D935F7BD0C000000037A7A74FFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "General Monthly Services",
+            "LineTypeCode": "General Monthly Services",
+            "LineTypeId": 300000076086539,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D935F7BD0B000000037A7A760000000EACED00057708000110D93440AE40000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D935F7BD0B000000037A7A760000000EACED00057708000110D93440AE40000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Goods",
+            "LineTypeCode": "Goods",
+            "LineTypeId": 1,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000001FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000001FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "JIO Service",
+            "LineTypeCode": "JIO Service",
+            "LineTypeId": 300001731849891,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998A8AEA3FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998A8AEA3FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "PWP Expense",
+            "LineTypeCode": "PWP Expense",
+            "LineTypeId": 300000250638346,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D9405F300AFFFFFFFFFFFFFFFF000000015200000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D9405F300AFFFFFFFFFFFFFFFF000000015200000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "RGoods",
+            "LineTypeCode": "RGoods",
+            "LineTypeId": 300001550228002,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98DD55A22FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98DD55A22FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Rate AMG",
+            "LineTypeCode": "AMG Rate",
+            "LineTypeId": 300001517570578,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BE30A12FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BE30A12FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Rate Based Services",
+            "LineTypeCode": "ORA_Rate Based Services",
+            "LineTypeId": 7,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000007FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED000577080000000000000007FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Rental Services",
+            "LineTypeCode": "Rental Services",
+            "LineTypeId": 300001699458381,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D996BA6D4DFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D996BA6D4DFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Repair ",
+            "LineTypeCode": "Repair ",
+            "LineTypeId": 300001725546031,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998487E2FFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998487E2FFFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E00000005474F4F44530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "Services",
+            "LineTypeCode": "Services",
+            "LineTypeId": 300001517211024,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDD8D90FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDD8D90FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "US GOODS",
+            "LineTypeCode": "US GOODS",
+            "LineTypeId": 300001517119699,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC28D3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC28D3FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "US SERVICES",
+            "LineTypeCode": "US SERVICES",
+            "LineTypeId": 300001517119698,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC28D2FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D98BDC28D2FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF00000005474F4F44530000000E505552434841534520424153495300000005474F4F44530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        },
+        {
+            "LineType": "repair",
+            "LineTypeCode": "repair",
+            "LineTypeId": 300001731849890,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998A8AEA2FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV/00090000000EACED00057708000110D998A8AEA2FFFFFFFFFFFFFFFF000000015000000017504F20494E564F494345204D41544348204F5054494F4E0000000853455256494345530000000E50555243484153452042415349530000000853455256494345530000000F5A585F50524F445543545F54595045",
+                    "name": "purchasingLineTypesLOV",
+                    "kind": "item"
+                }
+            ]
+        }
+    ],
+    "count": 22,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/purchasingLineTypesLOV",
+            "name": "purchasingLineTypesLOV",
+            "kind": "collection"
+        }
+    ]
+}

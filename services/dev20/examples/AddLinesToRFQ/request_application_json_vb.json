@@ -1,0 +1,16 @@
+ {
+	"SequenceNumber": 1,
+	"LineTypeId": 1,
+	"LineDescription": "Laptop",
+	"Item": "AS00106",
+	"UOM": "Ea",
+	"GroupTypeCode": "LINE",
+	"TargetPrice": 200,
+	"CurrentPrice": 250,
+    "EstimatedQuantity": 10,
+	"StartPrice": 249,
+	"NoteToSuppliers": "Laptops",
+    "PriceBreakTypeCode":"CUMULATIVE",
+	"DisplayTargetPriceFlag": true
+    
+}

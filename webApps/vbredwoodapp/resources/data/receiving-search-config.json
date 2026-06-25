@@ -1,0 +1,22 @@
+{
+  "description": "Receiving smart search configuration (Project Number + Business Unit, mirrors Cost Tracker / Procurement Execution)",
+  "options": { "keyword": "on" },
+  "filters": {
+    "ProjectNumberFilter": {
+      "type": "oj-sp/smart-search/default-filters/SelectSingleFilter",
+      "label": "Project Number",
+      "options": { "field": "projectNumber",
+        "optionsData": "[[ $search.filters.ProjectNumberFilter.options.optionsData ]]",
+        "optionsKeys": "[[ $search.filters.ProjectNumberFilter.options.optionsKeys ]]" },
+      "data": {}
+    },
+    "BusinessUnitFilter": {
+      "type": "oj-sp/smart-search/default-filters/SelectSingleFilter",
+      "label": "Business Unit",
+      "options": { "field": "businessUnit",
+        "optionsData": "[[ $search.filters.BusinessUnitFilter.options.optionsData ]]",
+        "optionsKeys": "[[ $search.filters.BusinessUnitFilter.options.optionsKeys ]]" },
+      "data": {}
+    }
+  }
+}

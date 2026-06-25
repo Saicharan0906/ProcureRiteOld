@@ -1,0 +1,34 @@
+{
+    "items": [
+        {
+            "Name": "EAST-EX9"
+        },
+        {
+            "Name": "Healthcare East"
+        },
+        {
+            "Name": "High Priority"
+        },
+        {
+            "Name": "InStore"
+        },
+        {
+            "Name": "Low Priority"
+        },
+        {
+            "Name": "ORA_DOO_DEMAND_CLASS"
+        }
+    ],
+    "count": 6,
+    "hasMore": false,
+    "limit": 500,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/demandClassLOV",
+            "name": "demandClassLOV",
+            "kind": "collection"
+        }
+    ]
+}

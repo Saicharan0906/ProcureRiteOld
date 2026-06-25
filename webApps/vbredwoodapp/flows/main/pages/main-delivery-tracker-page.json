@@ -1,0 +1,185 @@
+{
+  "title": "Delivery Tracker",
+  "description": "Project-scoped delivery timelines (PO lines vs promised/actual dates). Project LOV + BU/Org from ORDS; delivery lines from ORDS getPDSCDeliveryTracker. Mirrors the Procurement Execution page.",
+  "variables": {
+    "pageTitle": {
+      "type": "string",
+      "defaultValue": "Delivery Tracker"
+    },
+    "pageSubtitle": {
+      "type": "string",
+      "defaultValue": "Promised vs actual delivery timelines"
+    },
+    "planHeader": {
+      "type": "object",
+      "defaultValue": {
+        "projectNumber": "",
+        "businessUnit": "",
+        "projectOrg": ""
+      }
+    },
+    "lastProjectNumber": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "deliveryArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "deliveryAllArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "deliveryGridData": {
+      "type": "any"
+    },
+    "deliverySortField": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "deliverySortDir": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "projectNumberArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectNumberADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.projectNumberArray }}"
+      }
+    },
+    "businessUnitArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "businessUnitADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.businessUnitArray }}"
+      }
+    },
+    "projectOrgArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectOrgADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.projectOrgArray }}"
+      }
+    },
+    "filterCriterion": {
+      "type": "any"
+    },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": {
+        "url": "[[ $application.path + 'resources/data/delivery-tracker-search-config.json' ]]"
+      }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": {
+        "$search": {
+          "filters": {
+            "ProjectNumberFilter": {
+              "label": "Project Number",
+              "options": {
+                "optionsData": "[[ $page.variables.projectNumberADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            },
+            "BusinessUnitFilter": {
+              "label": "Business Unit",
+              "options": {
+                "optionsData": "[[ $page.variables.businessUnitADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            },
+            "ProjectOrgFilter": {
+              "label": "Project Organization",
+              "options": {
+                "optionsData": "[[ $page.variables.projectOrgADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "deliveryAutoRefresh": {
+      "type": "boolean",
+      "defaultValue": false
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "vbEnterChain"
+        }
+      ]
+    },
+    "goToParentChain": {
+      "chains": [
+        {
+          "chain": "goToParentChain"
+        }
+      ]
+    },
+    "primaryActionChain": {
+      "chains": [
+        {
+          "chain": "primaryActionChain"
+        }
+      ]
+    },
+    "filterCriterionChanged": {
+      "chains": [
+        {
+          "chain": "filterChain"
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": {
+        "path": "oj-sp/general-overview-page/loader"
+      },
+      "oj-sp-smart-search": {
+        "path": "oj-sp/smart-search/loader"
+      },
+      "oj-table": {
+        "path": "ojs/ojtable"
+      },
+      "oj-bind-text": {
+        "path": "ojs/ojknockout"
+      },
+      "oj-bind-if": {
+        "path": "ojs/ojknockout"
+      }
+    }
+  }
+}

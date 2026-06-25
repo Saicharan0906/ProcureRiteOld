@@ -1,0 +1,402 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Project Procurement Plan — Redwood oj-sp-general-overview-page with the smart search in
+     the banner search slot and the grid in slot="main" (structure matches the onboardrite
+     "Programs" reference page, which renders the search full-width with a filter dropdown
+     rather than a chip bar). Data is mock placeholder pending ORDS wiring (getPDSCPlanDetails). -->
+
+<oj-sp-general-overview-page
+  id="oj_ppp_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.display="off"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <!-- ═══ Smart Search — banner search slot. On general-overview-page this renders
+       full-width with the filter dropdown on click; applied filters become removable
+       chips inside the input (matches the onboardrite "Programs" reference). ═══ -->
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by project number, item, supplier...">
+  </oj-sp-smart-search>
+
+  <!-- ═══ Main slot: result count + functional actions + grid.
+       The oj-table is sized in VIEWPORT units (width = 100vw minus the 32px L/R inset
+       on each side, + bounded height) so it can NEVER exceed the viewport —
+       overflowing columns scroll INSIDE the table's own native scrollbar, not by
+       scrolling the whole page (which would drag the banner sideways). width:100% was
+       the trap: it resolves against a parent that grows to fit the wide grid, widening
+       the page. overflow-x:hidden on this slot=main div (which is BELOW the banner, so
+       it never touches the Add Line button) is a hard backstop guaranteeing the
+       page/banner can't scroll horizontally. slot=main is styled (index.html) as a
+       floating rounded inset card (16px side gap + 16px padding = 32px/side), so the
+       table width 100vw-64px fills the card and lines up under the banner title. ═══ -->
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <!-- Floating results CARD — plain div with INLINE styles (inline always renders;
+       styling oj-sp-collection-container did nothing as it ignores the box). The 16px
+       L/R margin is the side GAP that shows the teal banner beside the card; rounded
+       top corners + soft shadow give the elevated onboardrite look. -->
+  <div style="margin:6px 4px 0 4px;border-radius:8px 8px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+  <!-- KPI summary band (Oracle "Import and Load Data" metrics strip): at-a-glance totals at
+       the TOP of the card, above the quick chips. Info-only; the chips below are the filters. -->
+  <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+    <div class="ppp-kpi-card">
+      <div class="ppp-kpi-label">Total Lines</div>
+      <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.planLinesAllArray || []).length ]]"></oj-bind-text></div>
+    </div>
+    <div class="ppp-kpi-card">
+      <div class="ppp-kpi-label">Ready for Procurement</div>
+      <div class="ppp-kpi-value"><oj-bind-text value="[[ $variables.chipReadyCount ]]"></oj-bind-text></div>
+    </div>
+    <div class="ppp-kpi-card">
+      <div class="ppp-kpi-label">Critical</div>
+      <div class="ppp-kpi-value"><oj-bind-text value="[[ $variables.chipCriticalCount ]]"></oj-bind-text></div>
+    </div>
+    <div class="ppp-kpi-card">
+      <div class="ppp-kpi-label">Planned Value</div>
+      <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.formatCurrency($functions.kpiSum($variables.planLinesAllArray, 'planned_cost'), 'USD') ]]"></oj-bind-text></div>
+    </div>
+  </div>
+
+  <!-- Grid action toolbar (CrewRite-style): the common feature buttons live here as a row of
+       icon buttons — NOT buried in the header "…" overflow. Left = line/grid operations
+       (Add, Duplicate, Mark Ready, Refresh); right = the Save Changes CTA for inline edits.
+       Secondary/navigation items (Audit Log, Item Creation, Import, Gantt, Detach) stay in the
+       header "…" menu. -->
+  <div class="oj-flex oj-sm-align-items-center" style="gap:6px;padding:8px 16px;border-bottom:1px solid #eceff1;flex-wrap:wrap;">
+    <!-- Left cluster = icon-only grid/line operations (CrewRite/CrewTime style); hover for labels. -->
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.primaryActionChain ]]" title="Add a new plan line">
+      <span slot="startIcon" class="oj-ux-ico-plus"></span>Add Line
+    </oj-button>
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.editRow ]]" title="Edit the selected line (opens the form with dropdowns)">
+      <span slot="startIcon" class="oj-ux-ico-edit"></span>Edit
+    </oj-button>
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.toolbarDuplicate ]]" title="Duplicate the selected line">
+      <span slot="startIcon" class="oj-ux-ico-copy"></span>Duplicate
+    </oj-button>
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.toolbarImport ]]" title="Import lines">
+      <span slot="startIcon" class="oj-ux-ico-upload"></span>Import
+    </oj-button>
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ function(event) { $page.functions.exportPlanCsv($page.variables.planLinesArray) } ]]" title="Export to CSV (Excel)">
+      <span slot="startIcon" class="oj-ux-ico-download"></span>Export
+    </oj-button>
+    <oj-button display="icons" chroming="outlined" on-oj-action="[[ $listeners.toolbarRefresh ]]" title="Reload the project's lines">
+      <span slot="startIcon" class="oj-ux-ico-refresh"></span>Refresh
+    </oj-button>
+    <span style="width:1px;align-self:stretch;background:#dfe3e8;margin:2px 4px;"></span>
+    <span class="oj-typography-body-sm" style="color:#5a6b7b;font-weight:600;white-space:nowrap;">
+      <oj-bind-text value="[[ ($variables.planLinesArray || []).length + ' items' ]]"></oj-bind-text>
+    </span>
+    <div style="flex:1 1 auto;"></div>
+    <!-- Right cluster = ALL secondary/nav actions as individual TEXT buttons (no 3-dot overflow,
+         no icons since some oj-ux-ico names don't resolve in this build) + primary action + Save. -->
+    <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarAuditLog ]]" title="Audit Log">Audit Log</oj-button>
+    <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarItemCreation ]]" title="Item Creation">Item Creation</oj-button>
+    <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarGantt ]]" title="Gantt">Gantt</oj-button>
+    <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarDetach ]]" title="Detach">Detach</oj-button>
+    <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarReady ]]" title="Mark selected lines Ready for Procurement">
+      <span slot="startIcon" class="oj-ux-ico-check"></span>Ready for Procurement
+    </oj-button>
+    <oj-button display="all" chroming="callToAction" on-oj-action="[[ $listeners.toolbarSave ]]" title="Save inline edits">
+      <span slot="startIcon" class="oj-ux-ico-save"></span>Save Changes
+    </oj-button>
+  </div>
+
+    <!-- ═══ Editable data-grid (spreadsheet-style inline cell edit). Provider stack:
+         ArrayDataProvider(planLinesArray, key plan_id) -> RowDataGridProvider (initPlanGrid.js
+         via $page.functions.initPlanGridData). Read-only columns: Line #, Task Number,
+         Task Name, Item Number (indexes 0-3); all others editable (two-way cell bindings).
+         "Save Changes" (savePlanGrid) diffs vs planSnapshot and POSTs changed lines to ORDS.
+         The item count + Export were moved UP into the toolbar above. ═══ -->
+    <!-- Detach = maximize the SAME grid into a full-screen overlay (.pp-detached-wrap, defined in
+         index.html). z-index 900 keeps it BELOW JET popups so the Add/Edit drawer + inline-edit
+         dropdowns float ABOVE it and stay usable. The bar repeats the line actions so users can
+         add / edit / delete (via Edit drawer) / inline-edit + Save while in the full-screen view. -->
+    <div :class="[[ $variables.detached ? 'pp-detached-wrap' : '' ]]">
+    <oj-bind-if test="[[ $variables.detached ]]">
+      <div class="oj-flex oj-sm-align-items-center" style="gap:6px;margin-bottom:8px;flex-wrap:wrap;">
+        <span class="oj-typography-heading-sm" style="font-weight:600;margin-right:8px;">Plan Lines — Detached</span>
+        <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.primaryActionChain ]]" title="Add a new plan line">
+          <span slot="startIcon" class="oj-ux-ico-plus"></span>Add Line
+        </oj-button>
+        <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.editRow ]]" title="Edit the selected line (opens the form; Delete is in that form)">
+          <span slot="startIcon" class="oj-ux-ico-edit"></span>Edit
+        </oj-button>
+        <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarDuplicate ]]" title="Duplicate the selected line">
+          <span slot="startIcon" class="oj-ux-ico-copy"></span>Duplicate
+        </oj-button>
+        <div style="flex:1 1 auto;"></div>
+        <span class="oj-typography-body-sm" style="color:#5a6b7b;font-weight:600;white-space:nowrap;margin-right:6px;">
+          <oj-bind-text value="[[ ($variables.planLinesArray || []).length + ' items' ]]"></oj-bind-text>
+        </span>
+        <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarReady ]]" title="Mark selected lines Ready for Procurement">
+          <span slot="startIcon" class="oj-ux-ico-check"></span>Ready
+        </oj-button>
+        <oj-button display="all" chroming="callToAction" on-oj-action="[[ $listeners.toolbarSave ]]" title="Save inline edits">
+          <span slot="startIcon" class="oj-ux-ico-save"></span>Save Changes
+        </oj-button>
+        <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.toolbarDetachClose ]]" title="Close the full-screen view">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+    </oj-bind-if>
+    <oj-data-grid
+      id="planLinesGrid"
+      aria-label="Project Procurement Plan lines"
+      data="[[ $variables.planGridData ]]"
+      style="width:100%;height:calc(100vh - 250px);min-height:520px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      edit-mode="cellEdit"
+      cell.editable="[[ $functions.cellEditable ]]"
+      selection="{{ $variables.gridSelection }}"
+      selection-mode.cell="multiple"
+      data-transfer-options='{"cut": "enable", "copy": "enable", "paste": "enable", "fill": "enable"}'
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="[[ function(ctx) { return $page.functions.getHeaderClassName(ctx) } ]]"
+      cell.class-name="[[ function(ctx) { return $page.functions.getCellClassName(ctx) } ]]"
+      on-oj-before-edit="[[ $listeners.gridBeforeEdit ]]"
+      on-oj-before-edit-end="[[ function(event) { $page.functions.onGridEditEnd(event, $page) } ]]"
+      on-oj-copy-request="[[ function(event) { $page.functions.handleCopy(event, $page) } ]]"
+      on-oj-cut-request="[[ function(event) { $page.functions.handleCut(event, $page) } ]]"
+      on-oj-paste-request="[[ function(event) { $page.functions.handlePaste(event, $page) } ]]"
+      on-oj-fill-request="[[ function(event) { $page.functions.handleFill(event, $page) } ]]">
+
+      <!-- Clickable column header = client-side sort (toggles asc/desc; shows a caret on the
+           active column). header.column.sortable doesn't drive a RowDataGridProvider, so we
+           sort planLinesArray in the page module and rebuild the provider. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortPlanByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.planSortField && $variables.planSortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.planSortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]"
+              style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+
+        <oj-bind-if test="[[ cell.item.columnIndex === 0 ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 1 ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 2 ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 3 ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 4 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-text class="editable" value="{{ cell.item.data.data }}"></oj-input-text></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 5 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.itemCategoryADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 6 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-text class="editable" value="{{ cell.item.data.data }}"></oj-input-text></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 7 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span :class="[[ $functions.criticalClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.criticalOptionsADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 8 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span :class="[[ $functions.lineTypeClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.lineTypeADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 9 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ $functions.dgNumber(cell.item.data.data) ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-number class="editable" min="0" validators="[[ [$functions.nonNegativeValidator()] ]]" value="{{ cell.item.data.data }}"></oj-input-number></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 10 ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 11 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ $functions.dgNumber(cell.item.data.data) ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-number class="editable" min="0" validators="[[ [$functions.nonNegativeValidator()] ]]" value="{{ cell.item.data.data }}"></oj-input-number></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 12 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.currencyADP ]]" item-text="currency_code" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 13 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.buyerADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 14 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.supplierADP ]]" item-text="vendor_name" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 15 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.expTypeADP ]]" item-text="expenditure_type_name" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 16 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-text class="editable" value="{{ cell.item.data.data }}"></oj-input-text></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 17 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.invOrgADP ]]" item-text="organization_name" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 18 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span :class="[[ $functions.destinationClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.destinationTypeADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 19 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-text class="editable" value="{{ cell.item.data.data }}"></oj-input-text></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 20 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-date class="editable" value="{{ cell.item.data.data }}"></oj-input-date></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 21 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-date class="editable" value="{{ cell.item.data.data }}"></oj-input-date></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 22 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-input-date class="editable" value="{{ cell.item.data.data }}"></oj-input-date></oj-bind-if>
+        </oj-bind-if>
+        <oj-bind-if test="[[ cell.item.columnIndex === 23 ]]">
+          <oj-bind-if test='[[ cell.mode === "navigation" ]]'><span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span></oj-bind-if>
+          <oj-bind-if test='[[ cell.mode === "edit" ]]'><oj-select-single class="editable" data="[[ $variables.statusOptionsADP ]]" item-text="label" value="{{ cell.item.data.data }}"></oj-select-single></oj-bind-if>
+        </oj-bind-if>
+        <!-- 24 item_onhand (HYPERLINK -> On Hand Details dialog, like the old app). The clicked
+             row index is carried on a data attribute; openOnHand reads it from the event. -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 24 ]]">
+          <a style="color:#1a4f8a;text-decoration:underline;cursor:pointer;"
+            :data-ohrow="[[ cell.item.rowIndex ]]"
+            on-click="[[ $listeners.openOnHand ]]">
+            <oj-bind-text value="[[ $functions.dgNumber(cell.item.data.data) ]]"></oj-bind-text>
+          </a>
+        </oj-bind-if>
+
+      </template>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">
+            <oj-bind-text value="[[ $variables.planHeader.projectNumber ? 'No plan lines match the current filters.' : 'Select a Project Number to load its plan lines.' ]]"></oj-bind-text>
+          </div>
+        </div>
+      </template>
+
+    </oj-data-grid>
+    </div>
+
+  </div>
+  </div>
+
+  <!-- ═══ Add / Edit plan line — Redwood side drawer. Cascading selects (item -> desc/UOM,
+       task -> dates) run client-side; constant lists (Line Type / Destination / Strategy /
+       Critical) are static. Save -> postPDSCPlanDetails; Delete (edit only) ->
+       deletePDSCPlanDetails. ═══ -->
+  <oj-drawer-popup edge="end" opened="{{ $variables.drawerOpen }}" style="width: min(1120px, 100vw);">
+    <div class="oj-flex oj-sm-flex-direction-column" style="height:100%;overflow:hidden;">
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:16px 20px;border-bottom:1px solid #e5e7eb;flex-shrink:0;">
+        <div class="oj-typography-heading-sm">
+          <oj-bind-text value="[[ $variables.drawerMode === 'edit' ? 'Edit Plan Line' : ($variables.drawerMode === 'duplicate' ? 'Duplicate Plan Line' : 'Add Plan Line') ]]"></oj-bind-text>
+        </div>
+        <oj-button display="icons" chroming="borderless" on-oj-action="[[ $listeners.closeDrawer ]]" title="Close">
+          <span slot="startIcon" class="oj-ux-ico-close"></span>Close
+        </oj-button>
+      </div>
+
+      <div style="flex:1;overflow-y:auto;padding:16px 24px;">
+        <oj-form-layout label-edge="inside" max-columns="3" column-gap="16px" user-assistance-density="compact">
+          <oj-select-single label-hint="Critical" data="[[ $variables.criticalOptionsADP ]]"
+            item-text="label" value="{{ $variables.planForm.critical_flag }}"></oj-select-single>
+          <oj-select-single label-hint="Line Type" data="[[ $variables.lineTypeADP ]]"
+            item-text="label" value="{{ $variables.planForm.line_type }}"></oj-select-single>
+
+          <oj-select-single label-hint="Item Number (type 3+ characters to search)" data="[[ $page.variables.itemSDP ]]"
+            item-text="ItemNumber" value-item="{{ $variables.selectedItemVI }}"
+            on-value-item-changed="[[ $listeners.itemChanged ]]"></oj-select-single>
+          <oj-input-text label-hint="Item Description" value="{{ $variables.planForm.item_desc }}" readonly="true"></oj-input-text>
+
+          <oj-select-single label-hint="Item Category" data="[[ $variables.itemCategoryADP ]]"
+            item-text="label" value="{{ $variables.planForm.item_category }}"></oj-select-single>
+          <oj-select-single label-hint="Task" data="[[ $variables.taskADP ]]"
+            item-text="task_number" value="{{ $variables.planForm.task_number }}"
+            on-value-item-changed="[[ $listeners.taskChanged ]]"></oj-select-single>
+
+          <oj-input-number label-hint="Planned Quantity" value="{{ $variables.planForm.planned_quantity }}" min="0"></oj-input-number>
+          <oj-input-text label-hint="UOM" value="{{ $variables.planForm.uom }}" readonly="true"></oj-input-text>
+
+          <oj-input-number label-hint="Planned Cost" value="{{ $variables.planForm.planned_cost }}" min="0"></oj-input-number>
+          <oj-select-single label-hint="Currency" data="[[ $variables.currencyADP ]]"
+            item-text="currency_code" value="{{ $variables.planForm.currency_code }}"></oj-select-single>
+
+          <oj-select-single label-hint="Buyer" data="[[ $variables.buyerADP ]]"
+            item-text="label" value="{{ $variables.planForm.buyer }}"></oj-select-single>
+          <oj-select-single label-hint="Supplier" data="[[ $variables.supplierADP ]]"
+            item-text="vendor_name" value="{{ $variables.planForm.supplier }}"
+            on-value-item-changed="[[ $listeners.planSupplierChanged ]]"></oj-select-single>
+
+          <oj-select-single label-hint="Supplier Email" data="[[ $variables.supplierEmailADP ]]"
+            item-text="supplier_email_address" value="{{ $variables.planForm.supplier_email_address }}"></oj-select-single>
+          <oj-select-single label-hint="Expenditure Type" data="[[ $variables.expTypeADP ]]"
+            item-text="expenditure_type_name" value="{{ $variables.planForm.expenditure_type }}"
+            on-value-item-changed="[[ $listeners.expTypeChanged ]]"></oj-select-single>
+
+          <oj-select-single label-hint="Inventory Org" data="[[ $variables.invOrgADP ]]"
+            item-text="organization_name" value="{{ $variables.planForm.inv_org_name }}"
+            on-value-item-changed="[[ $listeners.invOrgChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Destination Type" data="[[ $variables.destinationTypeADP ]]"
+            item-text="label" value="{{ $variables.planForm.destination_type }}"></oj-select-single>
+
+          <oj-select-single label-hint="Strategy Objective" data="[[ $variables.strategyADP ]]"
+            item-text="label" value="{{ $variables.planForm.acquisition_strategy_objective }}"></oj-select-single>
+          <oj-input-date label-hint="Requested Delivery Date" value="{{ $variables.planForm.requested_delivery_date }}"></oj-input-date>
+
+          <oj-input-text label-hint="Planned Start Date" value="{{ $variables.planForm.planned_start_date }}" readonly="true"></oj-input-text>
+          <oj-input-text label-hint="Planned Finish Date" value="{{ $variables.planForm.planned_finish_date }}" readonly="true"></oj-input-text>
+        </oj-form-layout>
+      </div>
+
+      <div class="oj-flex oj-sm-align-items-center oj-sm-justify-content-space-between"
+        style="padding:12px 20px;border-top:1px solid #e5e7eb;gap:8px;flex-shrink:0;">
+        <oj-bind-if test="[[ $variables.drawerMode === 'edit' ]]">
+          <oj-button chroming="danger" on-oj-action="[[ $listeners.deletePlanLine ]]">
+            <span slot="startIcon" class="oj-ux-ico-trash"></span>Delete
+          </oj-button>
+        </oj-bind-if>
+        <div class="oj-flex" style="gap:8px;margin-left:auto;">
+          <oj-button on-oj-action="[[ $listeners.closeDrawer ]]">Cancel</oj-button>
+          <oj-button chroming="callToAction" on-oj-action="[[ $listeners.savePlanLine ]]"
+            disabled="[[ $variables.drawerSaving ]]">Save</oj-button>
+        </div>
+      </div>
+
+    </div>
+  </oj-drawer-popup>
+
+  <!-- On Hand Details — opened by the Item On Hand hyperlink (openOnHand chain). Shows the
+       per-org / per-subinventory on-hand breakdown for the clicked line's item. -->
+  <oj-dialog id="onHandDialog" dialog-title="On Hand Details" style="width:min(640px,96vw);">
+    <div slot="body">
+      <div class="oj-typography-body-sm" style="margin-bottom:8px;color:#5a6b7b;font-weight:600;">
+        <oj-bind-text value="[[ $variables.onHandTitle ]]"></oj-bind-text>
+      </div>
+      <oj-table data="[[ $variables.onHandADP ]]" style="width:100%;"
+        columns='[
+          {"headerText":"Org Name","field":"organization_name","headerClassName":"list-header-label","width":220},
+          {"headerText":"Subinventory","field":"onhand_subinventory","headerClassName":"list-header-label","width":180},
+          {"headerText":"Total Qty","field":"total_onhand_qty","headerClassName":"list-header-label","width":120}
+        ]'>
+        <template slot="noData">
+          <div style="padding:18px;text-align:center;color:#5a6b7b;">No on-hand stock recorded for this item.</div>
+        </template>
+      </oj-table>
+    </div>
+    <div slot="footer">
+      <oj-button chroming="callToAction" on-oj-action="[[ function() { document.getElementById('onHandDialog').close(); } ]]">Close</oj-button>
+    </div>
+  </oj-dialog>
+
+</oj-sp-general-overview-page>

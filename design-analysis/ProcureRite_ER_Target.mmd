@@ -1,0 +1,72 @@
+erDiagram
+  PR_PLAN_LINE {
+    number plan_line_id PK "surrogate key (NEW - replaces no-PK table)"
+    number project_id FK "-> Fusion project (id only, fetched live)"
+    number task_id FK "-> Fusion task (id only, fetched live)"
+    number item_id FK "-> Fusion item (id only)"
+    number supplier_id FK "-> Fusion supplier (id only)"
+    number planned_qty 
+    number planned_cost 
+    date need_by_date 
+    string status  "Draft / Ready for Procurement"
+  }
+  PR_PLAN_LINE_AUDIT {
+    number audit_id PK
+    number plan_line_id FK "-> PR_PLAN_LINE"
+    string changed_attr 
+    string old_value 
+    string new_value 
+    string changed_by 
+    datetime changed_on 
+  }
+  PR_EXECUTION {
+    number execution_id PK
+    number plan_line_id FK "-> PR_PLAN_LINE"
+    string requisition_number  "Fusion ref only (no local copy)"
+    number po_header_id  "Fusion ref only"
+    number negotiation_id  "Fusion ref only"
+    string receipt_number  "Fusion ref only"
+  }
+  PR_EXPEDITE {
+    number expedite_id PK
+    number execution_id FK "-> PR_EXECUTION"
+    number po_header_id  "Fusion ref"
+    date required_at_site_date 
+    date promised_date 
+    string hold_status  "set via Fusion PO action live"
+  }
+  PR_EXPEDITE_COMMUNICATION {
+    number comm_id PK
+    number expedite_id FK "-> PR_EXPEDITE"
+    string method  "Email / Note"
+    string to_address 
+    string subject 
+    clob body 
+  }
+  PR_EXPEDITE_DOCUMENT {
+    number doc_id PK
+    number expedite_id FK "-> PR_EXPEDITE"
+    string file_name 
+    string file_ref  "stored in object store / Fusion attach"
+  }
+  PR_PO_ACTIVITY {
+    number activity_id PK
+    number expedite_id FK "-> PR_EXPEDITE"
+    number po_header_id  "Fusion ref"
+    string activity  "Required At Site / Inspection ..."
+    string assignee 
+    date planned_date 
+    date actual_date 
+    string status  "Assigned / WIP / Complete"
+  }
+  PR_APP_CONFIG {
+    number business_unit_id PK
+    clob defaults_json  "PR/PO/Receipt/RFQ defaults"
+    clob flags_json  "feature toggles, Oracle deep-link"
+  }
+  PR_PLAN_LINE ||--o{ PR_PLAN_LINE_AUDIT : "plan_line_id"
+  PR_PLAN_LINE ||--o| PR_EXECUTION : "plan_line_id"
+  PR_EXECUTION ||--o{ PR_EXPEDITE : "execution_id"
+  PR_EXPEDITE ||--o{ PR_EXPEDITE_COMMUNICATION : "expedite_id"
+  PR_EXPEDITE ||--o{ PR_EXPEDITE_DOCUMENT : "expedite_id"
+  PR_EXPEDITE ||--o{ PR_PO_ACTIVITY : "expedite_id"

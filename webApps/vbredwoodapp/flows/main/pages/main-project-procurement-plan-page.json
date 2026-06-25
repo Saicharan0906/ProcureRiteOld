@@ -1,0 +1,258 @@
+{
+  "title": "Project Procurement Plan",
+  "description": "Plan materials against project WBS tasks. ORDS PDSCBUDetails read path + Add/Edit/Delete via a Redwood drawer (postPDSCPlanDetails / deletePDSCPlanDetails). Constant lists are static client-side enums (no API round-trip).",
+  "variables": {
+    "pageTitle": { "type": "string", "defaultValue": "Project Procurement Plan" },
+    "pageSubtitle": { "type": "string", "defaultValue": "Plan materials against project WBS tasks" },
+
+    "planHeader": {
+      "type": "object",
+      "defaultValue": {
+        "projectNumber": "", "projectName": "", "businessUnit": "", "projectOrg": "",
+        "startDate": "", "finishDate": "", "status": "", "projectManager": "", "projectId": null, "buId": null
+      }
+    },
+    "lastProjectNumber": { "type": "string", "defaultValue": "" },
+    "firstSelectedRow": { "type": "any" },
+
+    "activeQuickChipId": { "type": "string", "defaultValue": "" },
+    "chipDraftCount": { "type": "number", "defaultValue": 0 },
+    "chipReadyCount": { "type": "number", "defaultValue": 0 },
+    "chipCriticalCount": { "type": "number", "defaultValue": 0 },
+
+    "planLinesArray": { "type": "any[]", "defaultValue": [] },
+    "planLinesAllArray": { "type": "any[]", "defaultValue": [] },
+    "planLinesADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "plan_id", "data": "{{ $page.variables.planLinesArray }}" }
+    },
+    "selectedKeys": { "type": "any" },
+
+    "bufferingDP": { "type": "any" },
+    "planGridData": { "type": "any" },
+    "planSnapshot": { "type": "any[]", "defaultValue": [] },
+    "gridSelection": { "type": "any[]", "defaultValue": [] },
+    "planSortField": { "type": "string", "defaultValue": "" },
+    "planSortDir": { "type": "string", "defaultValue": "" },
+    "dataColumnNames": {
+      "type": "string[]",
+      "defaultValue": [
+        "line_number", "task_number", "task_name", "item_number", "item_desc",
+        "tag_number", "critical_flag", "line_type", "planned_quantity", "planned_cost",
+        "buyer", "supplier", "destination_type",
+        "planned_start_date", "planned_finish_date", "requested_delivery_date", "status"
+      ]
+    },
+    "statusOptionsArray": { "type": "any[]", "defaultValue": [ { "value": "Draft", "label": "Draft" }, { "value": "Ready for Procurement", "label": "Ready for Procurement" } ] },
+    "statusOptionsADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.statusOptionsArray }}" } },
+    "onHandArray": { "type": "any[]", "defaultValue": [] },
+    "onHandADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": ["organization_name","onhand_subinventory"], "data": "{{ $page.variables.onHandArray }}" } },
+    "onHandItem": { "type": "string", "defaultValue": "" },
+    "onHandOrg": { "type": "string", "defaultValue": "" },
+    "onHandTitle": { "type": "string", "defaultValue": "" },
+
+    "drawerOpen": { "type": "boolean", "defaultValue": false },
+    "detached": { "type": "boolean", "defaultValue": false },
+    "drawerMode": { "type": "string", "defaultValue": "create" },
+    "drawerSaving": { "type": "boolean", "defaultValue": false },
+    "drawerLovsLoadedFor": { "type": "string", "defaultValue": "" },
+    "planForm": {
+      "type": "object",
+      "defaultValue": {
+        "plan_id": null, "line_number": null, "critical_flag": "No", "line_type": "Goods",
+        "item_number": "", "item_desc": "", "item_category": "", "task_number": "", "task_name": "",
+        "task_id": null, "planned_quantity": null, "uom": "", "planned_cost": null, "currency_code": "USD",
+        "buyer": "", "supplier": "", "supplier_email_address": "", "expenditure_type": "Material",
+        "expenditure_type_id": null, "inv_org_name": "", "inventory_org_id": null, "organization_code": "",
+        "destination_type": "Expense", "acquisition_strategy_objective": "On time Delivery",
+        "planned_start_date": "", "planned_finish_date": "", "requested_delivery_date": "",
+        "item_onhand": null, "tag_number": "", "status": "Draft", "isNew": "Y"
+      }
+    },
+
+    "ccPrimaryActions": {
+      "type": "object[]",
+      "defaultValue": [
+        { "id": "refresh", "label": "Refresh", "icon": "oj-ux-ico-refresh", "display": "on" },
+        { "id": "readyForProcurement", "label": "Ready for Procurement", "icon": "oj-ux-ico-check", "display": "on" }
+      ]
+    },
+    "ccSecondaryActions": {
+      "type": "object[]",
+      "defaultValue": [
+        { "id": "duplicate", "label": "Duplicate", "icon": "oj-ux-ico-copy", "display": "on" },
+        { "id": "auditLog", "label": "Audit Log", "icon": "oj-ux-ico-history", "display": "on" },
+        { "id": "itemCreation", "label": "Item Creation", "icon": "oj-ux-ico-add-box", "display": "on" },
+        { "id": "import", "label": "Import", "display": "on" },
+        { "id": "gantt", "label": "Gantt", "display": "on" },
+        { "id": "detach", "label": "Detach", "icon": "oj-ux-ico-open-window", "display": "on" }
+      ]
+    },
+    "headerActions": {
+      "type": "object[]",
+      "defaultValue": [
+        { "id": "auditLog", "label": "Audit Log", "display": "on" },
+        { "id": "itemCreation", "label": "Item Creation", "display": "on" },
+        { "id": "import", "label": "Import", "display": "on" },
+        { "id": "gantt", "label": "Gantt", "display": "on" },
+        { "id": "detach", "label": "Detach", "display": "on" }
+      ]
+    },
+
+    "allColumns": {
+      "type": "object[]",
+      "defaultValue": [
+        {"id": "actions",               "headerText": "Actions",                "template": "actionsTemplate", "headerClassName": "list-header-label", "width": 90,  "sortable": "disabled", "frozenEdge": "start"},
+        {"id": "task_number",           "headerText": "Task Number",            "field": "task_number",        "headerClassName": "list-header-label", "width": 160},
+        {"id": "task_name",             "headerText": "Task Name",              "field": "task_name",          "headerClassName": "list-header-label", "width": 190},
+        {"id": "critical",              "headerText": "Critical",               "template": "criticalTemplate","headerClassName": "list-header-label", "width": 130},
+        {"id": "line_number",           "headerText": "Line #",                 "field": "line_number",        "headerClassName": "list-header-label", "width": 110},
+        {"id": "line_type",             "headerText": "Line Type",              "template": "lineTypeTemplate","headerClassName": "list-header-label", "width": 150},
+        {"id": "item_number",           "headerText": "Item Number",            "field": "item_number",        "headerClassName": "list-header-label", "width": 170},
+        {"id": "tag_number",            "headerText": "Tag Number",             "field": "tag_number",         "headerClassName": "list-header-label", "width": 160},
+        {"id": "item_desc",             "headerText": "Item Description",       "template": "itemDescTemplate","headerClassName": "list-header-label", "width": 250},
+        {"id": "item_category",         "headerText": "Item Category",          "field": "item_category",      "headerClassName": "list-header-label", "width": 200},
+        {"id": "planned_quantity",      "headerText": "Planned Qty",            "field": "planned_quantity",   "headerClassName": "list-header-label", "width": 150},
+        {"id": "uom",                   "headerText": "UOM",                    "field": "uom",                "headerClassName": "list-header-label", "width": 100},
+        {"id": "planned_cost",          "headerText": "Planned Cost",           "template": "costTemplate",    "headerClassName": "list-header-label", "width": 170},
+        {"id": "currency_code",         "headerText": "Currency",               "field": "currency_code",      "headerClassName": "list-header-label", "width": 130},
+        {"id": "planned_start_date",    "headerText": "Planned Start Date",     "field": "planned_start_date", "headerClassName": "list-header-label", "width": 200},
+        {"id": "planned_finish_date",   "headerText": "Planned Finish Date",    "field": "planned_finish_date","headerClassName": "list-header-label", "width": 205},
+        {"id": "buyer",                 "headerText": "Buyer",                  "field": "buyer",              "headerClassName": "list-header-label", "width": 180},
+        {"id": "supplier",              "headerText": "Supplier",               "field": "supplier",           "headerClassName": "list-header-label", "width": 180},
+        {"id": "expenditure_type",      "headerText": "Expenditure Type",       "field": "expenditure_type",   "headerClassName": "list-header-label", "width": 190},
+        {"id": "strategy_objective",    "headerText": "Strategy Objective",     "field": "acquisition_strategy_objective", "headerClassName": "list-header-label", "width": 200},
+        {"id": "inv_org_name",          "headerText": "Inventory Organization", "field": "inv_org_name",       "headerClassName": "list-header-label", "width": 220},
+        {"id": "destination_type",      "headerText": "Destination Type",       "template": "destinationTemplate","headerClassName": "list-header-label", "width": 180},
+        {"id": "requested_delivery_date","headerText": "Requested Delivery Date","field": "requested_delivery_date","headerClassName": "list-header-label", "width": 220},
+        {"id": "enable_expediting",     "headerText": "Enable Expediting",      "template": "expeditingTemplate","headerClassName": "list-header-label", "width": 180},
+        {"id": "status",                "headerText": "Status",                 "template": "statusTemplate",  "headerClassName": "list-header-label", "width": 180}
+      ]
+    },
+    "activeColumns": { "type": "object[]", "defaultValue": [] },
+    "hiddenColumns": { "type": "object[]", "defaultValue": [] },
+
+    "projectNumberArray": { "type": "any[]", "defaultValue": [] },
+    "projectNumberADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.projectNumberArray }}" } },
+    "businessUnitArray": { "type": "any[]", "defaultValue": [] },
+    "businessUnitADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.businessUnitArray }}" } },
+    "projectOrgArray": { "type": "any[]", "defaultValue": [] },
+    "projectOrgADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.projectOrgArray }}" } },
+    "itemCategoryArray": { "type": "any[]", "defaultValue": [] },
+    "itemCategoryADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.itemCategoryArray }}" } },
+    "buyerArray": { "type": "any[]", "defaultValue": [] },
+    "buyerADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.buyerArray }}" } },
+
+    "taskArray": { "type": "any[]", "defaultValue": [] },
+    "taskADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "task_number", "textFilterAttributes": ["task_number", "task_name"], "data": "{{ $page.variables.taskArray }}" } },
+    "itemArray": { "type": "any[]", "defaultValue": [] },
+    "itemADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "item_number", "data": "{{ $page.variables.itemArray }}" } },
+    "itemSDP": { "type": "vb/ServiceDataProvider", "defaultValue": { "endpoint": "FusionFSCM/getItems", "keyAttributes": ["ItemId", "OrganizationId"], "itemsPath": "items", "uriParameters": { "fields": "ItemNumber,ItemDescription,PrimaryUOMValue,ItemId,OrganizationId", "onlyData": true, "limit": 150 }, "transformsContext": { "vb-textFilterAttributes": ["ItemNumber"] }, "transforms": { "request": { "filter": "{{ $functions.processItemFilter }}" } } } },
+    "selectedItemVI": { "type": "any" },
+    "supplierArray": { "type": "any[]", "defaultValue": [] },
+    "supplierADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "vendor_name", "textFilterAttributes": ["vendor_name"], "data": "{{ $page.variables.supplierArray }}" } },
+    "supplierEmailArray": { "type": "any[]", "defaultValue": [] },
+    "supplierEmailADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "supplier_email_address", "textFilterAttributes": ["supplier_email_address"], "data": "{{ $page.variables.supplierEmailArray }}" } },
+    "planLoadedSupplier": { "type": "string", "defaultValue": "" },
+    "expTypeArray": { "type": "any[]", "defaultValue": [] },
+    "expTypeADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "expenditure_type_name", "textFilterAttributes": ["expenditure_type_name"], "data": "{{ $page.variables.expTypeArray }}" } },
+    "invOrgArray": { "type": "any[]", "defaultValue": [] },
+    "invOrgADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "organization_name", "textFilterAttributes": ["organization_name"], "data": "{{ $page.variables.invOrgArray }}" } },
+    "currencyArray": { "type": "any[]", "defaultValue": [] },
+    "currencyADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "currency_code", "textFilterAttributes": ["currency_code"], "data": "{{ $page.variables.currencyArray }}" } },
+
+    "lineTypeArray": { "type": "any[]", "defaultValue": [ { "value": "Goods", "label": "Goods" }, { "value": "Services", "label": "Services" } ] },
+    "lineTypeADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.lineTypeArray }}" } },
+    "destinationTypeArray": { "type": "any[]", "defaultValue": [ { "value": "Expense", "label": "Expense" }, { "value": "Inventory", "label": "Inventory" } ] },
+    "destinationTypeADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.destinationTypeArray }}" } },
+    "strategyArray": { "type": "any[]", "defaultValue": [ { "value": "On time Delivery", "label": "On time Delivery" }, { "value": "Cost", "label": "Cost" }, { "value": "Quality", "label": "Quality" } ] },
+    "strategyADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.strategyArray }}" } },
+    "criticalOptionsArray": { "type": "any[]", "defaultValue": [ { "value": "Yes", "label": "Yes" }, { "value": "No", "label": "No" } ] },
+    "criticalOptionsADP": { "type": "vb/ArrayDataProvider2", "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.criticalOptionsArray }}" } },
+
+    "filterCriterion": { "type": "any" },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": { "url": "[[ $application.path + 'resources/data/ppp-search-config.json' ]]" }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": {
+        "$search": {
+          "filters": {
+            "ProjectNumberFilter": { "label": "Project Number", "options": { "optionsData": "[[ $page.variables.projectNumberADP ]]", "optionsKeys": { "label": "label", "value": "value" } } },
+            "BusinessUnitFilter": { "label": "Business Unit", "options": { "optionsData": "[[ $page.variables.businessUnitADP ]]", "optionsKeys": { "label": "label", "value": "value" } } },
+            "ProjectOrgFilter": { "label": "Project Organization", "options": { "optionsData": "[[ $page.variables.projectOrgADP ]]", "optionsKeys": { "label": "label", "value": "value" } } },
+            "ItemCategoryFilter": { "label": "Item Category", "options": { "optionsData": "[[ $page.variables.itemCategoryADP ]]", "optionsKeys": { "label": "label", "value": "value" } } },
+            "BuyerFilter": { "label": "Buyer", "options": { "optionsData": "[[ $page.variables.buyerADP ]]", "optionsKeys": { "label": "label", "value": "value" } } }
+          }
+        }
+      }
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": { "chains": [ { "chain": "vbEnterChain" } ] },
+    "goToParentChain": { "chains": [ { "chain": "goToParentChain" } ] },
+    "primaryActionChain": { "chains": [ { "chain": "primaryActionChain" } ] },
+    "ccPrimaryAction": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "ccSecondaryAction": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "ccExport": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "id": "export" } } } ] },
+    "toolbarDuplicate": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "duplicate" } } } ] },
+    "toolbarReady": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "readyForProcurement" } } } ] },
+    "toolbarRefresh": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "refresh" } } } ] },
+    "toolbarSave": { "chains": [ { "chain": "savePlanGrid" } ] },
+    "gridBeforeEdit": { "chains": [ { "chain": "gridBeforeEdit", "parameters": { "event": "{{ $event }}" } } ] },
+    "actionsMenu": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "{{ $event.detail.value }}" } } } ] },
+    "toolbarAuditLog": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "auditLog" } } } ] },
+    "toolbarItemCreation": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "itemCreation" } } } ] },
+    "toolbarImport": { "chains": [ { "chain": "importPlanLines" } ] },
+    "toolbarGantt": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "gantt" } } } ] },
+    "toolbarDetach": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "detach" } } } ] },
+    "toolbarDetachClose": { "chains": [ { "chain": "secondaryActionChain", "parameters": { "detail": { "actionId": "detachClose" } } } ] },
+    "filterCriterionChanged": { "chains": [ { "chain": "filterChain" } ] },
+    "quickChipDraft": { "chains": [ { "chain": "quickChipClick", "parameters": { "chipId": "draft" } } ] },
+    "quickChipReady": { "chains": [ { "chain": "quickChipClick", "parameters": { "chipId": "ready" } } ] },
+    "quickChipCritical": { "chains": [ { "chain": "quickChipClick", "parameters": { "chipId": "critical" } } ] },
+    "editRow": { "chains": [ { "chain": "editRow", "parameters": { "event": "{{ $event }}" } } ] },
+    "openOnHand": { "chains": [ { "chain": "openOnHand", "parameters": { "event": "{{ $event }}" } } ] },
+    "savePlanLine": { "chains": [ { "chain": "savePlanLine" } ] },
+    "deletePlanLine": { "chains": [ { "chain": "deletePlanLine" } ] },
+    "closeDrawer": { "chains": [ { "chain": "closeDrawer" } ] },
+    "itemChanged": { "chains": [ { "chain": "itemChanged", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "planSupplierChanged": { "chains": [ { "chain": "planSupplierChanged", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "taskChanged": { "chains": [ { "chain": "taskChanged", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "expTypeChanged": { "chains": [ { "chain": "expTypeChanged", "parameters": { "detail": "{{ $event.detail }}" } } ] },
+    "invOrgChanged": { "chains": [ { "chain": "invOrgChanged", "parameters": { "detail": "{{ $event.detail }}" } } ] }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": { "path": "oj-sp/general-overview-page/loader" },
+      "oj-sp-smart-search": { "path": "oj-sp/smart-search/loader" },
+      "oj-sp-collection-container": { "path": "oj-sp/collection-container/loader" },
+      "oj-table": { "path": "ojs/ojtable" },
+      "oj-dialog": { "path": "ojs/ojdialog" },
+      "oj-data-grid": { "path": "ojs/ojdatagrid" },
+      "oj-bind-text": { "path": "ojs/ojknockout" },
+      "oj-drawer-popup": { "path": "ojs/ojdrawerpopup" },
+      "oj-form-layout": { "path": "ojs/ojformlayout" },
+      "oj-select-single": { "path": "ojs/ojselectsingle" },
+      "oj-input-text": { "path": "ojs/ojinputtext" },
+      "oj-input-number": { "path": "ojs/ojinputnumber" },
+      "oj-input-date": { "path": "ojs/ojdatetimepicker" },
+      "oj-button": { "path": "ojs/ojbutton" },
+      "oj-menu-button": { "path": "ojs/ojbutton" },
+      "oj-menu": { "path": "ojs/ojmenu" },
+      "oj-option": { "path": "ojs/ojoption" },
+      "oj-validation-group": { "path": "ojs/ojvalidationgroup" }
+    },
+    "modules": {
+      "ojBufferingDataProvider": { "path": "ojs/ojbufferingdataprovider" },
+      "ojRowDataGridProvider": { "path": "ojs/ojrowdatagridprovider" },
+      "ojValidationBase": { "path": "ojs/ojvalidation-base" },
+      "ojValidationNumber": { "path": "ojs/ojvalidation-number" }
+    }
+  }
+}

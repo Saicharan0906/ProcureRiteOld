@@ -1,0 +1,698 @@
+{
+    "AuctionHeaderId": 300001769363247,
+    "AllowAlternateLinesFlag": false,
+    "AllowSuppliersToNegotiateRetainageFlag": false,
+    "NegotiationTitle": "Office Supplies Procurement",
+    "Negotiation": "32600",
+    "NegotiationStatus": null,
+    "AmendmentDescription": null,
+    "Synopsis": null,
+    "NegotiationTypeId": 1,
+    "NegotiationType": "Auction",
+    "NegotiationStyleId": 1,
+    "NegotiationStyle": "Standard Negotiation",
+    "LargeNegotiationFlag": false,
+    "TwoStageEvaluationFlag": false,
+    "BuyerId": 300001690698681,
+    "Buyer": "Developer, Rite",
+    "ProcurementBUId": 300000046987012,
+    "ProcurementBU": "US1 Business Unit",
+    "Outcome": "Purchase Order",
+    "ApprovalAmount": null,
+    "NoteToNegotiationApprovers": null,
+    "SourceAgreement": null,
+    "POStyleId": 1,
+    "POStyle": "Standard Style",
+    "PODoctypeCode": "STANDARD",
+    "PODoctype": "Standard purchase order",
+    "TechnicalStageUnlockedBy": null,
+    "TechnicalStageUnlockedDate": null,
+    "TechnicalStageUnsealedBy": null,
+    "TechnicalStageUnsealedDate": null,
+    "CommercialStageUnlockedBy": null,
+    "CommercialStageUnlockedDate": null,
+    "CommercialStageUnsealedBy": null,
+    "CommercialStageUnsealedDate": null,
+    "PreviewImmediatelyFlag": false,
+    "PreviewDate": null,
+    "CloseDate": "2027-02-15T17:00:00+00:00",
+    "DaysAfterOpenDate": null,
+    "StaggeredClosingFlag": false,
+    "StaggeredClosingInterval": null,
+    "FirstLineCloseDate": null,
+    "AutoExtendFlag": false,
+    "AutoExtendMinimumTriggerRank": null,
+    "AutoExtendAllLinesFlag": null,
+    "AutoExtensionsNumber": null,
+    "AutoExtendTriggerPeriod": null,
+    "AutoExtendFromCloseDateFlag": null,
+    "AutoExtendDuration": null,
+    "OpenImmediatelyFlag": false,
+    "OpenDate": "2026-02-27T00:00:00+00:00",
+    "AwardByDate": null,
+    "ResponseVisibilityCode": "SEALED_BIDDING",
+    "ResponseVisibility": "Blind",
+    "OverallRankingMethodCode": null,
+    "OverallRankingMethod": null,
+    "NegotiationLayoutName": "Negotiation Layout",
+    "ResponseLayoutName": "Response Layout",
+    "ContractTermsLayout": null,
+    "EnableTeamScoringFlag": false,
+    "EnableRequirementWeightsFlag": true,
+    "EnableSectionWeightsFlag": false,
+    "DisplayRequirementScoresFlag": false,
+    "DefaultMaximumRequirementScore": 5,
+    "RequisitioningBUId": null,
+    "RequisitioningBU": null,
+    "PriceTiersCode": "NONE",
+    "PriceTiers": "None",
+    "RankIndicatorCode": "NONE",
+    "RankIndicator": "No indicator displayed",
+    "RankingMethodCode": "PRICE_ONLY",
+    "RankingMethod": "Price only",
+    "DisplayScoresToSuppliersFlag": false,
+    "RestrictToInvitedSuppliersFlag": false,
+    "RestrictToInvitedSuppliersDisplayFlag": true,
+    "ViewNotesAndAttachmentsFlag": false,
+    "ViewNotesAndAttachmentsDisplayFlag": false,
+    "RespondOnAllLinesFlag": false,
+    "RespondOnAllLinesDisplayFlag": true,
+    "DisplayBestPriceBlindFlag": false,
+    "RequireFullQuantityFlag": true,
+    "RequireFullQuantityDisplayFlag": true,
+    "EnforcePreviousRoundPriceAsStartPriceFlag": null,
+    "AllowMultipleResponsesFlag": true,
+    "AllowMultipleResponsesDisplayFlag": true,
+    "AllowResponseRevisionFlag": true,
+    "AllowResponseRevisionDisplayFlag": true,
+    "RevisedResponseLinePriceRuleCode": null,
+    "RevisedResponseLinePriceRule": null,
+    "ResponseRevisionDecrementTypeCode": "AMOUNT",
+    "ResponseRevisionDecrementType": "Amount",
+    "ResponseRevisionDecrementValue": null,
+    "AgreementStartDate": null,
+    "AgreementEndDate": null,
+    "PaymentTermsId": null,
+    "PaymentTerms": null,
+    "CarrierId": null,
+    "Carrier": null,
+    "ModeOfTransportCode": null,
+    "ModeOfTransport": null,
+    "ServiceLevelCode": null,
+    "ServiceLevel": null,
+    "ShippingMethod": null,
+    "AgreementAmount": null,
+    "MinimumReleaseAmount": null,
+    "FreightTermsCode": null,
+    "FreightTerms": null,
+    "FOBCode": null,
+    "FOB": null,
+    "BuyerManagedTransportationFlag": false,
+    "CurrencyCode": "USD",
+    "Currency": "US Dollar",
+    "AllowOtherResponseCurrencyFlag": false,
+    "PricePrecision": 2,
+    "ConversionRateTypeCode": null,
+    "ConversionRateType": null,
+    "ConversionRateDate": null,
+    "DisplayRatesToSuppliersFlag": false,
+    "ScoringStatusCode": null,
+    "ScoringStatus": null,
+    "TechnicalStageScoringStatusCode": null,
+    "TechnicalStageScoringStatus": null,
+    "CommercialStageScoringStatusCode": null,
+    "CommercialStageScoringStatus": null,
+    "ContractSource": null,
+    "ContractTermsTemplateId": null,
+    "ContractTermsTemplate": null,
+    "HdrAttributeEnabledFlag": true,
+    "RFILineEnabledFlag": true,
+    "CreatedBy": "RITE.DEVELOPER",
+    "CreationDate": "2025-08-13T09:50:06+00:00",
+    "LastUpdateDate": "2025-08-13T09:50:13.944+00:00",
+    "LastUpdatedBy": "RITE.DEVELOPER",
+    "AuctionStatusCode": "DRAFT",
+    "AmendmentNumber": 0,
+    "IsTemplateFlag": false,
+    "NegotiationTeamEnabledFlag": true,
+    "AllowContractCrtFlag": true,
+    "IsNewRoundFlag": false,
+    "AlternateLinesEnabledFlag": true,
+    "NegotiationTemplate": null,
+    "QuantityPriceTiersEnabledFlag": true,
+    "PrebidFlag": false,
+    "LineDecrementFlag": false,
+    "NegApprovalEnabledFlag": true,
+    "AiDataDurationInMonths": null,
+    "SealedAuctionStatus": null,
+    "TechnicalLockStatus": null,
+    "TechnicalEvaluationStatus": null,
+    "PersonId": 300001690698681,
+    "IsPausedFlag": null,
+    "NegotiationSupplierLayoutName": null,
+    "NegotiationBuyerLayoutName": null,
+    "TimeRemaining": null,
+    "BuyerCompanyName": null,
+    "LoggedInPerson": null,
+    "RequirementsGenAiEnabledFlag": false,
+    "NegotiationStatusCode": null,
+    "NegotiationEditAccessFlag": true,
+    "HasFullProcurementAgentAccessFlag": true,
+    "CompositeScoreEnabledFlag": false,
+    "NegApprovalStatus": null,
+    "CloseDateType": "FIXED",
+    "SuppMsgEnabledFlag": true,
+    "BuyerDisplayName": "Rite Developer",
+    "HasRequisitionLinesFlag": null,
+    "ProjectsEnabledFlag": true,
+    "ContermsExistFlag": null,
+    "AuctionRoundNumber": 1,
+    "AuctionHeaderIdPreviousRound": null,
+    "DraftLockedByPersonId": null,
+    "DraftLockedFlag": null,
+    "TeamScoringEnabledFlag": true,
+    "NumberOfLines": 1,
+    "TotalSectionsCount": null,
+    "TotalRequirementsCount": null,
+    "RequiredRequirementsCount": null,
+    "AwardNoticeLayoutName": null,
+    "RespTabulationLayoutName": null,
+    "CurrentDateTime": null,
+    "ResponseDisplayName": "Bid",
+    "AuctionOriginationCode": null,
+    "RequisitionBUImplementedFlag": true,
+    "BuyerManagedTransportEnbldFlag": true,
+    "IsRFIFlag": false,
+    "IsRFQFlag": false,
+    "IsAuctionFlag": true,
+    "NotifyContactsEnabledFlag": true,
+    "AutoExtendEnabledFlag": true,
+    "StaggeredClosingEnabledFlag": true,
+    "EmailAddress": "abc@rite.com",
+    "DisplayTransformedRankSupplierFlag": null,
+    "DisplayTransformedAmountSupplierFlag": null,
+    "DisplayBidRankToSupplierFlag": null,
+    "InternalCostFactorsEnabledFlag": true,
+    "InternalCostFactorsLinesEnabledFlag": true,
+    "OverallResponseRankEnabledFlag": true,
+    "RetainageEnabledFlag": false,
+    "EnforcePreviousRoundPriceAsStartPriceDisplayFlag": null,
+    "DisplayBestPriceDisplayFlag": false,
+    "ContractTermsEnabledFlag": true,
+    "IsPreviousRoundRFIFlag": null,
+    "DraftUnlockedByPersonId": null,
+    "DraftLockedDate": null,
+    "DraftUnlockedDate": null,
+    "LinesInstrEnabledFlag": true,
+    "LotEnabledFlag": true,
+    "GroupEnabledFlag": true,
+    "PriceElementEnabledFlag": true,
+    "BuyerBipLayoutEnabledFlag": null,
+    "SupplierBipLayoutEnabledFlag": null,
+    "LineMasEnabledFlag": true,
+    "RankVisibleBlindFlag": false,
+    "TermsInstructionEnabledFlag": true,
+    "BuyerTransportEnabledFlag": true,
+    "AbstractEnabledFlag": false,
+    "SuppItemEnabledFlag": true,
+    "SupplierResponses": null,
+    "CategorySetId": 300000047292776,
+    "InvOrgId": 300000047274444,
+    "RequirementsInstructionEnabledFlag": true,
+    "PriceBreaksFlag": true,
+    "SuppliersCount": null,
+    "CollaborationTeamMembersCount": null,
+    "lines": [
+        {
+            "AuctionHeaderId": 300001769363247,
+            "LineId": 1,
+            "Line": "1",
+            "ParentLine": null,
+            "Requisition": null,
+            "RequisitionLine": null,
+            "SourceAgreement": null,
+            "SourceAgreementLine": null,
+            "LineCloseDate": null,
+            "SequenceNumber": 1,
+            "ParentSequenceNumber": null,
+            "GroupType": "Lot",
+            "GroupTypeCode": "LOT",
+            "PriceAndQuantityEnabledFlag": true,
+            "UnitTargetPrice": null,
+            "DisplayUnitTargetPriceFlag": null,
+            "LineDescription": "Ergonomic Desks",
+            "RequisitioningBU": null,
+            "RequisitioningBUId": null,
+            "LineType": "Goods",
+            "LineTypeId": 1,
+            "Item": null,
+            "ItemId": null,
+            "ItemRevision": null,
+            "CategoryName": "205.53 Desktops",
+            "CategoryId": 300000076308554,
+            "Quantity": 50,
+            "EstimatedQuantity": null,
+            "UOM": "Ea",
+            "UOMCode": "zzu",
+            "ShipToLocation": "Headquarters",
+            "ShipToLocationId": 300000047013150,
+            "RequestedDeliveryDate": null,
+            "RequestedShipDate": null,
+            "CurrentPrice": null,
+            "TargetPrice": null,
+            "DisplayTargetPriceFlag": false,
+            "ResponseRevisionLineDecrementValue": null,
+            "StartPrice": null,
+            "RetainageRate": null,
+            "MaximumRetainageAmount": null,
+            "NoteToSuppliers": null,
+            "AllowAlternateLinesFlag": false,
+            "EstimatedTotalAmount": null,
+            "MinimumReleaseAmount": null,
+            "PriceBreakType": null,
+            "PriceBreakTypeCode": null,
+            "SuppliersCanModifyPriceBreaksFlag": null,
+            "OrderTypeLookupCode": "QUANTITY",
+            "CreationDate": "2025-08-13T09:50:07.043+00:00",
+            "CreatedBy": "RITE.DEVELOPER",
+            "LastUpdateDate": "2025-08-13T09:50:14.248+00:00",
+            "LastUpdatedBy": "RITE.DEVELOPER",
+            "PriceDisabledFlag": false,
+            "QuantityDisabledFlag": false,
+            "LineOriginationCode": null,
+            "HasShipmentsFlag": false,
+            "LineFilteringNumber": null,
+            "AttachmentsCount": null,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1",
+                    "name": "lines",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1",
+                    "name": "lines",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247",
+                    "name": "supplierNegotiations",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/DFF",
+                    "name": "DFF",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/attachments",
+                    "name": "attachments",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/costFactors",
+                    "name": "costFactors",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/lineAttributeGroups",
+                    "name": "lineAttributeGroups",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/negotiationLineRecommendedSuppliers",
+                    "name": "negotiationLineRecommendedSuppliers",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/priceBreaks",
+                    "name": "priceBreaks",
+                    "kind": "collection"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines/1/child/priceTiers",
+                    "name": "priceTiers",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "suppliers": [
+        {
+            "AuctionHeaderId": 300001769363247,
+            "SupplierInvitationId": 10,
+            "Supplier": "FEC",
+            "SupplierId": 300001690766427,
+            "SupplierSite": null,
+            "SupplierSiteId": null,
+            "SupplierContact": "FEC, John",
+            "SupplierContactId": 300001690766433,
+            "RequestedSupplier": null,
+            "RequestedSupplierId": null,
+            "RequestedSupplierContact": null,
+            "RequestedSupplierContactId": null,
+            "AdditionalContactEmail": null,
+            "ResponseCurrency": null,
+            "ResponseCurrencyCode": null,
+            "ConversionRate": null,
+            "PricePrecision": null,
+            "SupplierNumber": 300001690766429,
+            "SupplierCreationStatus": null,
+            "SupplierCreationStatusCode": null,
+            "CreatedBy": "RITE.DEVELOPER",
+            "CreationDate": "2025-08-13T09:50:11.612+00:00",
+            "LastUpdateDate": "2025-08-13T09:50:14.281+00:00",
+            "LastUpdatedBy": "RITE.DEVELOPER",
+            "NotifyAllSupplierContactsFlag": false,
+            "BusinessRelationship": null,
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "RegistrationStatus": null,
+            "RegistrationStatusCode": null,
+            "SpendAuthorizationReviewStatus": null,
+            "SpendAuthorizationReviewStatusCode": null,
+            "SupplierEligibility": "Eligible",
+            "SupplierEligibilityCode": "ALLOWED",
+            "RateReadOnlyFlag": "true",
+            "PrecisionReadOnlyFlag": "true",
+            "SupplierPartyId": 300001690766427,
+            "VendorId": 300001690766429,
+            "VendorNumber": "3085762",
+            "SuppAcknowledgement": null,
+            "AcknowledgementTime": null,
+            "AcknowledgmentNoteToAuctioneer": null,
+            "AcknowledgedBy": null,
+            "SupplierResponses": null,
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/suppliers/10",
+                    "name": "suppliers",
+                    "kind": "item",
+                    "properties": {
+                        "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+                    }
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/suppliers/10",
+                    "name": "suppliers",
+                    "kind": "item"
+                },
+                {
+                    "rel": "parent",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247",
+                    "name": "supplierNegotiations",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/suppliers/10/child/supplierLineAccessRestrictions",
+                    "name": "supplierLineAccessRestrictions",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247",
+            "name": "supplierNegotiations",
+            "kind": "item",
+            "properties": {
+                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+            }
+        },
+        {
+            "rel": "canonical",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247",
+            "name": "supplierNegotiations",
+            "kind": "item"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/DFF",
+            "name": "DFF",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/abstracts",
+            "name": "abstracts",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/attachments",
+            "name": "attachments",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/awardAttachments",
+            "name": "awardAttachments",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/collaborationTeamMembers",
+            "name": "collaborationTeamMembers",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/lines",
+            "name": "lines",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationActivities",
+            "name": "negotiationActivities",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationAttachments",
+            "name": "negotiationAttachments",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationOwners",
+            "name": "negotiationOwners",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationRecommendedSuppliers",
+            "name": "negotiationRecommendedSuppliers",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationVariables",
+            "name": "negotiationVariables",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/negotiationVersions",
+            "name": "negotiationVersions",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/publishNegotiationErrors",
+            "name": "publishNegotiationErrors",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/responseCurrencies",
+            "name": "responseCurrencies",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/scoringTeams",
+            "name": "scoringTeams",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/sections",
+            "name": "sections",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/sourcingLineTypesLOV",
+            "name": "sourcingLineTypesLOV",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/supplierDFF",
+            "name": "supplierDFF",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/suppliers",
+            "name": "suppliers",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/child/threads",
+            "name": "threads",
+            "kind": "collection"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/RenumberLines",
+            "name": "RenumberLines",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/UnlockSupplierNegotiation",
+            "name": "UnlockSupplierNegotiation",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/UnsealSupplierNegotiation",
+            "name": "UnsealSupplierNegotiation",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/GetLatestAmendmentAuctionId",
+            "name": "GetLatestAmendmentAuctionId",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/DeleteDraftNegotiation",
+            "name": "DeleteDraftNegotiation",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/UnlockDraft",
+            "name": "UnlockDraft",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/CreateAmendment",
+            "name": "CreateAmendment",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/CreateNewRound",
+            "name": "CreateNewRound",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/CompleteNegotiation",
+            "name": "CompleteNegotiation",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/GenerateInstructionText",
+            "name": "GenerateInstructionText",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/GenerateNegotiationPdf",
+            "name": "GenerateNegotiationPdf",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/EqualizeClearWeights",
+            "name": "EqualizeClearWeights",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/NegotiationTimeManagementActions",
+            "name": "NegotiationTimeManagementActions",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/ReassignOwner",
+            "name": "ReassignOwner",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/IncludeNegotiationPDFInAbstracts",
+            "name": "IncludeNegotiationPDFInAbstracts",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/GenerateTextWithGenAI",
+            "name": "GenerateTextWithGenAI",
+            "kind": "other"
+        },
+        {
+            "rel": "action",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/action/PerformActionOnNegotiation",
+            "name": "PerformActionOnNegotiation",
+            "kind": "other"
+        },
+        {
+            "rel": "enclosure",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/enclosure/CoverPageText",
+            "name": "CoverPageText",
+            "kind": "other"
+        },
+        {
+            "rel": "enclosure",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/enclosure/GeneralIntroductionText",
+            "name": "GeneralIntroductionText",
+            "kind": "other"
+        },
+        {
+            "rel": "enclosure",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/enclosure/TermsInstructionText",
+            "name": "TermsInstructionText",
+            "kind": "other"
+        },
+        {
+            "rel": "enclosure",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/enclosure/RequirementInstructionText",
+            "name": "RequirementInstructionText",
+            "kind": "other"
+        },
+        {
+            "rel": "enclosure",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769363247/enclosure/LinesInstructionText",
+            "name": "LinesInstructionText",
+            "kind": "other"
+        }
+    ]
+}

@@ -1,0 +1,103 @@
+{
+  "title": "Item Creation",
+  "description": "Create a real item in Oracle PIM. LOVs from Fusion REST (dev20) + ORDS (PDSCBUDetails). Create Item posts itemsV2 (master org 000, then assign to chosen inventory org) and persists via ORDS postPDSCCreateItem.",
+  "variables": {
+    "pageTitle": { "type": "string", "defaultValue": "Item Creation" },
+    "pageSubtitle": { "type": "string", "defaultValue": "Create a new item in Oracle PIM" },
+    "badge": {
+      "type": "object",
+      "defaultValue": { "text": "PIM", "status": "info" }
+    },
+    "submitting": { "type": "boolean", "defaultValue": false },
+
+    "form": {
+      "type": "object",
+      "defaultValue": {
+        "businessUnit": null,
+        "organization": null,
+        "organizationcode": null,
+        "template": null,
+        "lifecycle": null,
+        "status": "Active",
+        "uom": null,
+        "itemNumber": "",
+        "description": ""
+      }
+    },
+
+    "businessUnitArray": { "type": "any[]", "defaultValue": [] },
+    "businessUnitADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.businessUnitArray }}" }
+    },
+
+    "organizationArray": { "type": "any[]", "defaultValue": [] },
+    "organizationADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.organizationArray }}" }
+    },
+
+    "templateArray": { "type": "any[]", "defaultValue": [] },
+    "templateADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.templateArray }}" }
+    },
+
+    "lifecycleArray": { "type": "any[]", "defaultValue": [] },
+    "lifecycleADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.lifecycleArray }}" }
+    },
+
+    "statusArray": {
+      "type": "any[]",
+      "defaultValue": [
+        { "value": "Active", "label": "Active" },
+        { "value": "Inactive", "label": "Inactive" }
+      ]
+    },
+    "statusADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "data": "{{ $page.variables.statusArray }}" }
+    },
+
+    "uomArray": { "type": "any[]", "defaultValue": [] },
+    "uomADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": { "itemType": "any", "keyAttributes": "value", "textFilterAttributes": ["label"], "data": "{{ $page.variables.uomArray }}" }
+    },
+
+    "enableTrace": { "type": "boolean", "defaultValue": false }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": { "chains": [ { "chain": "vbEnterChain" } ] },
+    "goToParentChain": { "chains": [ { "chain": "goToParentChain" } ] },
+    "primaryActionChain": { "chains": [ { "chain": "primaryActionChain" } ] },
+    "organizationChanged": {
+      "chains": [
+        { "chain": "organizationChangeChain", "parameters": { "data": "{{ $event.detail.value.data }}" } }
+      ]
+    },
+    "resetForm": { "chains": [ { "chain": "resetChain" } ] },
+    "generateNumber": { "chains": [ { "chain": "generateNumberChain" } ] },
+    "traceChanged": {
+      "chains": [
+        { "chain": "switchTraceChain", "parameters": { "value": "{{ $event.detail.value }}" } }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": { "path": "oj-sp/general-overview-page/loader" },
+      "oj-form-layout": { "path": "ojs/ojformlayout" },
+      "oj-select-single": { "path": "ojs/ojselectsingle" },
+      "oj-input-text": { "path": "ojs/ojinputtext" },
+      "oj-switch": { "path": "ojs/ojswitch" },
+      "oj-button": { "path": "ojs/ojbutton" },
+      "oj-bind-text": { "path": "ojs/ojknockout" }
+    }
+  }
+}

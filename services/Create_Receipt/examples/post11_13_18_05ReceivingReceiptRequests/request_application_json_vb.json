@@ -1,0 +1,27 @@
+{
+    "ReceiptSourceCode": "VENDOR",
+    // "OrganizationId": 300001690456773,
+    "OrganizationCode": "001",
+    // "VendorId": 300000047414503,
+     "VendorName": "EIP Inc",
+     "VendorSiteCode": "EIP US1",
+    // "BusinessUnitId": 300001690071768,
+    // "EmployeeId": 300001690698681,
+    "EmployeeName": "Developer, Rite",
+    "lines": [
+{
+    "ReceiptSourceCode": "VENDOR",
+    "SourceDocumentCode": "PO",
+    "TransactionType": "RECEIVE",
+    "AutoTransactCode": "RECEIVE",
+    // "Subinventory":  "Completed",
+    "OrganizationCode": "001",
+    "DocumentNumber": "US164981",
+    "DocumentLineNumber": 1,
+   "POHeaderId":300001701000411,
+    // "ItemId": 300001696320910,
+    "Quantity": 1,
+    "UnitOfMeasure": "Ea"
+}
+]
+}

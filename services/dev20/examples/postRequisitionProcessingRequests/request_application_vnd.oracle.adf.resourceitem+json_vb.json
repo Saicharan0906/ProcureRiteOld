@@ -1,0 +1,14 @@
+{
+    "ProcurementBU": "US1 Business Unit",
+    "RequisitioningBU": "US1 Business Unit",
+    "Type": "New Order",
+    "Supplier": "EIP Inc",
+    "Buyer": "Developer, Rite",
+    "SupplierSite": "EIP US1",
+    "SourceAgreement": null,
+    "lines": [
+        {
+            "RequisitionLineId": 300001770034258
+        }
+    ]
+}

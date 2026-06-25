@@ -1,0 +1,188 @@
+erDiagram
+  RITE_PDSC_PROJECT_DETAILS {
+    number PROJECT_ID PK "[BIP] active project headers"
+    string PROJECT_NUMBER FK
+    string PROJECT_NAME FK
+  }
+  RITE_PDSC_PJF_PROJECTS_ALL {
+    number PROJECT_ID PK "[BIP] all Fusion projects (LOV)"
+    string PROJECT_NUMBER FK
+    number ORG_ID FK
+  }
+  RITE_PDSC_PROJ_TASKS {
+    number TASK_ID PK "[BIP] project tasks (LOV)"
+    number PROJECT_ID FK
+    string TASK_NUMBER FK
+    string TASK_NAME FK
+  }
+  RITE_PDSC_TASK_DETAILS {
+    number TASK_ID PK "[BIP] task attributes (LOV)"
+    number PROJECT_ID FK
+    string TASK_NUMBER FK
+  }
+  RITE_PDSC_PLAN_DETAILS {
+    string PROJECT_NUMBER FK "[APP] the plan lines (heart)"
+    number LINE_NUMBER FK
+    number PROJECT_ID FK
+    number TASK_ID FK
+    string ITEM_NUMBER FK
+    string SUPPLIER FK
+    number BUSINESS_UNIT_ID FK
+  }
+  RITE_PDSC_PLAN_DETAILS_AUDIT {
+    string PROJECT_NUMBER FK "[APP] plan-line history"
+    string LINE_NUMBER FK
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_EXECUTE_DETAILS {
+    number EXECUTE_ID FK "[APP] plan line -> purchasing"
+    number PLAN_LINE_NUMBER FK
+    string PROJECT_NUMBER FK
+    number TASK_ID FK
+    string PURCHASE_REQUISITION FK
+    string NEGOTIATION FK
+    string RECEIPT FK
+  }
+  RITE_PDSC_EXPEDITE_WORKBENCH {
+    number EXPEDITE_WORKBENCH_ID FK "[APP] PO lines being chased"
+    number EXECUTE_ID FK
+    string PROJECT_NUMBER FK
+    number LINE_NUMBER FK
+    number EXECUTION_PROJECT_ID FK
+  }
+  RITE_PDSC_COMMUNICATION_LOG {
+    number EXPEDITE_WORKBENCH_ID FK "[APP] supplier emails/notes"
+    number EXECUTE_ID FK
+    string COMMUNICATION_METHOD FK
+  }
+  RITE_PDSC_EXPEDITE_DOCUMENTS {
+    number EXPEDITE_WORKBENCH_ID FK "[APP] expedite attachments"
+  }
+  RITE_PDSC_PO_ADDITIONAL_ACTIONS {
+    number EXPEDITE_WORKBENCH_ID FK "[APP] PO Activities checklist"
+    number PO_HEADER_ID FK
+    string PO_NUMBER FK
+  }
+  RITE_PDSC_COST_TRACKER {
+    string PROJECT_NUMBER FK "[APP] planned vs actual cost"
+    number LINE_NUMBER FK
+    string ITEM FK
+    string SUPPLIER FK
+  }
+  RITE_PDSC_DELIVERY_TRACKER {
+    string PROJECT_NUMBER FK "[APP] planned vs actual dates"
+    number EXECUTE_ID FK
+    number LINE_NUMBER FK
+    string ITEM FK
+  }
+  RITE_PDSC_MATERIAL_ALLOCATION {
+    string PROJECT_NUMBER FK "[OIC] receiving allocation"
+    number PO_HEADER_ID FK
+    number PO_LINE_ID FK
+    string REQUISITION_NUMBER FK
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_ORACLE_REQ_DETAILS {
+    string REQ_PK_ID PK "[OIC] copy of Oracle reqs"
+    string REQUISITION_NUMBER FK
+    number REQUISITION_HEADER_ID FK
+    number LINE_NUMBER FK
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_ORACLE_PO_DETAILS {
+    string PO_PK_ID PK "[OIC] copy of Oracle POs"
+    string PO_NUMBER FK
+    number PO_HEADER_ID FK
+    number PO_LINE_ID FK
+    string REQUISITION_NUMBER FK
+    string PROJECT_NUMBER FK
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_ORACLE_REC_DETAILS {
+    number TRANSACTION_ID PK "[OIC] copy of Oracle receipts"
+    string RECEIPT_NUM FK
+    number PO_HEADER_ID FK
+    number PO_LINE_ID FK
+    string PO_NUMBER FK
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_PREP_REQ_DETAILS {
+    string PREP_REQ_PK_ID PK "[OIC] preparer/requester"
+  }
+  RITE_PDSC_APPLICATION_MAINTENANCE {
+    number BUSINESS_UNIT_ID PK "[APP] Admin settings per BU"
+    string BUSINESS_UNIT FK
+  }
+  RITE_PDSC_SUPPLIER_DETAILS {
+    number VENDOR_ID FK "[BIP] supplier list"
+    string VENDOR_NAME FK
+    string VENDOR_NUMBER FK
+    string ENABLED_FLAG FK
+  }
+  RITE_PDSC_BUYER_DETAILS {
+    number BUYER_ID PK "[BIP] buyers (LOV)"
+    string EMAIL_ADDRESS FK
+  }
+  RITE_PDSC_EGP_ITEMS {
+    number INVENTORY_ITEM_ID PK "[BIP] item master (LOV)"
+    number ORGANIZATION_ID PK
+    string ITEM_NUMBER FK
+    string DESCRIPTION FK
+  }
+  RITE_PDSC_EGP_ITEM_CAT {
+    string INVENTORY_ITEM_ID PK "[BIP] item->category (LOV)"
+    string ORGANIZATION_ID PK
+    string CATEGORY_CODE PK
+  }
+  RITE_PDSC_EXP_TYPES {
+    number EXPENDITURE_TYPE_ID PK "[BIP] expenditure types"
+  }
+  RITE_PDSC_INV_ORG {
+    number ORGANIZATION_ID PK "[BIP] inventory orgs (LOV)"
+    string ORGANIZATION_CODE FK
+  }
+  RITE_PDSC_FUN_BU_DETAILS {
+    number BU_ID FK "[BIP] business units (LOV)"
+    string BU_NAME FK
+  }
+  RITE_PDSC_CURRENCY_CODE {
+    string CURRENCY_CODE PK "[BIP] currencies (LOV)"
+  }
+  RITE_PDSC_UNITS_OF_MEASURE {
+    string UOM_CODE FK "[BIP] units of measure (LOV)"
+  }
+  RITE_PDSC_ITEM_ONHAND {
+    string ITEM_NUMBER PK "[BIP] on-hand stock"
+    string ORGANIZATION_CODE PK
+  }
+  RITE_PDSC_NEGOTIATION_TEMPLATES {
+    string STYLE_NAME FK "[BIP] RFQ templates"
+  }
+  RITE_PDSC_APPROVED_SUPPLIERS {
+    number ASL_ID PK "[BIP] approved suppliers/item"
+    string ITEM_NUMBER FK
+  }
+  RITE_PDSC_PJF_PROJECTS_ALL ||--o{ RITE_PDSC_PROJECT_DETAILS : "project_id"
+  RITE_PDSC_PROJECT_DETAILS ||--o{ RITE_PDSC_PROJ_TASKS : "project_id"
+  RITE_PDSC_PROJECT_DETAILS ||--o{ RITE_PDSC_PLAN_DETAILS : "project_number"
+  RITE_PDSC_PROJ_TASKS ||--o{ RITE_PDSC_PLAN_DETAILS : "task_id"
+  RITE_PDSC_EGP_ITEMS ||--o{ RITE_PDSC_PLAN_DETAILS : "item_number"
+  RITE_PDSC_SUPPLIER_DETAILS ||--o{ RITE_PDSC_PLAN_DETAILS : "supplier"
+  RITE_PDSC_BUYER_DETAILS ||--o{ RITE_PDSC_PLAN_DETAILS : "buyer"
+  RITE_PDSC_EXP_TYPES ||--o{ RITE_PDSC_PLAN_DETAILS : "expenditure_type"
+  RITE_PDSC_PLAN_DETAILS ||--o{ RITE_PDSC_PLAN_DETAILS_AUDIT : "project+line (history)"
+  RITE_PDSC_PLAN_DETAILS ||--o{ RITE_PDSC_EXECUTE_DETAILS : "plan_line + project"
+  RITE_PDSC_EXECUTE_DETAILS ||--o{ RITE_PDSC_EXPEDITE_WORKBENCH : "execute_id"
+  RITE_PDSC_EXPEDITE_WORKBENCH ||--o{ RITE_PDSC_COMMUNICATION_LOG : "expedite_wb_id"
+  RITE_PDSC_EXPEDITE_WORKBENCH ||--o{ RITE_PDSC_EXPEDITE_DOCUMENTS : "expedite_wb_id"
+  RITE_PDSC_EXPEDITE_WORKBENCH ||--o{ RITE_PDSC_PO_ADDITIONAL_ACTIONS : "expedite_wb_id (PO activities)"
+  RITE_PDSC_EXECUTE_DETAILS ||--o{ RITE_PDSC_DELIVERY_TRACKER : "execute_id"
+  RITE_PDSC_PLAN_DETAILS ||--o{ RITE_PDSC_COST_TRACKER : "project + line"
+  RITE_PDSC_EXECUTE_DETAILS }o--o{ RITE_PDSC_ORACLE_REQ_DETAILS : "purchase_requisition = requisition_number"
+  RITE_PDSC_ORACLE_REQ_DETAILS ||--o{ RITE_PDSC_ORACLE_PO_DETAILS : "requisition_number"
+  RITE_PDSC_ORACLE_PO_DETAILS ||--o{ RITE_PDSC_ORACLE_REC_DETAILS : "po_header_id + po_line_id"
+  RITE_PDSC_ORACLE_PO_DETAILS ||--o{ RITE_PDSC_MATERIAL_ALLOCATION : "po_header_id / po_line_id"
+  RITE_PDSC_ORACLE_PO_DETAILS ||--o{ RITE_PDSC_PO_ADDITIONAL_ACTIONS : "po_header_id"
+  RITE_PDSC_FUN_BU_DETAILS ||--o{ RITE_PDSC_APPLICATION_MAINTENANCE : "business_unit_id"
+  RITE_PDSC_EGP_ITEMS ||--o{ RITE_PDSC_EGP_ITEM_CAT : "org + item"
+  RITE_PDSC_EGP_ITEMS ||--o{ RITE_PDSC_ITEM_ONHAND : "item_number"

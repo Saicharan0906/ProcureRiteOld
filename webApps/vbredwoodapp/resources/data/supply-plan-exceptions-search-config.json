@@ -1,0 +1,5 @@
+{
+  "description": "Supply Plan Exceptions smart search configuration (keyword only; view-only page, no filters)",
+  "options": { "keyword": "on" },
+  "filters": {}
+}

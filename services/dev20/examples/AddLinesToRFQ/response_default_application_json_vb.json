@@ -1,0 +1,126 @@
+{
+    "AuctionHeaderId": 300001769626164,
+    "LineId": 2,
+    "Line": "2",
+    "ParentLine": null,
+    "Requisition": null,
+    "RequisitionLine": null,
+    "SourceAgreement": null,
+    "SourceAgreementLine": null,
+    "LineCloseDate": null,
+    "SequenceNumber": 1,
+    "ParentSequenceNumber": null,
+    "GroupType": "Line",
+    "GroupTypeCode": "LINE",
+    "PriceAndQuantityEnabledFlag": true,
+    "UnitTargetPrice": null,
+    "DisplayUnitTargetPriceFlag": null,
+    "LineDescription": "Laptop",
+    "RequisitioningBU": null,
+    "RequisitioningBUId": null,
+    "LineType": "Goods",
+    "LineTypeId": 1,
+    "Item": "AS00106",
+    "ItemId": 100000000457384,
+    "ItemRevision": null,
+    "CategoryName": "Software",
+    "CategoryId": 300000047312470,
+    "Quantity": null,
+    "EstimatedQuantity": 10,
+    "UOM": "Ea",
+    "UOMCode": "zzu",
+    "ShipToLocation": null,
+    "ShipToLocationId": null,
+    "RequestedDeliveryDate": null,
+    "RequestedShipDate": null,
+    "CurrentPrice": 250,
+    "TargetPrice": 200,
+    "DisplayTargetPriceFlag": true,
+    "ResponseRevisionLineDecrementValue": null,
+    "StartPrice": 249,
+    "RetainageRate": null,
+    "MaximumRetainageAmount": null,
+    "NoteToSuppliers": "Laptops",
+    "AllowAlternateLinesFlag": false,
+    "EstimatedTotalAmount": null,
+    "MinimumReleaseAmount": null,
+    "PriceBreakType": "Cumulative",
+    "PriceBreakTypeCode": "CUMULATIVE",
+    "SuppliersCanModifyPriceBreaksFlag": true,
+    "OrderTypeLookupCode": "QUANTITY",
+    "CreationDate": "2025-08-18T06:03:19+00:00",
+    "CreatedBy": "RITE.DEVELOPER",
+    "LastUpdateDate": "2025-08-18T06:03:21.145+00:00",
+    "LastUpdatedBy": "RITE.DEVELOPER",
+    "PriceDisabledFlag": false,
+    "QuantityDisabledFlag": false,
+    "LineOriginationCode": null,
+    "HasShipmentsFlag": false,
+    "LineFilteringNumber": null,
+    "AttachmentsCount": null,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2",
+            "name": "lines",
+            "kind": "item",
+            "properties": {
+                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000001770400000001737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B02000078700000000178"
+            }
+        },
+        {
+            "rel": "canonical",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2",
+            "name": "lines",
+            "kind": "item"
+        },
+        {
+            "rel": "parent",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164",
+            "name": "supplierNegotiations",
+            "kind": "item"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/DFF",
+            "name": "DFF",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/attachments",
+            "name": "attachments",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/costFactors",
+            "name": "costFactors",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/lineAttributeGroups",
+            "name": "lineAttributeGroups",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/negotiationLineRecommendedSuppliers",
+            "name": "negotiationLineRecommendedSuppliers",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/priceBreaks",
+            "name": "priceBreaks",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/supplierNegotiations/300001769626164/child/lines/2/child/priceTiers",
+            "name": "priceTiers",
+            "kind": "collection"
+        }
+    ]
+}

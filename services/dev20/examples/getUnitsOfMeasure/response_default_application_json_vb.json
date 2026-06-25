@@ -1,0 +1,742 @@
+{
+    "items": [
+        {
+            "UOMClassName": "ACTM",
+            "UOMClassCode": "ACTM",
+            "UOMId": 300000181137759,
+            "UOMCode": "ALB"
+        },
+        {
+            "UOMClassName": "Each",
+            "UOMClassCode": "EA",
+            "UOMId": 300001700793130,
+            "UOMCode": "AST"
+        },
+        {
+            "UOMClassName": "BAG",
+            "UOMClassCode": "BAG",
+            "UOMId": 300000306853989,
+            "UOMCode": "BAG"
+        },
+        {
+            "UOMClassName": "Each",
+            "UOMClassCode": "EA",
+            "UOMId": 300001001693800,
+            "UOMCode": "BOX"
+        },
+        {
+            "UOMClassName": "BUNDLE",
+            "UOMClassCode": "BUNDLE",
+            "UOMId": 300000306853988,
+            "UOMCode": "BUN"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000177175172,
+            "UOMCode": "zzG"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000183670797,
+            "UOMCode": "BI"
+        },
+        {
+            "UOMClassName": "CONTENT",
+            "UOMClassCode": "CONTENT",
+            "UOMId": 300000181852003,
+            "UOMCode": "Brx"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000177175173,
+            "UOMCode": "zzO"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000177175104,
+            "UOMCode": "zzB"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239498,
+            "UOMCode": "CM2"
+        },
+        {
+            "UOMClassName": "Currency",
+            "UOMClassCode": "9",
+            "UOMId": 300000069554924,
+            "UOMCode": "zzR"
+        },
+        {
+            "UOMClassName": "Currency",
+            "UOMClassCode": "9",
+            "UOMId": 300000356932409,
+            "UOMCode": "CUR"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000047284474,
+            "UOMCode": "zzi"
+        },
+        {
+            "UOMClassName": "TEMP",
+            "UOMClassCode": "TEMP",
+            "UOMId": 300000223875932,
+            "UOMCode": "C"
+        },
+        {
+            "UOMClassName": "DOZEN",
+            "UOMClassCode": "DOZEN",
+            "UOMId": 300000306853990,
+            "UOMCode": "DOZ"
+        },
+        {
+            "UOMClassName": "DOZEN",
+            "UOMClassCode": "DOZEN",
+            "UOMId": 300000306854006,
+            "UOMCode": "DDZ"
+        },
+        {
+            "UOMClassName": "Each",
+            "UOMClassCode": "EA",
+            "UOMId": 300000306854005,
+            "UOMCode": "DEA"
+        },
+        {
+            "UOMClassName": "BUNDLE",
+            "UOMClassCode": "BUNDLE",
+            "UOMId": 300000306854004,
+            "UOMCode": "DBD"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000047284477,
+            "UOMCode": "zzf"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000047284475,
+            "UOMCode": "zzh"
+        },
+        {
+            "UOMClassName": "Currency",
+            "UOMClassCode": "9",
+            "UOMId": 300000069554923,
+            "UOMCode": "zzS"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000047284454,
+            "UOMCode": "zzu"
+        },
+        {
+            "UOMClassName": "Each",
+            "UOMClassCode": "EA",
+            "UOMId": 300000306853991,
+            "UOMCode": "EA"
+        },
+        {
+            "UOMClassName": "LENGHT",
+            "UOMClassCode": "LENGTH",
+            "UOMId": 300000313535060,
+            "UOMCode": "FT"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239501,
+            "UOMCode": "FT2"
+        },
+        {
+            "UOMClassName": "TEMP",
+            "UOMClassCode": "TEMP",
+            "UOMId": 300000223875931,
+            "UOMCode": "F"
+        },
+        {
+            "UOMClassName": "Data",
+            "UOMClassCode": "1",
+            "UOMId": 300000047284442,
+            "UOMCode": "zzy"
+        },
+        {
+            "UOMClassName": "Currency",
+            "UOMClassCode": "9",
+            "UOMId": 300000069554922,
+            "UOMCode": "zzT"
+        },
+        {
+            "UOMClassName": "FREQ",
+            "UOMClassCode": "FREQ",
+            "UOMId": 300000152242634,
+            "UOMCode": "GHz"
+        },
+        {
+            "UOMClassName": "MASS",
+            "UOMClassCode": "MASS",
+            "UOMId": 300000916103651,
+            "UOMCode": "MAS"
+        },
+        {
+            "UOMClassName": "FLUID",
+            "UOMClassCode": "FLUID",
+            "UOMId": 300000181736376,
+            "UOMCode": "Gal"
+        },
+        {
+            "UOMClassName": "Liquid",
+            "UOMClassCode": "3",
+            "UOMId": 300000181137685,
+            "UOMCode": "GAL"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000194348371,
+            "UOMCode": "HA"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000356932426,
+            "UOMCode": "HRS"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300001517582952,
+            "UOMCode": "HR"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000047284457,
+            "UOMCode": "zzt"
+        },
+        {
+            "UOMClassName": "FREQ",
+            "UOMClassCode": "FREQ",
+            "UOMId": 300000233856246,
+            "UOMCode": "Hz"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239500,
+            "UOMCode": "IN2"
+        },
+        {
+            "UOMClassName": "LENGHT",
+            "UOMClassCode": "LENGTH",
+            "UOMId": 300000313535066,
+            "UOMCode": "IN"
+        },
+        {
+            "UOMClassName": "KG",
+            "UOMClassCode": "KG",
+            "UOMId": 300001768357850,
+            "UOMCode": "KG"
+        },
+        {
+            "UOMClassName": "FREQ",
+            "UOMClassCode": "FREQ",
+            "UOMId": 300000183776821,
+            "UOMCode": "KHz"
+        },
+        {
+            "UOMClassName": "MASS",
+            "UOMClassCode": "MASS",
+            "UOMId": 300000916104197,
+            "UOMCode": "KGS"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239499,
+            "UOMCode": "KM2"
+        },
+        {
+            "UOMClassName": "WEIGHT",
+            "UOMClassCode": "WEIGHT",
+            "UOMId": 300000916103624,
+            "UOMCode": "WGT"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000047284481,
+            "UOMCode": "zzb"
+        },
+        {
+            "UOMClassName": "LENGHT",
+            "UOMClassCode": "LENGTH",
+            "UOMId": 300000313535056,
+            "UOMCode": "LEN"
+        },
+        {
+            "UOMClassName": "VOLUME-1",
+            "UOMClassCode": "VOLUME-1",
+            "UOMId": 300000916103667,
+            "UOMCode": "LIT"
+        },
+        {
+            "UOMClassName": "COLOR",
+            "UOMClassCode": "COLOR",
+            "UOMId": 300000181852006,
+            "UOMCode": "Lab"
+        },
+        {
+            "UOMClassName": "VOLUME",
+            "UOMClassCode": "VOLUME",
+            "UOMId": 300000916103620,
+            "UOMCode": "VOL"
+        },
+        {
+            "UOMClassName": "Watts",
+            "UOMClassCode": "Watts",
+            "UOMId": 300000219400885,
+            "UOMCode": "lm"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239493,
+            "UOMCode": "M2"
+        },
+        {
+            "UOMClassName": "Data",
+            "UOMClassCode": "1",
+            "UOMId": 300000047284466,
+            "UOMCode": "zzq"
+        },
+        {
+            "UOMClassName": "MH LIQUID",
+            "UOMClassCode": "MH LIQUID",
+            "UOMId": 300001705376602,
+            "UOMCode": "MHL"
+        },
+        {
+            "UOMClassName": "FREQ",
+            "UOMClassCode": "FREQ",
+            "UOMId": 300000152242640,
+            "UOMCode": "MHz"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000184239502,
+            "UOMCode": "MI2"
+        },
+        {
+            "UOMClassName": "VOLUME-1",
+            "UOMClassCode": "VOLUME-1",
+            "UOMId": 300000916103661,
+            "UOMCode": "V0L"
+        },
+        {
+            "UOMClassName": "AREA",
+            "UOMClassCode": "AREA",
+            "UOMId": 300000194348369,
+            "UOMCode": "MM2"
+        },
+        {
+            "UOMClassName": "MONTH-1",
+            "UOMClassCode": "MONTH-1",
+            "UOMId": 300000575085753,
+            "UOMCode": "MON"
+        },
+        {
+            "UOMClassName": "WEIGHT",
+            "UOMClassCode": "WEIGHT",
+            "UOMId": 300001517106247,
+            "UOMCode": "MTN"
+        },
+        {
+            "UOMClassName": "LENGTH",
+            "UOMClassCode": "LENGTH-1",
+            "UOMId": 300000916103642,
+            "UOMCode": "LGT"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000307373891,
+            "UOMCode": "asd"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000047284476,
+            "UOMCode": "zzg"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000154525516,
+            "UOMCode": "MT"
+        },
+        {
+            "UOMClassName": "Month",
+            "UOMClassCode": "4",
+            "UOMId": 300000047284451,
+            "UOMCode": "zzv"
+        },
+        {
+            "UOMClassName": "FORCE",
+            "UOMClassCode": "FORCE",
+            "UOMId": 300000181250601,
+            "UOMCode": "NM"
+        },
+        {
+            "UOMClassName": "Pressure",
+            "UOMClassCode": "PRESSURE",
+            "UOMId": 300000233444850,
+            "UOMCode": "P"
+        },
+        {
+            "UOMClassName": "PERCENTAGE",
+            "UOMClassCode": "PERCENTAGE",
+            "UOMId": 300001690555578,
+            "UOMCode": "%PE"
+        },
+        {
+            "UOMClassName": "CONTAINER",
+            "UOMClassCode": "CONTAINER",
+            "UOMId": 300000205276834,
+            "UOMCode": "PLT"
+        },
+        {
+            "UOMClassName": "MASS",
+            "UOMClassCode": "MASS",
+            "UOMId": 300000916103655,
+            "UOMCode": "LBS"
+        },
+        {
+            "UOMClassName": "Pressure",
+            "UOMClassCode": "PRESSURE",
+            "UOMId": 300000233444853,
+            "UOMCode": "PSI"
+        },
+        {
+            "UOMClassName": "UNIFORMITY",
+            "UOMClassCode": "UNIFORMITY",
+            "UOMId": 300000181852009,
+            "UOMCode": "PU"
+        },
+        {
+            "UOMClassName": "PERCENTAGE",
+            "UOMClassCode": "PERCENTAGE",
+            "UOMId": 300001690555574,
+            "UOMCode": "PER"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000219374969,
+            "UOMCode": "zzK"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000156597723,
+            "UOMCode": "QTR"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000047284479,
+            "UOMCode": "zzd"
+        },
+        {
+            "UOMClassName": "Data",
+            "UOMClassCode": "1",
+            "UOMId": 300000047284467,
+            "UOMCode": "zzp"
+        },
+        {
+            "UOMClassName": "TEMP",
+            "UOMClassCode": "TEMP",
+            "UOMId": 300000223875928,
+            "UOMCode": "T"
+        },
+        {
+            "UOMClassName": "WEIGHT",
+            "UOMClassCode": "WEIGHT",
+            "UOMId": 300001516246384,
+            "UOMCode": "TON"
+        },
+        {
+            "UOMClassName": "KG",
+            "UOMClassCode": "KG",
+            "UOMId": 300001768357860,
+            "UOMCode": "TN"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000558569563,
+            "UOMCode": "TST"
+        },
+        {
+            "UOMClassName": "MASS",
+            "UOMClassCode": "MASS",
+            "UOMId": 300001001694007,
+            "UOMCode": "TUL"
+        },
+        {
+            "UOMClassName": "Quantity",
+            "UOMClassCode": "5",
+            "UOMId": 300000324861081,
+            "UOMCode": "UNT"
+        },
+        {
+            "UOMClassName": "Currency",
+            "UOMClassCode": "9",
+            "UOMId": 300000069554919,
+            "UOMCode": "zzU"
+        },
+        {
+            "UOMClassName": "EMF",
+            "UOMClassCode": "EMF",
+            "UOMId": 300000182345261,
+            "UOMCode": "V"
+        },
+        {
+            "UOMClassName": "Watts",
+            "UOMClassCode": "Watts",
+            "UOMId": 300000219400882,
+            "UOMCode": "W"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000047284478,
+            "UOMCode": "zze"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000154525551,
+            "UOMCode": "YR"
+        },
+        {
+            "UOMClassName": "Month",
+            "UOMClassCode": "4",
+            "UOMId": 300000047284473,
+            "UOMCode": "zzj"
+        },
+        {
+            "UOMClassName": "ENERGY",
+            "UOMClassCode": "ENE",
+            "UOMId": 300000187673055,
+            "UOMCode": "amp"
+        },
+        {
+            "UOMClassName": "VISCOSITY",
+            "UOMClassCode": "VISCOSITY",
+            "UOMId": 300000183776823,
+            "UOMCode": "cSt"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000194250215,
+            "UOMCode": "cg"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284469,
+            "UOMCode": "zzn"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000194348406,
+            "UOMCode": "cm3"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000047284480,
+            "UOMCode": "zzc"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000047284460,
+            "UOMCode": "zzs"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000194348441,
+            "UOMCode": "dl"
+        },
+        {
+            "UOMClassName": "ENERGY",
+            "UOMClassCode": "ENE",
+            "UOMId": 300000187673052,
+            "UOMCode": "eV"
+        },
+        {
+            "UOMClassName": "Liquid",
+            "UOMClassCode": "3",
+            "UOMId": 300000047284448,
+            "UOMCode": "zzw"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284470,
+            "UOMCode": "zzm"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000047284487,
+            "UOMCode": "zzV"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000194348409,
+            "UOMCode": "hl"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284445,
+            "UOMCode": "zzx"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000116443105,
+            "UOMCode": "zzQ"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000047284485,
+            "UOMCode": "zzX"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284472,
+            "UOMCode": "zzk"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000047284463,
+            "UOMCode": "zzr"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284468,
+            "UOMCode": "zzo"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000047284483,
+            "UOMCode": "M3"
+        },
+        {
+            "UOMClassName": "ENERGY",
+            "UOMClassCode": "ENE",
+            "UOMId": 300000194348462,
+            "UOMCode": "mA"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000047284482,
+            "UOMCode": "zza"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000047284486,
+            "UOMCode": "zzW"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000152243443,
+            "UOMCode": "mi"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000047284471,
+            "UOMCode": "zzl"
+        },
+        {
+            "UOMClassName": "Volume",
+            "UOMClassCode": "7",
+            "UOMId": 300000194348404,
+            "UOMCode": "mm3"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000156397636,
+            "UOMCode": "mp"
+        },
+        {
+            "UOMClassName": "Time",
+            "UOMClassCode": "6",
+            "UOMId": 300000194250217,
+            "UOMCode": "ns"
+        },
+        {
+            "UOMClassName": "Weight",
+            "UOMClassCode": "8",
+            "UOMId": 300000047284484,
+            "UOMCode": "zzY"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000156397637,
+            "UOMCode": "px"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000152243442,
+            "UOMCode": "yd"
+        },
+        {
+            "UOMClassName": "Dimension",
+            "UOMClassCode": "2",
+            "UOMId": 300000187673023,
+            "UOMCode": "mmi"
+        }
+    ],
+    "count": 121,
+    "hasMore": false,
+    "limit": 150,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/unitsOfMeasure",
+            "name": "unitsOfMeasure",
+            "kind": "collection"
+        }
+    ]
+}

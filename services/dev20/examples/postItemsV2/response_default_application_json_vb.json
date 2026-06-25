@@ -1,0 +1,980 @@
+{
+    "ItemId": 300001769363312,
+    "OrganizationId": 300000047274441,
+    "OrganizationCode": "000",
+    "ItemClass": "Root Item Class",
+    "Template": null,
+    "ItemNumber": "0006204La235",
+    "ItemDescription": "0006204L\n",
+    "ApprovalStatusValue": null,
+    "ItemStatusValue": "Active",
+    "LifecyclePhaseValue": "Production",
+    "StyleItemFlag": null,
+    "StyleItemNumberValue": null,
+    "Keyword": null,
+    "IgnoreDuplicateItemFlag": "false",
+    "UserItemTypeValue": null,
+    "PackTypeValue": "Mixed Module",
+    "LongDescription": null,
+    "FormattedDescription": null,
+    "PrimaryUOMValue": "Ea",
+    "TransactionConversionValue": "Both",
+    "DefaultingControlValue": null,
+    "PositiveDeviationFactor": 0,
+    "NegativeDeviationFactor": 0,
+    "CopyItemAndApplyTemplatesFlag": null,
+    "CopyAssociationsFlag": false,
+    "CopyAttachmentsFlag": false,
+    "CopyCategoriesFlag": false,
+    "CopyFromItemValue": null,
+    "CopyFromRevisionValue": null,
+    "CopyFromVersionValue": null,
+    "CopyOrganizationAssignmentsFlag": false,
+    "LastSubmittedNewItemRequest": null,
+    "ChangeNotice": null,
+    "ChangeOrderLineSequenceNumber": null,
+    "StructureItemTypeValue": "Standard",
+    "CreateConfiguredItem": null,
+    "ConfigModelTypeValue": "Standard",
+    "EffectivityControlValue": "Date",
+    "BaseItemValue": null,
+    "AutoCreatedConfigurationFlag": false,
+    "PickComponentsFlag": false,
+    "AssembleToOrderFlag": false,
+    "CostingEnabledFlag": true,
+    "IncludeInRollUpFlag": true,
+    "StandardLotSize": null,
+    "InventoryAssetFlag": true,
+    "BuildInWIPFlag": true,
+    "WIPSupplyTypeValue": "Push",
+    "WIPSupplyLocatorValue": null,
+    "WIPSupplySubinventoryValue": null,
+    "OvercompletionToleranceTypeValue": null,
+    "OvercompletionToleranceValue": null,
+    "InventoryCarryPenalty": null,
+    "OperationSlackPenalty": null,
+    "RecipeEnabledFlag": false,
+    "ProcessQualityEnabledFlag": false,
+    "ProcessCostingEnabledFlag": false,
+    "ProcessExecutionEnabledFlag": false,
+    "ProcessSupplySubinventoryValue": null,
+    "ProcessSupplyLocatorValue": null,
+    "ProcessYieldSubinventoryValue": null,
+    "ProcessYieldLocatorValue": null,
+    "HazardousMaterialFlag": false,
+    "CASNumber": null,
+    "AssetTrackedFlag": false,
+    "AssetClassValue": "Equipment",
+    "ServiceRequestEnabledValue": null,
+    "DefectTrackingOnFlag": null,
+    "ServiceDurationTypeValue": "Open Ended",
+    "ServiceDuration": null,
+    "ServiceDurationPeriodValue": null,
+    "ServiceStartTypeValue": "Milestone",
+    "ServiceStartDelay": 0,
+    "AllowSuspendFlag": false,
+    "AllowTerminateFlag": false,
+    "RequiresItemAssociationFlag": false,
+    "CreateFixedAssetFlag": null,
+    "InstanceClassValue": null,
+    "BillingTypeValue": null,
+    "ServiceBillingEnabledFlag": false,
+    "RecoveredPartDispositionValue": null,
+    "InventoryItemFlag": true,
+    "StockEnabledFlag": true,
+    "MaterialTransactionEnabledFlag": true,
+    "ReservableFlag": true,
+    "CheckMaterialShortageFlag": false,
+    "RevisionQuantityControlFlag": false,
+    "BulkPickedFlag": false,
+    "LotControlValue": "No lot control",
+    "StartingLotPrefix": null,
+    "StartingLotNumber": null,
+    "MaturityDays": null,
+    "HoldDays": null,
+    "LotExpirationControlValue": "No shelf life control",
+    "ShelfLifeDays": 0,
+    "RetestInterval": null,
+    "ExpirationActionValue": null,
+    "ExpirationActionInterval": null,
+    "ChildLotEnabledFlag": false,
+    "ChildLotFormatValidationFlag": false,
+    "CopyLotAttributeFlag": false,
+    "ChildLotPrefix": null,
+    "ChildLotStartingNumber": null,
+    "ChildLotParent": null,
+    "LotTranslateEnabledFlag": false,
+    "LotSplitEnabledFlag": false,
+    "LotDivisibleFlag": false,
+    "LotSubstitutionEnabledFlag": null,
+    "LotMergeEnabledFlag": false,
+    "GradeControlFlag": false,
+    "DefaultGradeValue": null,
+    "SerialGenerationValue": "No serial number control",
+    "SerialStartingPrefix": null,
+    "SerialStartingNumber": null,
+    "NegativeMeasurementError": null,
+    "PositiveMeasurementError": null,
+    "CycleCountEnabledFlag": true,
+    "LotStatusEnabledFlag": false,
+    "SerialStatusEnabledFlag": false,
+    "DefaultLotStatusValue": null,
+    "DefaultSerialStatusValue": null,
+    "RestrictSubinventoriesFlag": false,
+    "RestrictLocatorsFlag": false,
+    "StockLocatorControlValue": "No control",
+    "DimensionUOMValue": null,
+    "UnitWidthQuantity": null,
+    "UnitLengthQuantity": null,
+    "UnitHeightQuantity": null,
+    "WeightUOMValue": null,
+    "UnitWeightQuantity": null,
+    "VolumeUOMValue": null,
+    "UnitVolumeQuantity": null,
+    "ContainerItemFlag": null,
+    "ContainerTypeValue": null,
+    "MaximumLoadWeight": null,
+    "VehicleItemFlag": null,
+    "InternalVolume": null,
+    "MinimumFillPercent": null,
+    "WarehouseEquipmentFlag": false,
+    "EventFlag": null,
+    "CollateralFlag": null,
+    "CustomerOrderFlag": true,
+    "CustomerOrderEnabledFlag": true,
+    "ATPComponentsValue": "None",
+    "PickingRuleValue": null,
+    "RMAInspectionRequiredFlag": false,
+    "EligibilityRuleFlag": null,
+    "ReturnableFlag": true,
+    "ATPValue": "Material and Resource",
+    "FinancingAllowedFlag": null,
+    "SalesProductTypeValue": null,
+    "TransactionEnabledFlag": true,
+    "OrderManagementIndivisibleFlag": null,
+    "DefaultSalesOrderSourceTypeValue": "Internal",
+    "ElectronicFormatFlag": null,
+    "ShippableFlag": true,
+    "DefaultShippingOrganizationValue": null,
+    "ShipModelCompleteFlag": false,
+    "DownloadableFlag": null,
+    "OverShipmentTolerance": null,
+    "UnderShipmentTolerance": null,
+    "OverReturnTolerance": null,
+    "UnderReturnTolerance": null,
+    "InvoiceEnabledFlag": true,
+    "AccountingRuleValue": null,
+    "PaymentTermsValue": null,
+    "OutputTaxClassificationCodeValue": null,
+    "InvoicedFlag": true,
+    "InvoicingRuleValue": null,
+    "SalesAccountValue": null,
+    "WebStatusValue": "Unpublished",
+    "BackOrderableFlag": null,
+    "OrderableOnWebFlag": true,
+    "MinimumLicenseQuantity": null,
+    "InventoryPlanningMethodValue": "Not planned",
+    "PlanningMakeBuyValue": "Buy",
+    "Planner": null,
+    "SubcontractingComponentValue": null,
+    "MinimumMinmaxQuantity": null,
+    "MaximumMinmaxQuantity": null,
+    "MinimumOrderQuantity": null,
+    "MaximumOrderQuantity": null,
+    "OrderCost": null,
+    "SourceOrganizationValue": null,
+    "SourceSubinventoryOrganizationValue": null,
+    "SourceSubinventoryValue": null,
+    "FixedOrderQuantity": null,
+    "FixedDaysSupply": null,
+    "FixedLotSizeMultiplier": null,
+    "ReleaseAuthorizationRequiredValue": "Customer",
+    "AutomaticallyExpireASNFlag": false,
+    "ConsignedFlag": false,
+    "ReplenishmentMinimumOrder": null,
+    "ReplenishmentMaximumOrder": null,
+    "VMIFixedOrderQuantity": null,
+    "ForecastTypelValue": "Order Forecast",
+    "ForecastHorizon": null,
+    "PlanningMethodValue": "MRP Planning",
+    "RoundingControlTypeFlag": true,
+    "CreateSupplyFlag": true,
+    "CriticalComponentFlag": false,
+    "PlanningTimeFence": "User Defined Time Fence",
+    "DemandTimeFence": null,
+    "ReleaseTimeFence": null,
+    "ShrinkageRate": null,
+    "ForecastControlValue": "Consume then Explode",
+    "AcceptableEarlyDays": null,
+    "PlanningTimeDays": 1,
+    "DemandTimeDays": null,
+    "ReleaseTimeDays": null,
+    "MRPCalculateATPFlag": null,
+    "RepairLeadtime": null,
+    "RepairYield": null,
+    "PreprocessingDays": null,
+    "PostprocessingDays": 0,
+    "ProcessingDays": null,
+    "VariableLeadTime": 0.005,
+    "CumulativeTotalLeadTime": null,
+    "FixedLeadTime": 1,
+    "CumulativeManufacturingLeadTime": null,
+    "LeadTimeLotSize": 1,
+    "PurchasingFlag": true,
+    "UseApprovedSupplierFlag": false,
+    "NegotiationRequiredFlag": null,
+    "PurchasingInputTaxClassificationValue": null,
+    "InvoiceCloseTolerancePercentage": null,
+    "HazardClassValue": null,
+    "AssetCategoryValue": null,
+    "PurchasableFlag": true,
+    "TaxableFlag": false,
+    "BuyerOrganizationValue": null,
+    "DefaultBuyerValue": null,
+    "ReceiptCloseTolerancePercentage": null,
+    "UNNumberValue": null,
+    "ListPrice": null,
+    "PriceTolerancePercentage": null,
+    "MarketPrice": null,
+    "RoundingFactor": null,
+    "MatchApprovalLevelValue": null,
+    "MatchConfigurationOptionValue": null,
+    "ReceiptDateActionValue": null,
+    "DaysEarlyReceiptAllowed": null,
+    "DaysLateReceiptAllowed": null,
+    "AllowSubstituteReceiptsFlag": null,
+    "AllowUnorderedReceiptsFlag": null,
+    "QuantityReceivedToleranceAction": null,
+    "QuantityReceivedTolerancePercentage": null,
+    "ItemExtensibleFlexfieldCategoryCode": "ROOT_ICC",
+    "CreationDate": "2025-08-13T10:19:09.002+00:00",
+    "LastUpdateDate": "2025-08-13T10:19:10.619+00:00",
+    "BackToBackEnabledFlag": false,
+    "ContractManufacturingFlag": false,
+    "DaysOfCover": 5,
+    "DemandPeriod": 10,
+    "SafetyStockPlanningMethodValue": "Days of Cover",
+    "OutsideProcessServiceFlag": false,
+    "AllowMaintenanceAssetFlag": false,
+    "EnableGenealogyTrackingFlag": false,
+    "EngineeredItemFlag": false,
+    "ProcurementBusinessUnitName": null,
+    "ForcePurchaseLeadTimeFlag": true,
+    "ReplacementTypeValue": null,
+    "BuyerEmailAddress": null,
+    "AssetTrackedValue": "Not Tracked",
+    "RequestId": null,
+    "CreatedBy": "RITE.DEVELOPER",
+    "CreationDateTime": "2025-08-13T10:19:09.002+00:00",
+    "LastUpdateDateTime": "2025-08-13T10:19:10.619+00:00",
+    "LastUpdateLogin": "3B778D1E9F61920BE0635661F00A4672",
+    "LastUpdatedBy": "RITE.DEVELOPER",
+    "InternallyTransferableFlag": true,
+    "TransferOrdersEnabledFlag": true,
+    "ReplenishmentMaximumDaysOfSupply": null,
+    "CustomerSelfServiceEnabledFlag": false,
+    "AllowPurchasingDocumentDescriptionUpdateFlag": true,
+    "EnableContractCoverage": true,
+    "CarryingCostPercentage": 70,
+    "ReplenishmentMinimumDaysOfSupply": null,
+    "AllowExpressTransactionsFlag": null,
+    "ReceiptRoutingValue": null,
+    "InvoiceMatchOptionValue": null,
+    "CommsActivationRequiredFlag": null,
+    "RequiresFulfillmentLocationFlag": false,
+    "IssueUOMValue": null,
+    "EnforceShipToLocationValue": null,
+    "StandardCoverageValue": null,
+    "ReplenishmentSourceTypeValue": null,
+    "TrackingUOMValue": "Primary",
+    "SecondaryUOMValue": null,
+    "PricingUOMValue": "Primary",
+    "HardPeggingLevelValue": "None",
+    "CommonSupplyProjectDemandFlag": null,
+    "EnableIotFlag": false,
+    "ExpenditureTypeValue": null,
+    "PackagingStringValue": null,
+    "CreateSupplyAfterDate": null,
+    "CreateFixedAssetValue": null,
+    "UnderCompletionToleranceTypeValue": null,
+    "UnderCompletionToleranceValue": null,
+    "DefaultRepairTransactionName": null,
+    "CreatedFromItemId": null,
+    "CreatedFromItemNumber": null,
+    "CreatedFromItemRevision": null,
+    "ItemObjectTypeValue": "Item",
+    "PartsSourcingValue": null,
+    "OrderModifierStartQuantityFlag": null,
+    "PreliminaryItemFlag": true,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9",
+            "name": "itemsV2",
+            "kind": "item",
+            "properties": {
+                "changeIndicator": "ACED0005737200136A6176612E7574696C2E41727261794C6973747881D21D99C7619D03000149000473697A65787000000002770400000002737200116A6176612E6C616E672E496E746567657212E2A0A4F781873802000149000576616C7565787200106A6176612E6C616E672E4E756D62657286AC951D0B94E08B0200007870000000017371007E00020000000278"
+            }
+        },
+        {
+            "rel": "canonical",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9",
+            "name": "itemsV2",
+            "kind": "item"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPaymentTermsValue",
+            "name": "LovPaymentTermsValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSourceTypeValue",
+            "name": "LovSourceTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovConfigModelTypeValue",
+            "name": "LovConfigModelTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/ExpenditureTypeValueVA",
+            "name": "ExpenditureTypeValueVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSecondaryUomValue",
+            "name": "LovSecondaryUomValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovCopyFromRevisionValue",
+            "name": "LovCopyFromRevisionValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovIbItemInstanceClassValue",
+            "name": "LovIbItemInstanceClassValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDefaultGradeValue",
+            "name": "LovDefaultGradeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovWebStatusValue",
+            "name": "LovWebStatusValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/ContractCoveragePVO1",
+            "name": "ContractCoveragePVO1",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovBaseItemValue",
+            "name": "LovBaseItemValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPickingRuleValue",
+            "name": "LovPickingRuleValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovMatchApprovalLevelValue",
+            "name": "LovMatchApprovalLevelValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/PackagingStringsPVO1",
+            "name": "PackagingStringsPVO1",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovCreateFixedAssetValue",
+            "name": "LovCreateFixedAssetValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSubcontractingComponentValue",
+            "name": "LovSubcontractingComponentValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSourceSubinventoryOrganizationValue",
+            "name": "LovSourceSubinventoryOrganizationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovReceiptDaysExceptionValue",
+            "name": "LovReceiptDaysExceptionValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovAssetClassValue",
+            "name": "LovAssetClassValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovCurrentPhaseValue",
+            "name": "LovCurrentPhaseValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPrimaryUOMValue",
+            "name": "LovPrimaryUOMValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDefaultSoSourceTypeValue",
+            "name": "LovDefaultSoSourceTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovLotControlValue",
+            "name": "LovLotControlValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovTradeItemDescriptorValue",
+            "name": "LovTradeItemDescriptorValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovUnitOfIssueValue",
+            "name": "LovUnitOfIssueValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovMaterialBillableValue",
+            "name": "LovMaterialBillableValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovServiceDurationPeriodValue",
+            "name": "LovServiceDurationPeriodValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovReleaseTimeFenceValue",
+            "name": "LovReleaseTimeFenceValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovInvoicingRuleValue",
+            "name": "LovInvoicingRuleValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovVmiForecastTypeValue",
+            "name": "LovVmiForecastTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovRecoveredPartDispValue",
+            "name": "LovRecoveredPartDispValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovATPValue",
+            "name": "LovATPValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovUnderCompletionToleranceTypeValue",
+            "name": "LovUnderCompletionToleranceTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovTrackingQuantityIndValue",
+            "name": "LovTrackingQuantityIndValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSecondaryDefaultIndValue",
+            "name": "LovSecondaryDefaultIndValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSalesProductTypeValue",
+            "name": "LovSalesProductTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovBuyerValue",
+            "name": "LovBuyerValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSourceOrganizationValue",
+            "name": "LovSourceOrganizationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/ReplacementTypeValueVA",
+            "name": "ReplacementTypeValueVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovInventoryPlanningValue",
+            "name": "LovInventoryPlanningValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovOvercompletionToleranceTypeValue",
+            "name": "LovOvercompletionToleranceTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPlannerValue",
+            "name": "LovPlannerValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovWeightUOMValue",
+            "name": "LovWeightUOMValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovCopyFromItemValue",
+            "name": "LovCopyFromItemValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPlanningMakeBuyValue",
+            "name": "LovPlanningMakeBuyValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDefaultLotStatusValue",
+            "name": "LovDefaultLotStatusValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDefaultSerialStatusValue",
+            "name": "LovDefaultSerialStatusValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovEffectivityControlValue",
+            "name": "LovEffectivityControlValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovWIPSupplySubinventoryValue",
+            "name": "LovWIPSupplySubinventoryValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovRepairTransactionCode",
+            "name": "LovRepairTransactionCode",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovBOMItemTypeValue",
+            "name": "LovBOMItemTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovServRequestEnabledValue",
+            "name": "LovServRequestEnabledValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovEnforceShipToLocationValue",
+            "name": "LovEnforceShipToLocationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovVolumeUOMValue",
+            "name": "LovVolumeUOMValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovQuantityRcvExceptionValue",
+            "name": "LovQuantityRcvExceptionValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovApprovalStatusValue",
+            "name": "LovApprovalStatusValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovAccountingRuleValue",
+            "name": "LovAccountingRuleValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovAllowedUnitsLookupValue",
+            "name": "LovAllowedUnitsLookupValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovServiceDurationTypeValue",
+            "name": "LovServiceDurationTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovContainerTypeValue",
+            "name": "LovContainerTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDefaultShippingOrgValue",
+            "name": "LovDefaultShippingOrgValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/SafetyStockPlanningMethodVA",
+            "name": "SafetyStockPlanningMethodVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDemandTimeFenceValue",
+            "name": "LovDemandTimeFenceValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/PartsSourcingVA",
+            "name": "PartsSourcingVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovConfigOrgsValue",
+            "name": "LovConfigOrgsValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovWIPSupplyTypeValue",
+            "name": "LovWIPSupplyTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovTemplateValue",
+            "name": "LovTemplateValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovShelfLifeValue",
+            "name": "LovShelfLifeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovMRPPlanningValue",
+            "name": "LovMRPPlanningValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovOrganizationValue",
+            "name": "LovOrganizationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovConfigMatchValue",
+            "name": "LovConfigMatchValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovReceivingRoutingValue",
+            "name": "LovReceivingRoutingValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPlanningTimeFenceValue",
+            "name": "LovPlanningTimeFenceValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovATOForecastControlValue",
+            "name": "LovATOForecastControlValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovAssetTrackedValue",
+            "name": "LovAssetTrackedValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovATPComponentsValue",
+            "name": "LovATPComponentsValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSoAuthorizationValue",
+            "name": "LovSoAuthorizationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovProcessSupplySubinventoryValue",
+            "name": "LovProcessSupplySubinventoryValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSourceSubinventoryValue",
+            "name": "LovSourceSubinventoryValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovLocationControlValue",
+            "name": "LovLocationControlValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovItemCatalogGroupValue",
+            "name": "LovItemCatalogGroupValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovProcessYieldSubinventoryValue",
+            "name": "LovProcessYieldSubinventoryValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovSerialNumberControlValue",
+            "name": "LovSerialNumberControlValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovHazardClassValue",
+            "name": "LovHazardClassValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovTaxValue",
+            "name": "LovTaxValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovServiceStartTypeValue",
+            "name": "LovServiceStartTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovPurchasingTaxValue",
+            "name": "LovPurchasingTaxValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovUNNumberValue",
+            "name": "LovUNNumberValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/HardPeggingLevelValueVA",
+            "name": "HardPeggingLevelValueVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovDimensionUOMValue",
+            "name": "LovDimensionUOMValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/StyleItemMasterOrgVA",
+            "name": "StyleItemMasterOrgVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/ItemObjectTypeVA",
+            "name": "ItemObjectTypeVA",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovParentChildGenerationValue",
+            "name": "LovParentChildGenerationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovCopyFromVersionValue",
+            "name": "LovCopyFromVersionValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovOntPricingQuantitySourceValue",
+            "name": "LovOntPricingQuantitySourceValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovInventoryItemStatusValue",
+            "name": "LovInventoryItemStatusValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovBuyerOrganizationValue",
+            "name": "LovBuyerOrganizationValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovExpirationActionValue",
+            "name": "LovExpirationActionValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovItemTypeValue",
+            "name": "LovItemTypeValue",
+            "kind": "collection"
+        },
+        {
+            "rel": "lov",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/lov/LovInvoiceMatchOption",
+            "name": "LovInvoiceMatchOption",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemAttachment",
+            "name": "ItemAttachment",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemCategory",
+            "name": "ItemCategory",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemDFF",
+            "name": "ItemDFF",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemEffCategory",
+            "name": "ItemEffCategory",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemGlobalDFF",
+            "name": "ItemGlobalDFF",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemRevision",
+            "name": "ItemRevision",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemSupplierAssociation",
+            "name": "ItemSupplierAssociation",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ItemTranslation",
+            "name": "ItemTranslation",
+            "kind": "collection"
+        },
+        {
+            "rel": "child",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/itemsV2/00040000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C90000000EACED00057708000110D99AE517700000000EACED00057708000110D9344019C9/child/ProductCosts",
+            "name": "ProductCosts",
+            "kind": "collection"
+        }
+    ]
+}

@@ -1,0 +1,127 @@
+{
+  "backends": {
+    "PDSC": {
+      "servers": [
+        {
+          "url": "http://129.158.228.138:8080/ords/pdsc/PDSC",
+          "description": "Ords Pdsc PDSC",
+          "x-vb": {
+            "forceProxy": "always",
+            "anonymousAccess": true
+          }
+        }
+      ]
+    },
+    "fa": {
+      "description": "Oracle Cloud Applications",
+      "serviceType": "fa-base",
+      "servers": [
+        {
+          "url": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com",
+          "description": "Default Server",
+          "x-vb": {
+            "anonymousAccess": true,
+            "authentication": {
+              "authenticated": {
+                "type": "basic",
+                "credentials": "vb_8849d344-9fb0-4ef5-9d5f-eba45970a919"
+              },
+              "anonymous": {
+                "type": "basic",
+                "credentials": "vb_36237946-0a59-4fbb-ad75-330c10516458"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "crmRestApi": {
+      "description": "Sales and Service",
+      "serviceType": "adf-describe",
+      "transforms": {
+        "path": "vb/BusinessObjectsTransforms"
+      },
+      "headers": {
+        "REST-Framework-Version": "4"
+      },
+      "serviceTypeProperties": {
+        "faCatalogAppId": "REST-crmRestApp"
+      },
+      "servers": [
+        {
+          "url": "vb-catalog://backends/fa/crmRestApi/resources",
+          "description": "Default Server"
+        }
+      ]
+    },
+    "fscmRestApi": {
+      "description": "Enterprise Resource Planning and Supply Chain",
+      "serviceType": "adf-describe",
+      "transforms": {
+        "path": "vb/BusinessObjectsTransforms"
+      },
+      "headers": {
+        "REST-Framework-Version": "4"
+      },
+      "serviceTypeProperties": {
+        "faCatalogAppId": "REST-fscmRestApp"
+      },
+      "servers": [
+        {
+          "url": "vb-catalog://backends/fa/fscmRestApi/resources",
+          "description": "Default Server"
+        }
+      ]
+    },
+    "hcmRestApi": {
+      "description": "Human Capital Management",
+      "serviceType": "adf-describe",
+      "transforms": {
+        "path": "vb/BusinessObjectsTransforms"
+      },
+      "headers": {
+        "REST-Framework-Version": "4"
+      },
+      "serviceTypeProperties": {
+        "faCatalogAppId": "REST-hcmRestApp"
+      },
+      "servers": [
+        {
+          "url": "vb-catalog://backends/fa/hcmRestApi/resources",
+          "description": "Default Server"
+        }
+      ]
+    },
+    "PDSC_OIC": {
+      "description": "Oracle Integration (PDSC project integrations)",
+      "servers": [
+        {
+          "url": "https://riteoicdev-idjm2yj32zav-ia.integration.us-ashburn-1.ocp.oraclecloud.com/ic/api/integration/v2/flows/rest/project",
+          "description": "Ic Api",
+          "x-vb": {
+            "authentication": {
+              "authenticated": {
+                "type": "basic",
+                "credentials": "vb_b619d2f3-4ec8-4734-98d9-c2d8a4f99c38"
+              },
+              "anonymous": {
+                "type": "basic",
+                "credentials": "vb_d5d49d23-b93a-4b1a-81f0-159a2f651fd0"
+              }
+            },
+            "anonymousAccess": true
+          }
+        }
+      ]
+    },
+    "Dev20": {
+      "description": "Fusion FSCM 11.13.18.05 (item creation + purchasing LOVs); reuses fa auth",
+      "servers": [
+        {
+          "url": "vb-catalog://backends/fa/fscmRestApi/resources/11.13.18.05",
+          "description": "dev20"
+        }
+      ]
+    }
+  }
+}

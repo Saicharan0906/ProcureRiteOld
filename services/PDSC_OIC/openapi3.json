@@ -1,0 +1,30 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "PDSC OIC integrations",
+    "version": "1.0.0",
+    "description": "Oracle Integration (OIC) flows used by ProcureRite (Initiate Supply Plan / Forecast FBDI). Uses the PDSC_OIC backend."
+  },
+  "servers": [
+    { "url": "vb-catalog://backends/PDSC_OIC" }
+  ],
+  "paths": {
+    "/PDSC_PAAS_EXT/FORECAST_FBDI_INT/1.0/Forecast": {
+      "post": {
+        "operationId": "initiateForecast",
+        "summary": "Initiate Supply Plan — Forecast FBDI import",
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "type": "object", "additionalProperties": true } } }
+        },
+        "responses": {
+          "default": {
+            "description": "Forecast import response",
+            "content": { "application/json": { "schema": { "type": "object", "additionalProperties": true } } }
+          }
+        },
+        "x-vb": { "actionHint": "create" }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+    "RequisitioningBUId": 300000046987012,
+    "PreparerId": 300000047341483,
+    "ExternallyManagedFlag": false,
+    "Description": "Latitude E6430: Dell Latitude E6530; Dell Latitude E6530",
+
+    "Justification": "Required for a new project",
+    "lines": [
+        {
+            "LineNumber": 1,
+            "LineTypeCode": "Goods",
+            "CategoryName": "204.54 Laptops",
+            "ItemDescription": "Vision Rack II 1042RU",
+            "Item": null,
+            "Quantity": 4,
+            "Price": 2,
+            "CurrencyCode": "USD",
+            "UOM": "Ea",
+            "RequesterId": 300000047340498,
+            "DestinationTypeCode": "EXPENSE",
+            "DestinationOrganizationId": 300000047274444,
+            "DeliverToLocationId": 300000047013200,
+            "NegotiatedByPreparerFlag": true,
+            "RequestedDeliveryDate": "2050-12-25",
+            "distributions": [
+                {
+                    "Quantity": 4,
+                    "DistributionNumber": 1
+                }
+            ]
+        }
+    ]
+}

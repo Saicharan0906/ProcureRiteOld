@@ -1,0 +1,4 @@
+Item Number,Item Description,Item Category,Task Number,Task Name,Line Type,Critical,Planned Qty,UOM,Planned Cost,Currency,Buyer,Supplier,Tag Number,Status
+PROCUREAI-TEST-ITEM-01,ProcureAI Test item,204.54 Laptops,5.0,Build,Goods,No,25,Ea,2500,USD,"Dunbar, John",EIP Inc,TAG-IMP-01,Draft
+PROCUREAI-TEST-ITEM-01,ProcureAI Test item,204.91 Servers,2.1,Project Plan,Goods,Yes,5,Ea,8000,USD,"Dunbar, John",EIP Inc,TAG-IMP-02,Draft
+PROCUREAI-TEST-ITEM-01,ProcureAI Test item,205.53 Desktops,5.1,Business Scenarios and Test Case Development,Goods,No,12,Ea,1500,USD,"Dunbar, John",EIP Inc,TAG-IMP-03,Draft

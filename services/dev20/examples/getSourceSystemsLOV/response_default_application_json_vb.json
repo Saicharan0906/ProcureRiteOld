@@ -1,0 +1,64 @@
+{
+    "items": [
+        {
+            "InstanceCode": "EBS1"
+        },
+        {
+            "InstanceCode": "BM1"
+        },
+        {
+            "InstanceCode": "HC1"
+        },
+        {
+            "InstanceCode": "ATG2"
+        },
+        {
+            "InstanceCode": "EX9"
+        },
+        {
+            "InstanceCode": "OPS"
+        },
+        {
+            "InstanceCode": "JDE1"
+        },
+        {
+            "InstanceCode": "LEG1"
+        },
+        {
+            "InstanceCode": "LEG2"
+        },
+        {
+            "InstanceCode": "PSFT1"
+        },
+        {
+            "InstanceCode": "SAP1"
+        },
+        {
+            "InstanceCode": "SEBL1"
+        },
+        {
+            "InstanceCode": "FE"
+        },
+        {
+            "InstanceCode": "WTP"
+        },
+        {
+            "InstanceCode": "FS"
+        },
+        {
+            "InstanceCode": "HC"
+        }
+    ],
+    "count": 16,
+    "hasMore": false,
+    "limit": 500,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/sourceSystemsLOV",
+            "name": "sourceSystemsLOV",
+            "kind": "collection"
+        }
+    ]
+}

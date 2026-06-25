@@ -1,0 +1,124 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<oj-sp-general-overview-page id="oj_adm_gop" display-options.responsive-padding="on" display-mode="mixed"
+  page-title="[[ $variables.pageTitle ]]" page-subtitle="[[ $variables.pageSubtitle ]]"
+  primary-action.label="Save" primary-action.display="on"
+  badge="[[ $variables.badge ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]" on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  class="oj-sm-width-full" style="--oj-sp-general-overview-page-max-width: 100% !important;">
+
+  <div class="oj-flex oj-sm-flex-direction-column oj-sm-width-full" slot="main" style="max-width:100% !important;">
+
+    <!-- Business Unit selector: on change loads existing config -->
+    <div class="oj-panel oj-sm-padding-4x oj-sm-margin-2x-bottom">
+      <oj-form-layout max-columns="3" label-edge="top" direction="row">
+        <oj-select-single label-hint="Business Unit" required="true"
+          data="[[ $variables.businessUnitADP ]]" item-text="label"
+          value="{{ $variables.headerObj.buname }}"
+          on-value-item-changed="[[ $listeners.businessUnitChanged ]]"></oj-select-single>
+        <oj-select-single label-hint="Show Item On Hand" disabled="[[ $variables.isenable ]]"
+          data="[[ $variables.booleanValuesADP ]]" item-text="label"
+          value="{{ $variables.headerObj.onHand }}"></oj-select-single>
+        <oj-select-single label-hint="Template For Execution Project"
+          data="[[ $variables.projectTemplatesADP ]]" item-text="TemplateName"
+          value="{{ $variables.headerObj.projectTemplate }}"></oj-select-single>
+        <oj-input-text label-hint="DeepLink Instance"
+          value="{{ $variables.headerObj.instance }}"></oj-input-text>
+      </oj-form-layout>
+    </div>
+
+    <!-- Purchase Requisition -->
+    <oj-collapsible expanded="true" class="oj-sm-margin-1x-bottom">
+      <h6 slot="header">Purchase Requisition</h6>
+      <div class="oj-panel oj-sm-padding-4x">
+        <oj-form-layout max-columns="3" label-edge="top" direction="row">
+          <oj-select-single label-hint="Externally Managed" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseReq.externallmanaged }}"></oj-select-single>
+          <oj-select-single label-hint="Negotiated By Preparer" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseReq.NegotiatedByPreparer }}"></oj-select-single>
+        </oj-form-layout>
+      </div>
+    </oj-collapsible>
+
+    <!-- Purchase Order -->
+    <oj-collapsible expanded="true" class="oj-sm-margin-1x-bottom">
+      <h6 slot="header">Purchase Order</h6>
+      <div class="oj-panel oj-sm-padding-4x">
+        <oj-form-layout max-columns="3" label-edge="top" direction="row">
+          <oj-select-single label-hint="Buyer Managed Transport" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseOrder.buyerManagedTransport }}"></oj-select-single>
+          <oj-select-single label-hint="Receipt Required" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseOrder.receiptRequired }}"></oj-select-single>
+          <oj-select-single label-hint="Inspection Required" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseOrder.inspectionRequired }}"></oj-select-single>
+          <oj-select-single label-hint="Pay On Receipt" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.payOnReceiptADP ]]" item-text="label"
+            value="{{ $variables.headerObj.purchaseOrder.payonreceipt }}"></oj-select-single>
+          <oj-input-text label-hint="Receipt Routing" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.receiptRoutingName }}"></oj-input-text>
+          <oj-input-text label-hint="Receipt Routing Id" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.receiptRoutingId }}"></oj-input-text>
+          <oj-input-text label-hint="Invoice Close Tolerance Percent" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.invoiceCloseTolerancepercent }}"></oj-input-text>
+          <oj-input-text label-hint="Invoice Match Option Code" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.invoiceMatchOptionCode }}"></oj-input-text>
+          <oj-input-text label-hint="Receipt Close Tolerance Percent" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.receiptCloseTolerancePercent }}"></oj-input-text>
+          <oj-input-text label-hint="Required Acknowledgment" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.requiredAcknowledgment }}"></oj-input-text>
+          <oj-input-text label-hint="Supplier Communication Method" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.purchaseOrder.supplierCommunicationMethod }}"></oj-input-text>
+        </oj-form-layout>
+      </div>
+    </oj-collapsible>
+
+    <!-- Receipt -->
+    <oj-collapsible expanded="true" class="oj-sm-margin-1x-bottom">
+      <h6 slot="header">Receipt</h6>
+      <div class="oj-panel oj-sm-padding-4x">
+        <oj-form-layout max-columns="3" label-edge="top" direction="row">
+          <oj-input-text label-hint="Receipt Source Code" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.receipt.receiptSourceCode }}"></oj-input-text>
+          <oj-input-text label-hint="Source Document Code" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.receipt.sourceDocumentCode }}"></oj-input-text>
+          <oj-input-text label-hint="Transaction Type" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.receipt.transactionType }}"></oj-input-text>
+          <oj-input-text label-hint="Auto Transact Code" disabled="[[ $variables.isenable ]]"
+            value="{{ $variables.headerObj.receipt.autoTransactCode }}"></oj-input-text>
+        </oj-form-layout>
+      </div>
+    </oj-collapsible>
+
+    <!-- RFQ -->
+    <oj-collapsible expanded="true" class="oj-sm-margin-1x-bottom">
+      <h6 slot="header">RFQ</h6>
+      <div class="oj-panel oj-sm-padding-4x">
+        <oj-form-layout max-columns="3" label-edge="top" direction="row">
+          <oj-select-single label-hint="Line Type" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.lineTypesADP ]]" item-text="LineType"
+            value="{{ $variables.headerObj.rfq.linetype }}"
+            on-value-item-changed="[[ $listeners.lineTypeChanged ]]"></oj-select-single>
+          <oj-select-single label-hint="Group Type" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.groupTypeADP ]]" item-text="LookupCode"
+            value="{{ $variables.headerObj.rfq.groupType }}"></oj-select-single>
+          <oj-select-single label-hint="PriceBreak Type" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.priceBreakTypeADP ]]" item-text="LookupCode"
+            value="{{ $variables.headerObj.rfq.PriceBreakTypeCode }}"></oj-select-single>
+          <oj-select-single label-hint="Display Target Price" required="true" disabled="[[ $variables.isenable ]]"
+            data="[[ $variables.booleanValuesADP ]]" item-text="label"
+            value="{{ $variables.headerObj.rfq.DisplayTargetPriceFlag }}"></oj-select-single>
+        </oj-form-layout>
+      </div>
+    </oj-collapsible>
+
+    <div class="oj-panel oj-sm-padding-4x oj-sm-margin-2x-top">
+      <oj-switch label-hint="Enable Item Creation Page"
+        value="{{ $application.variables.isItem }}"></oj-switch>
+    </div>
+
+  </div>
+</oj-sp-general-overview-page>

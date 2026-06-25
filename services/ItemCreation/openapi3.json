@@ -1,0 +1,1042 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "FscmRestApi",
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "vb-catalog://backends/fscmRestApi",
+            "description": "FscmRestApi"
+        }
+    ],
+    "paths": {
+        "/11.13.18.05/itemsV2": {
+            "post": {
+                "operationId": "post11_13_18_05ItemsV2",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "#/components/schemas/Post11_13_18_05ItemsV2Request"
+                            },
+                            "examples": {
+                                "vb": {
+                                    "externalValue": "./examples/post11_13_18_05ItemsV2/request_application_json_vb.json"
+                                }
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "default": {
+                        "description": "Response for default",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Post11_13_18_05ItemsV2Response"
+                                },
+                                "examples": {
+                                    "vb": {
+                                        "summary": "Example stored by VB User",
+                                        "externalValue": "./examples/post11_13_18_05ItemsV2/response_default_application_json_vb.json"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                },
+                "x-vb": {
+                    "actionHint": "create"
+                }
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Post11_13_18_05ItemsV2Request": {
+                "type": "object",
+                "properties": {
+                    "OrganizationCode": {
+                        "type": "string"
+                    },
+                    "Template": {
+                        "nullable": true
+                    },
+                    "ItemClass": {
+                        "type": "string"
+                    },
+                    "ItemNumber": {
+                        "type": "string"
+                    },
+                    "ItemDescription": {
+                        "type": "string"
+                    },
+                    "ItemStatusValue": {
+                        "type": "string"
+                    },
+                    "PrimaryUOMValue": {
+                        "type": "string"
+                    },
+                    "LifecyclePhaseValue": {
+                        "type": "string"
+                    }
+                }
+            },
+            "Post11_13_18_05ItemsV2Response": {
+                "type": "object",
+                "properties": {
+                    "ItemId": {
+                        "type": "integer"
+                    },
+                    "OrganizationId": {
+                        "type": "integer"
+                    },
+                    "OrganizationCode": {
+                        "type": "string"
+                    },
+                    "ItemClass": {
+                        "type": "string"
+                    },
+                    "Template": {
+                        "nullable": true
+                    },
+                    "ItemNumber": {
+                        "type": "string"
+                    },
+                    "ItemDescription": {
+                        "type": "string"
+                    },
+                    "ApprovalStatusValue": {
+                        "nullable": true
+                    },
+                    "ItemStatusValue": {
+                        "type": "string"
+                    },
+                    "LifecyclePhaseValue": {
+                        "type": "string"
+                    },
+                    "StyleItemFlag": {
+                        "nullable": true
+                    },
+                    "StyleItemNumberValue": {
+                        "nullable": true
+                    },
+                    "Keyword": {
+                        "nullable": true
+                    },
+                    "IgnoreDuplicateItemFlag": {
+                        "type": "string"
+                    },
+                    "UserItemTypeValue": {
+                        "nullable": true
+                    },
+                    "PackTypeValue": {
+                        "type": "string"
+                    },
+                    "LongDescription": {
+                        "nullable": true
+                    },
+                    "FormattedDescription": {
+                        "nullable": true
+                    },
+                    "PrimaryUOMValue": {
+                        "type": "string"
+                    },
+                    "TransactionConversionValue": {
+                        "type": "string"
+                    },
+                    "DefaultingControlValue": {
+                        "nullable": true
+                    },
+                    "PositiveDeviationFactor": {
+                        "type": "integer"
+                    },
+                    "NegativeDeviationFactor": {
+                        "type": "integer"
+                    },
+                    "CopyItemAndApplyTemplatesFlag": {
+                        "nullable": true
+                    },
+                    "CopyAssociationsFlag": {
+                        "type": "boolean"
+                    },
+                    "CopyAttachmentsFlag": {
+                        "type": "boolean"
+                    },
+                    "CopyCategoriesFlag": {
+                        "type": "boolean"
+                    },
+                    "CopyFromItemValue": {
+                        "nullable": true
+                    },
+                    "CopyFromRevisionValue": {
+                        "nullable": true
+                    },
+                    "CopyFromVersionValue": {
+                        "nullable": true
+                    },
+                    "CopyOrganizationAssignmentsFlag": {
+                        "type": "boolean"
+                    },
+                    "LastSubmittedNewItemRequest": {
+                        "nullable": true
+                    },
+                    "ChangeNotice": {
+                        "nullable": true
+                    },
+                    "ChangeOrderLineSequenceNumber": {
+                        "nullable": true
+                    },
+                    "StructureItemTypeValue": {
+                        "type": "string"
+                    },
+                    "CreateConfiguredItem": {
+                        "nullable": true
+                    },
+                    "ConfigModelTypeValue": {
+                        "type": "string"
+                    },
+                    "EffectivityControlValue": {
+                        "type": "string"
+                    },
+                    "BaseItemValue": {
+                        "nullable": true
+                    },
+                    "AutoCreatedConfigurationFlag": {
+                        "type": "boolean"
+                    },
+                    "PickComponentsFlag": {
+                        "type": "boolean"
+                    },
+                    "AssembleToOrderFlag": {
+                        "type": "boolean"
+                    },
+                    "CostingEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "IncludeInRollUpFlag": {
+                        "type": "boolean"
+                    },
+                    "StandardLotSize": {
+                        "nullable": true
+                    },
+                    "InventoryAssetFlag": {
+                        "type": "boolean"
+                    },
+                    "BuildInWIPFlag": {
+                        "type": "boolean"
+                    },
+                    "WIPSupplyTypeValue": {
+                        "type": "string"
+                    },
+                    "WIPSupplyLocatorValue": {
+                        "nullable": true
+                    },
+                    "WIPSupplySubinventoryValue": {
+                        "nullable": true
+                    },
+                    "OvercompletionToleranceTypeValue": {
+                        "nullable": true
+                    },
+                    "OvercompletionToleranceValue": {
+                        "nullable": true
+                    },
+                    "InventoryCarryPenalty": {
+                        "nullable": true
+                    },
+                    "OperationSlackPenalty": {
+                        "nullable": true
+                    },
+                    "RecipeEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ProcessQualityEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ProcessCostingEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ProcessExecutionEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ProcessSupplySubinventoryValue": {
+                        "nullable": true
+                    },
+                    "ProcessSupplyLocatorValue": {
+                        "nullable": true
+                    },
+                    "ProcessYieldSubinventoryValue": {
+                        "nullable": true
+                    },
+                    "ProcessYieldLocatorValue": {
+                        "nullable": true
+                    },
+                    "HazardousMaterialFlag": {
+                        "type": "boolean"
+                    },
+                    "CASNumber": {
+                        "nullable": true
+                    },
+                    "AssetTrackedFlag": {
+                        "type": "boolean"
+                    },
+                    "AssetClassValue": {
+                        "type": "string"
+                    },
+                    "ServiceRequestEnabledValue": {
+                        "nullable": true
+                    },
+                    "DefectTrackingOnFlag": {
+                        "nullable": true
+                    },
+                    "ServiceDurationTypeValue": {
+                        "type": "string"
+                    },
+                    "ServiceDuration": {
+                        "nullable": true
+                    },
+                    "ServiceDurationPeriodValue": {
+                        "nullable": true
+                    },
+                    "ServiceStartTypeValue": {
+                        "type": "string"
+                    },
+                    "ServiceStartDelay": {
+                        "type": "integer"
+                    },
+                    "AllowSuspendFlag": {
+                        "type": "boolean"
+                    },
+                    "AllowTerminateFlag": {
+                        "type": "boolean"
+                    },
+                    "RequiresItemAssociationFlag": {
+                        "type": "boolean"
+                    },
+                    "CreateFixedAssetFlag": {
+                        "nullable": true
+                    },
+                    "InstanceClassValue": {
+                        "nullable": true
+                    },
+                    "BillingTypeValue": {
+                        "nullable": true
+                    },
+                    "ServiceBillingEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "RecoveredPartDispositionValue": {
+                        "nullable": true
+                    },
+                    "InventoryItemFlag": {
+                        "type": "boolean"
+                    },
+                    "StockEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "MaterialTransactionEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ReservableFlag": {
+                        "type": "boolean"
+                    },
+                    "CheckMaterialShortageFlag": {
+                        "type": "boolean"
+                    },
+                    "RevisionQuantityControlFlag": {
+                        "type": "boolean"
+                    },
+                    "BulkPickedFlag": {
+                        "type": "boolean"
+                    },
+                    "LotControlValue": {
+                        "type": "string"
+                    },
+                    "StartingLotPrefix": {
+                        "nullable": true
+                    },
+                    "StartingLotNumber": {
+                        "nullable": true
+                    },
+                    "MaturityDays": {
+                        "nullable": true
+                    },
+                    "HoldDays": {
+                        "nullable": true
+                    },
+                    "LotExpirationControlValue": {
+                        "type": "string"
+                    },
+                    "ShelfLifeDays": {
+                        "type": "integer"
+                    },
+                    "RetestInterval": {
+                        "nullable": true
+                    },
+                    "ExpirationActionValue": {
+                        "nullable": true
+                    },
+                    "ExpirationActionInterval": {
+                        "nullable": true
+                    },
+                    "ChildLotEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ChildLotFormatValidationFlag": {
+                        "type": "boolean"
+                    },
+                    "CopyLotAttributeFlag": {
+                        "type": "boolean"
+                    },
+                    "ChildLotPrefix": {
+                        "nullable": true
+                    },
+                    "ChildLotStartingNumber": {
+                        "nullable": true
+                    },
+                    "ChildLotParent": {
+                        "nullable": true
+                    },
+                    "LotTranslateEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "LotSplitEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "LotDivisibleFlag": {
+                        "type": "boolean"
+                    },
+                    "LotSubstitutionEnabledFlag": {
+                        "nullable": true
+                    },
+                    "LotMergeEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "GradeControlFlag": {
+                        "type": "boolean"
+                    },
+                    "DefaultGradeValue": {
+                        "nullable": true
+                    },
+                    "SerialGenerationValue": {
+                        "type": "string"
+                    },
+                    "SerialStartingPrefix": {
+                        "nullable": true
+                    },
+                    "SerialStartingNumber": {
+                        "nullable": true
+                    },
+                    "NegativeMeasurementError": {
+                        "nullable": true
+                    },
+                    "PositiveMeasurementError": {
+                        "nullable": true
+                    },
+                    "CycleCountEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "LotStatusEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "SerialStatusEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "DefaultLotStatusValue": {
+                        "nullable": true
+                    },
+                    "DefaultSerialStatusValue": {
+                        "nullable": true
+                    },
+                    "RestrictSubinventoriesFlag": {
+                        "type": "boolean"
+                    },
+                    "RestrictLocatorsFlag": {
+                        "type": "boolean"
+                    },
+                    "StockLocatorControlValue": {
+                        "type": "string"
+                    },
+                    "DimensionUOMValue": {
+                        "nullable": true
+                    },
+                    "UnitWidthQuantity": {
+                        "nullable": true
+                    },
+                    "UnitLengthQuantity": {
+                        "nullable": true
+                    },
+                    "UnitHeightQuantity": {
+                        "nullable": true
+                    },
+                    "WeightUOMValue": {
+                        "nullable": true
+                    },
+                    "UnitWeightQuantity": {
+                        "nullable": true
+                    },
+                    "VolumeUOMValue": {
+                        "nullable": true
+                    },
+                    "UnitVolumeQuantity": {
+                        "nullable": true
+                    },
+                    "ContainerItemFlag": {
+                        "nullable": true
+                    },
+                    "ContainerTypeValue": {
+                        "nullable": true
+                    },
+                    "MaximumLoadWeight": {
+                        "nullable": true
+                    },
+                    "VehicleItemFlag": {
+                        "nullable": true
+                    },
+                    "InternalVolume": {
+                        "nullable": true
+                    },
+                    "MinimumFillPercent": {
+                        "nullable": true
+                    },
+                    "WarehouseEquipmentFlag": {
+                        "type": "boolean"
+                    },
+                    "EventFlag": {
+                        "nullable": true
+                    },
+                    "CollateralFlag": {
+                        "nullable": true
+                    },
+                    "CustomerOrderFlag": {
+                        "type": "boolean"
+                    },
+                    "CustomerOrderEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ATPComponentsValue": {
+                        "type": "string"
+                    },
+                    "PickingRuleValue": {
+                        "nullable": true
+                    },
+                    "RMAInspectionRequiredFlag": {
+                        "type": "boolean"
+                    },
+                    "EligibilityRuleFlag": {
+                        "nullable": true
+                    },
+                    "ReturnableFlag": {
+                        "type": "boolean"
+                    },
+                    "ATPValue": {
+                        "type": "string"
+                    },
+                    "FinancingAllowedFlag": {
+                        "nullable": true
+                    },
+                    "SalesProductTypeValue": {
+                        "nullable": true
+                    },
+                    "TransactionEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "OrderManagementIndivisibleFlag": {
+                        "nullable": true
+                    },
+                    "DefaultSalesOrderSourceTypeValue": {
+                        "type": "string"
+                    },
+                    "ElectronicFormatFlag": {
+                        "nullable": true
+                    },
+                    "ShippableFlag": {
+                        "type": "boolean"
+                    },
+                    "DefaultShippingOrganizationValue": {
+                        "nullable": true
+                    },
+                    "ShipModelCompleteFlag": {
+                        "type": "boolean"
+                    },
+                    "DownloadableFlag": {
+                        "nullable": true
+                    },
+                    "OverShipmentTolerance": {
+                        "nullable": true
+                    },
+                    "UnderShipmentTolerance": {
+                        "nullable": true
+                    },
+                    "OverReturnTolerance": {
+                        "nullable": true
+                    },
+                    "UnderReturnTolerance": {
+                        "nullable": true
+                    },
+                    "InvoiceEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "AccountingRuleValue": {
+                        "nullable": true
+                    },
+                    "PaymentTermsValue": {
+                        "nullable": true
+                    },
+                    "OutputTaxClassificationCodeValue": {
+                        "nullable": true
+                    },
+                    "InvoicedFlag": {
+                        "type": "boolean"
+                    },
+                    "InvoicingRuleValue": {
+                        "nullable": true
+                    },
+                    "SalesAccountValue": {
+                        "nullable": true
+                    },
+                    "WebStatusValue": {
+                        "type": "string"
+                    },
+                    "BackOrderableFlag": {
+                        "nullable": true
+                    },
+                    "OrderableOnWebFlag": {
+                        "type": "boolean"
+                    },
+                    "MinimumLicenseQuantity": {
+                        "nullable": true
+                    },
+                    "InventoryPlanningMethodValue": {
+                        "type": "string"
+                    },
+                    "PlanningMakeBuyValue": {
+                        "type": "string"
+                    },
+                    "Planner": {
+                        "nullable": true
+                    },
+                    "SubcontractingComponentValue": {
+                        "nullable": true
+                    },
+                    "MinimumMinmaxQuantity": {
+                        "nullable": true
+                    },
+                    "MaximumMinmaxQuantity": {
+                        "nullable": true
+                    },
+                    "MinimumOrderQuantity": {
+                        "nullable": true
+                    },
+                    "MaximumOrderQuantity": {
+                        "nullable": true
+                    },
+                    "OrderCost": {
+                        "nullable": true
+                    },
+                    "SourceOrganizationValue": {
+                        "nullable": true
+                    },
+                    "SourceSubinventoryOrganizationValue": {
+                        "nullable": true
+                    },
+                    "SourceSubinventoryValue": {
+                        "nullable": true
+                    },
+                    "FixedOrderQuantity": {
+                        "nullable": true
+                    },
+                    "FixedDaysSupply": {
+                        "nullable": true
+                    },
+                    "FixedLotSizeMultiplier": {
+                        "nullable": true
+                    },
+                    "ReleaseAuthorizationRequiredValue": {
+                        "type": "string"
+                    },
+                    "AutomaticallyExpireASNFlag": {
+                        "type": "boolean"
+                    },
+                    "ConsignedFlag": {
+                        "type": "boolean"
+                    },
+                    "ReplenishmentMinimumOrder": {
+                        "nullable": true
+                    },
+                    "ReplenishmentMaximumOrder": {
+                        "nullable": true
+                    },
+                    "VMIFixedOrderQuantity": {
+                        "nullable": true
+                    },
+                    "ForecastTypelValue": {
+                        "type": "string"
+                    },
+                    "ForecastHorizon": {
+                        "nullable": true
+                    },
+                    "PlanningMethodValue": {
+                        "type": "string"
+                    },
+                    "RoundingControlTypeFlag": {
+                        "type": "boolean"
+                    },
+                    "CreateSupplyFlag": {
+                        "type": "boolean"
+                    },
+                    "CriticalComponentFlag": {
+                        "type": "boolean"
+                    },
+                    "PlanningTimeFence": {
+                        "type": "string"
+                    },
+                    "DemandTimeFence": {
+                        "nullable": true
+                    },
+                    "ReleaseTimeFence": {
+                        "nullable": true
+                    },
+                    "ShrinkageRate": {
+                        "nullable": true
+                    },
+                    "ForecastControlValue": {
+                        "type": "string"
+                    },
+                    "AcceptableEarlyDays": {
+                        "nullable": true
+                    },
+                    "PlanningTimeDays": {
+                        "type": "integer"
+                    },
+                    "DemandTimeDays": {
+                        "nullable": true
+                    },
+                    "ReleaseTimeDays": {
+                        "nullable": true
+                    },
+                    "MRPCalculateATPFlag": {
+                        "nullable": true
+                    },
+                    "RepairLeadtime": {
+                        "nullable": true
+                    },
+                    "RepairYield": {
+                        "nullable": true
+                    },
+                    "PreprocessingDays": {
+                        "nullable": true
+                    },
+                    "PostprocessingDays": {
+                        "type": "integer"
+                    },
+                    "ProcessingDays": {
+                        "nullable": true
+                    },
+                    "VariableLeadTime": {
+                        "type": "number"
+                    },
+                    "CumulativeTotalLeadTime": {
+                        "nullable": true
+                    },
+                    "FixedLeadTime": {
+                        "type": "integer"
+                    },
+                    "CumulativeManufacturingLeadTime": {
+                        "nullable": true
+                    },
+                    "LeadTimeLotSize": {
+                        "type": "integer"
+                    },
+                    "PurchasingFlag": {
+                        "type": "boolean"
+                    },
+                    "UseApprovedSupplierFlag": {
+                        "type": "boolean"
+                    },
+                    "NegotiationRequiredFlag": {
+                        "nullable": true
+                    },
+                    "PurchasingInputTaxClassificationValue": {
+                        "nullable": true
+                    },
+                    "InvoiceCloseTolerancePercentage": {
+                        "nullable": true
+                    },
+                    "HazardClassValue": {
+                        "nullable": true
+                    },
+                    "AssetCategoryValue": {
+                        "nullable": true
+                    },
+                    "PurchasableFlag": {
+                        "type": "boolean"
+                    },
+                    "TaxableFlag": {
+                        "type": "boolean"
+                    },
+                    "BuyerOrganizationValue": {
+                        "nullable": true
+                    },
+                    "DefaultBuyerValue": {
+                        "nullable": true
+                    },
+                    "ReceiptCloseTolerancePercentage": {
+                        "nullable": true
+                    },
+                    "UNNumberValue": {
+                        "nullable": true
+                    },
+                    "ListPrice": {
+                        "nullable": true
+                    },
+                    "PriceTolerancePercentage": {
+                        "nullable": true
+                    },
+                    "MarketPrice": {
+                        "nullable": true
+                    },
+                    "RoundingFactor": {
+                        "nullable": true
+                    },
+                    "MatchApprovalLevelValue": {
+                        "nullable": true
+                    },
+                    "MatchConfigurationOptionValue": {
+                        "nullable": true
+                    },
+                    "ReceiptDateActionValue": {
+                        "nullable": true
+                    },
+                    "DaysEarlyReceiptAllowed": {
+                        "nullable": true
+                    },
+                    "DaysLateReceiptAllowed": {
+                        "nullable": true
+                    },
+                    "AllowSubstituteReceiptsFlag": {
+                        "nullable": true
+                    },
+                    "AllowUnorderedReceiptsFlag": {
+                        "nullable": true
+                    },
+                    "QuantityReceivedToleranceAction": {
+                        "nullable": true
+                    },
+                    "QuantityReceivedTolerancePercentage": {
+                        "nullable": true
+                    },
+                    "ItemExtensibleFlexfieldCategoryCode": {
+                        "type": "string"
+                    },
+                    "CreationDate": {
+                        "type": "string"
+                    },
+                    "LastUpdateDate": {
+                        "type": "string"
+                    },
+                    "BackToBackEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ContractManufacturingFlag": {
+                        "type": "boolean"
+                    },
+                    "DaysOfCover": {
+                        "type": "integer"
+                    },
+                    "DemandPeriod": {
+                        "type": "integer"
+                    },
+                    "SafetyStockPlanningMethodValue": {
+                        "type": "string"
+                    },
+                    "OutsideProcessServiceFlag": {
+                        "type": "boolean"
+                    },
+                    "AllowMaintenanceAssetFlag": {
+                        "type": "boolean"
+                    },
+                    "EnableGenealogyTrackingFlag": {
+                        "type": "boolean"
+                    },
+                    "EngineeredItemFlag": {
+                        "type": "boolean"
+                    },
+                    "ProcurementBusinessUnitName": {
+                        "nullable": true
+                    },
+                    "ForcePurchaseLeadTimeFlag": {
+                        "type": "boolean"
+                    },
+                    "ReplacementTypeValue": {
+                        "nullable": true
+                    },
+                    "BuyerEmailAddress": {
+                        "nullable": true
+                    },
+                    "AssetTrackedValue": {
+                        "type": "string"
+                    },
+                    "RequestId": {
+                        "nullable": true
+                    },
+                    "CreatedBy": {
+                        "type": "string"
+                    },
+                    "CreationDateTime": {
+                        "type": "string"
+                    },
+                    "LastUpdateDateTime": {
+                        "type": "string"
+                    },
+                    "LastUpdateLogin": {
+                        "type": "string"
+                    },
+                    "LastUpdatedBy": {
+                        "type": "string"
+                    },
+                    "InternallyTransferableFlag": {
+                        "type": "boolean"
+                    },
+                    "TransferOrdersEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "ReplenishmentMaximumDaysOfSupply": {
+                        "nullable": true
+                    },
+                    "CustomerSelfServiceEnabledFlag": {
+                        "type": "boolean"
+                    },
+                    "AllowPurchasingDocumentDescriptionUpdateFlag": {
+                        "type": "boolean"
+                    },
+                    "EnableContractCoverage": {
+                        "type": "boolean"
+                    },
+                    "CarryingCostPercentage": {
+                        "type": "integer"
+                    },
+                    "ReplenishmentMinimumDaysOfSupply": {
+                        "nullable": true
+                    },
+                    "AllowExpressTransactionsFlag": {
+                        "nullable": true
+                    },
+                    "ReceiptRoutingValue": {
+                        "nullable": true
+                    },
+                    "InvoiceMatchOptionValue": {
+                        "nullable": true
+                    },
+                    "CommsActivationRequiredFlag": {
+                        "nullable": true
+                    },
+                    "RequiresFulfillmentLocationFlag": {
+                        "type": "boolean"
+                    },
+                    "IssueUOMValue": {
+                        "nullable": true
+                    },
+                    "EnforceShipToLocationValue": {
+                        "nullable": true
+                    },
+                    "StandardCoverageValue": {
+                        "nullable": true
+                    },
+                    "ReplenishmentSourceTypeValue": {
+                        "nullable": true
+                    },
+                    "TrackingUOMValue": {
+                        "type": "string"
+                    },
+                    "SecondaryUOMValue": {
+                        "nullable": true
+                    },
+                    "PricingUOMValue": {
+                        "type": "string"
+                    },
+                    "HardPeggingLevelValue": {
+                        "type": "string"
+                    },
+                    "CommonSupplyProjectDemandFlag": {
+                        "nullable": true
+                    },
+                    "EnableIotFlag": {
+                        "type": "boolean"
+                    },
+                    "ExpenditureTypeValue": {
+                        "nullable": true
+                    },
+                    "PackagingStringValue": {
+                        "nullable": true
+                    },
+                    "CreateSupplyAfterDate": {
+                        "nullable": true
+                    },
+                    "CreateFixedAssetValue": {
+                        "nullable": true
+                    },
+                    "UnderCompletionToleranceTypeValue": {
+                        "nullable": true
+                    },
+                    "UnderCompletionToleranceValue": {
+                        "nullable": true
+                    },
+                    "DefaultRepairTransactionName": {
+                        "nullable": true
+                    },
+                    "CreatedFromItemId": {
+                        "nullable": true
+                    },
+                    "CreatedFromItemNumber": {
+                        "nullable": true
+                    },
+                    "CreatedFromItemRevision": {
+                        "nullable": true
+                    },
+                    "ItemObjectTypeValue": {
+                        "type": "string"
+                    },
+                    "PartsSourcingValue": {
+                        "nullable": true
+                    },
+                    "OrderModifierStartQuantityFlag": {
+                        "nullable": true
+                    },
+                    "PreliminaryItemFlag": {
+                        "type": "boolean"
+                    },
+                    "links": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "rel": {
+                                    "type": "string"
+                                },
+                                "href": {
+                                    "type": "string"
+                                },
+                                "name": {
+                                    "type": "string"
+                                },
+                                "kind": {
+                                    "type": "string"
+                                },
+                                "properties": {
+                                    "type": "object",
+                                    "properties": {
+                                        "changeIndicator": {
+                                            "type": "string"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

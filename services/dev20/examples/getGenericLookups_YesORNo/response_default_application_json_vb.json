@@ -1,0 +1,70 @@
+{
+    "items": [
+        {
+            "LookupType": "YES_NO",
+            "ViewApplicationId": 0,
+            "ApplicationShortName": "FND",
+            "ApplicationId": 0,
+            "ModuleId": "59E8C3156109383FE04044985FC66F58",
+            "Meaning": "Yes or No",
+            "Description": "Values to indicate yes or no.",
+            "CustomizationLevel": "S",
+            "RestAccessSecured": "ANON",
+            "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+            "CreationDate": "2013-08-08T04:00:49.173+00:00",
+            "LastUpdateDate": "2025-10-30T11:16:33.768+00:00",
+            "LastUpdateLogin": "-1",
+            "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION",
+            "BossAppPackageName": null,
+            "BossAppPackageVersion": null,
+            "BossModuleName": null,
+            "BossIdentifier": null,
+            "lookupCodes": [
+                {
+                    "LookupCode": "N",
+                    "ViewApplicationId": 0,
+                    "Meaning": "No",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": null,
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T04:00:49.181+00:00",
+                    "LastUpdateDate": "2025-10-30T11:16:43.605+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                },
+                {
+                    "LookupCode": "Y",
+                    "ViewApplicationId": 0,
+                    "Meaning": "Yes",
+                    "Description": null,
+                    "EnabledFlag": "Y",
+                    "StartDateActive": null,
+                    "EndDateActive": null,
+                    "DisplaySequence": null,
+                    "Tag": null,
+                    "CreatedBy": "SEED_DATA_FROM_APPLICATION",
+                    "CreationDate": "2013-08-08T04:00:49.186+00:00",
+                    "LastUpdateDate": "2025-10-30T11:16:43.605+00:00",
+                    "LastUpdateLogin": "-1",
+                    "LastUpdatedBy": "SEED_DATA_FROM_APPLICATION"
+                }
+            ]
+        }
+    ],
+    "count": 1,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/genericLookups",
+            "name": "genericLookups",
+            "kind": "collection"
+        }
+    ]
+}

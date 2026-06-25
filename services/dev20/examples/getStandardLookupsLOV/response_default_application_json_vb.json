@@ -1,0 +1,32 @@
+{
+    "items": [
+        {
+            "LookupType": "POR_DESTINATION_TYPE",
+            "LookupCode": "DROP SHIP"
+        },
+        {
+            "LookupType": "POR_DESTINATION_TYPE",
+            "LookupCode": "EXPENSE"
+        },
+        {
+            "LookupType": "POR_DESTINATION_TYPE",
+            "LookupCode": "INVENTORY"
+        },
+        {
+            "LookupType": "POR_DESTINATION_TYPE",
+            "LookupCode": "MANUFACTURING"
+        }
+    ],
+    "count": 4,
+    "hasMore": false,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/standardLookupsLOV",
+            "name": "standardLookupsLOV",
+            "kind": "collection"
+        }
+    ]
+}

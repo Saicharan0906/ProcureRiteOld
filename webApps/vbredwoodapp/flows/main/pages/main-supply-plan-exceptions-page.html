@@ -1,0 +1,77 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Supply Plan Exceptions — Redwood oj-sp-general-overview-page, structured like the Cost
+     Tracker / Procurement Execution pages. View-only analytical grid. Data is loaded
+     best-effort from businessObjects/getall_SupplyExceptions (a service that does NOT exist
+     in this app yet); when it fails the array is [] and the grid shows the noData empty
+     state. Export primary action -> placeholder toast. -->
+
+<oj-sp-general-overview-page
+  id="oj_spe_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  primary-action.label="Export"
+  primary-action.display="on"
+  on-sp-primary-action="[[ $listeners.primaryActionChain ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by item, warehouse, project, task...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band (Oracle metrics strip). Hidden when there are no exceptions. -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !($variables.exceptionsAllArray || []).length ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Exceptions</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.exceptionsAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Distinct Items</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.exceptionsAllArray, 'item') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Distinct Projects</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.exceptionsAllArray, 'project') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <oj-table
+      id="exceptionsTable"
+      data="[[ $variables.exceptionsADP ]]"
+      style="width:calc(100vw - 64px);height:calc(100vh - 300px);min-height:460px;"
+      horizontal-grid-visible="enabled"
+      vertical-grid-visible="disabled"
+      scroll-policy="loadMoreOnScroll"
+      scroll-policy-options.fetch-size="25"
+      selection-mode='{"row": "none", "column": "none"}'
+      columns='[[ $application.functions.fitColumns([
+        {"headerText": "Item",                    "field": "item",                  "headerClassName": "list-header-label", "width": 130},
+        {"headerText": "Warehouse",               "field": "warehouse",             "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Project",                 "field": "project",               "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Task",                    "field": "task1",                 "headerClassName": "list-header-label", "width": 160},
+        {"headerText": "Order Quantity",          "field": "orderQuantity",         "headerClassName": "list-header-label", "width": 200},
+        {"headerText": "Need by Date",            "field": "needByDate",            "headerClassName": "list-header-label", "width": 200},
+        {"headerText": "Material Available Date", "field": "materialAvailableDate", "headerClassName": "list-header-label", "width": 220}
+      ]) ]]'>
+
+      <template slot="noData">
+        <div style="padding:40px 16px;text-align:center;color:#5a6b7b;">
+          <span class="oj-ux-ico-search" style="font-size:30px;display:block;margin-bottom:10px;opacity:0.7;"></span>
+          <div class="oj-typography-body-md">No supply plan exceptions to display.</div>
+        </div>
+      </template>
+
+    </oj-table>
+
+  </div>
+  </div>
+
+</oj-sp-general-overview-page>

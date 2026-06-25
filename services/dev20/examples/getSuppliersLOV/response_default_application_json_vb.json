@@ -1,0 +1,816 @@
+{
+    "items": [
+        {
+            "SupplierId": 300000325350099,
+            "SupplierPartyId": 300000325350097,
+            "SupplierName": "1",
+            "SupplierNumber": "138745",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788467",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350099",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350099",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350099/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325349861,
+            "SupplierPartyId": 300000325349859,
+            "SupplierName": "10",
+            "SupplierNumber": "138711",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788433",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349861",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349861",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349861/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351338,
+            "SupplierPartyId": 300000325351336,
+            "SupplierName": "100",
+            "SupplierNumber": "138918",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788640",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351338",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351338",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351338/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300001372225293,
+            "SupplierPartyId": 300001372224963,
+            "SupplierName": "100 ABC",
+            "SupplierNumber": "3032853",
+            "AlternateName": "10662",
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "13218042",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300001372225293",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300001372225293",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300001372225293/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271588870,
+            "SupplierPartyId": 300000271588868,
+            "SupplierName": "1000",
+            "SupplierNumber": "36340",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992423",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588870",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588870",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588870/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325346296,
+            "SupplierPartyId": 300000325346294,
+            "SupplierName": "1001",
+            "SupplierNumber": "138632",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788354",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346296",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346296",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346296/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325350315,
+            "SupplierPartyId": 300000325350313,
+            "SupplierName": "1002",
+            "SupplierNumber": "138775",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788497",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350315",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350315",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350315/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325346086,
+            "SupplierPartyId": 300000325346084,
+            "SupplierName": "1003",
+            "SupplierNumber": "138602",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788324",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346086",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346086",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346086/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271588886,
+            "SupplierPartyId": 300000271588884,
+            "SupplierName": "1004",
+            "SupplierNumber": "36342",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992425",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588886",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588886",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588886/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271587425,
+            "SupplierPartyId": 300000271587422,
+            "SupplierName": "1005",
+            "SupplierNumber": "36180",
+            "AlternateName": "AT&T",
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992263",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271587425",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271587425",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271587425/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351382,
+            "SupplierPartyId": 300000325351380,
+            "SupplierName": "1006",
+            "SupplierNumber": "138924",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788646",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351382",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351382",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351382/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271556295,
+            "SupplierPartyId": 300000271556293,
+            "SupplierName": "1008",
+            "SupplierNumber": "36057",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992140",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556295",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556295",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556295/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351508,
+            "SupplierPartyId": 300000325351506,
+            "SupplierName": "1009",
+            "SupplierNumber": "138942",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788664",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351508",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351508",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351508/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325350555,
+            "SupplierPartyId": 300000325350553,
+            "SupplierName": "101",
+            "SupplierNumber": "138809",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788531",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350555",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350555",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350555/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325350462,
+            "SupplierPartyId": 300000325350460,
+            "SupplierName": "1010",
+            "SupplierNumber": "138796",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788518",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350462",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350462",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350462/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271588452,
+            "SupplierPartyId": 300000271588450,
+            "SupplierName": "1011",
+            "SupplierNumber": "36294",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992377",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588452",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588452",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271588452/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325349631,
+            "SupplierPartyId": 300000325349629,
+            "SupplierName": "1012",
+            "SupplierNumber": "138679",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788401",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349631",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349631",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349631/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000271556370,
+            "SupplierPartyId": 300000271556368,
+            "SupplierName": "1014",
+            "SupplierNumber": "36064",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "992147",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556370",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556370",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000271556370/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351145,
+            "SupplierPartyId": 300000325351143,
+            "SupplierName": "1015",
+            "SupplierNumber": "138891",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788613",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351145",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351145",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351145/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325349875,
+            "SupplierPartyId": 300000325349873,
+            "SupplierName": "102",
+            "SupplierNumber": "138713",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788435",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349875",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349875",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349875/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325349882,
+            "SupplierPartyId": 300000325349880,
+            "SupplierName": "103",
+            "SupplierNumber": "138714",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788436",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349882",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349882",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325349882/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325346471,
+            "SupplierPartyId": 300000325346469,
+            "SupplierName": "104",
+            "SupplierNumber": "138657",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788379",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346471",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346471",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325346471/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325350990,
+            "SupplierPartyId": 300000325350988,
+            "SupplierName": "105",
+            "SupplierNumber": "138870",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788592",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350990",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350990",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325350990/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351721,
+            "SupplierPartyId": 300000325351719,
+            "SupplierName": "106",
+            "SupplierNumber": "138971",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788693",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351721",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351721",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351721/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        },
+        {
+            "SupplierId": 300000325351640,
+            "SupplierPartyId": 300000325351638,
+            "SupplierName": "107",
+            "SupplierNumber": "138960",
+            "AlternateName": null,
+            "Status": "INACTIVE",
+            "BusinessRelationshipCode": "SPEND_AUTHORIZED",
+            "DUNSNumber": null,
+            "TaxRegistrationNumber": null,
+            "RegistryId": "1788682",
+            "links": [
+                {
+                    "rel": "self",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351640",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "canonical",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351640",
+                    "name": "suppliersLOV",
+                    "kind": "item"
+                },
+                {
+                    "rel": "child",
+                    "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV/300000325351640/child/sitesLOV",
+                    "name": "sitesLOV",
+                    "kind": "collection"
+                }
+            ]
+        }
+    ],
+    "count": 25,
+    "hasMore": true,
+    "limit": 25,
+    "offset": 0,
+    "links": [
+        {
+            "rel": "self",
+            "href": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com:443/fscmRestApi/resources/11.13.18.05/suppliersLOV",
+            "name": "suppliersLOV",
+            "kind": "collection"
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+<!-- Copyright (c) 2026, Oracle and/or its affiliates -->
+<!-- Cost Tracker — Redwood oj-sp-general-overview-page, structured like the Procurement
+     Execution page. Smart search in the banner (Project Number + Business Unit); read-only
+     analytical grid (planned vs actual spend) from ORDS getPDSCCostTracker, project-scoped.
+     Export primary action -> placeholder toast. -->
+
+<oj-sp-general-overview-page
+  id="oj_ct_gop"
+  display-mode="mixed"
+  display-options.responsive-padding="on"
+  page-title="[[ $variables.pageTitle ]]"
+  on-sp-go-to-parent="[[ $listeners.goToParentChain ]]">
+
+  <oj-sp-smart-search
+    slot="search"
+    filter-criterion="{{ $variables.filterCriterion }}"
+    on-filter-criterion-changed="[[ $listeners.filterCriterionChanged ]]"
+    search-context="[[ $variables.searchContext ]]"
+    search-config="[[ $variables.searchConfiguration.provider ]]"
+    ask-hint="Search by item, supplier, PO number, task...">
+  </oj-sp-smart-search>
+
+  <div slot="main" class="page-content-max-width" style="min-width:0;max-width:100%;overflow-x:hidden;box-sizing:border-box;">
+  <div style="margin:8px 16px 0 16px;border-radius:12px 12px 0 0;box-shadow:0 1px 14px rgba(0,0,0,0.12);background:#ffffff;overflow:hidden;min-width:0;box-sizing:border-box;">
+
+    <!-- KPI summary band (Oracle metrics strip). Hidden until a project is selected. -->
+    <div class="ppp-kpi-row" :class.is-hidden="[[ !$variables.planHeader.projectNumber ]]">
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Total Lines</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ ($variables.costLinesAllArray || []).length ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Planned Cost</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.kpiSum($variables.costLinesAllArray, 'planned_cost') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">Ordered Amount</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.kpiSum($variables.costLinesAllArray, 'ordered_amount') ]]"></oj-bind-text></div>
+      </div>
+      <div class="ppp-kpi-card">
+        <div class="ppp-kpi-label">PO Count</div>
+        <div class="ppp-kpi-value"><oj-bind-text value="[[ $functions.distinctCount($variables.costLinesAllArray, 'po_number') ]]"></oj-bind-text></div>
+      </div>
+    </div>
+
+    <!-- Action toolbar ABOVE the grid (same pattern as the Plan page). -->
+    <div class="oj-flex oj-sm-align-items-center" style="gap:6px;padding:8px 16px;border-bottom:1px solid #eceff1;flex-wrap:wrap;">
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ $listeners.refreshFusion ]]" title="Re-pull live cost data from Fusion (status, tax, received/billed quantities)">
+        <span slot="startIcon" class="oj-ux-ico-refresh"></span>Refresh
+      </oj-button>
+      <oj-button display="all" chroming="outlined" on-oj-action="[[ function(event) { $page.functions.exportCostCsv($page.variables.costLinesArray) } ]]" title="Export the grid to CSV (Excel)">
+        <span slot="startIcon" class="oj-ux-ico-download"></span>Export
+      </oj-button>
+    </div>
+
+    <!-- ═══ Read-only oj-data-grid (parity with the Plan / Execution grids — no oj-table). Provider:
+         ArrayDataProvider(costLinesArray, key @index) -> RowDataGridProvider ($functions.initCostGridData,
+         rebuilt in filterChain + on sort). Columns are not editable. ALWAYS rendered (NOT wrapped in
+         oj-bind-if) — a conditionally-rendered data-grid measures 0 height at connect and shows blank
+         (same class as PR-036); the empty banner above covers the no-rows case instead. ═══ -->
+    <oj-data-grid
+      id="costLinesGrid"
+      aria-label="Cost Tracker lines"
+      data="[[ $variables.costGridData ]]"
+      style="width:100%;height:calc(100vh - 300px);min-height:460px;box-sizing:border-box;"
+      scroll-policy="loadMoreOnScroll"
+      selection="{{ $variables.costSelection }}"
+      selection-mode.row="multiple"
+      header.column.resizable='{"width":"enable", "height":"disable"}'
+      header.column.style="[[ $functions.columnHeaderStyle ]]"
+      header.column.class-name="list-header-label">
+
+      <!-- Clickable header = client-side sort (toggles asc/desc, shows a caret), like the Plan grid. -->
+      <template slot="columnHeaderTemplate" data-oj-as="header">
+        <span style="cursor:pointer;display:inline-flex;align-items:center;gap:4px;width:100%;white-space:nowrap;"
+          on-click="[[ function(event) { $page.functions.sortCostByHeader(header, $page) } ]]">
+          <oj-bind-text value="[[ $page.functions.hdrText(header) ]]"></oj-bind-text>
+          <oj-bind-if test="[[ $variables.costSortField && $variables.costSortField === $page.functions.fieldForHeader(header) ]]">
+            <span :class="[[ $variables.costSortDir === 'desc' ? 'oj-ux-ico-arrow-down' : 'oj-ux-ico-arrow-up' ]]" style="font-size:0.75rem;"></span>
+          </oj-bind-if>
+        </span>
+      </template>
+
+      <template slot="cellTemplate" data-oj-as="cell">
+        <!-- 3 item_description (semibold) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 3 ]]">
+          <span class="oj-typography-body-md oj-typography-semi-bold"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- 8 po_creation_date (date) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 8 ]]">
+          <oj-bind-text value="[[ $functions.formatDate(cell.item.data.data) ]]"></oj-bind-text>
+        </oj-bind-if>
+        <!-- 9 document_status (pill) / 12 line_status (pill) -->
+        <oj-bind-if test="[[ cell.item.columnIndex === 9 || cell.item.columnIndex === 12 ]]">
+          <span :class="[[ $functions.statusClass(cell.item.data.data) ]]"><oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text></span>
+        </oj-bind-if>
+        <!-- everything else: plain text -->
+        <oj-bind-if test="[[ cell.item.columnIndex !== 3 && cell.item.columnIndex !== 8 && cell.item.columnIndex !== 9 && cell.item.columnIndex !== 12 ]]">
+          <oj-bind-text value="[[ cell.item.data.data ]]"></oj-bind-text>
+        </oj-bind-if>
+      </template>
+
+    </oj-data-grid>
+
+  </div>
+  </div>
+
+</oj-sp-general-overview-page>

@@ -1,0 +1,153 @@
+{
+  "title": "Oracle PO",
+  "description": "Read-only Fusion purchase-order lines from Oracle. Project Number LOV (ORDS getPDSCProjectDetails) + free-text PO Number; lines from ORDS getPDSCPOViewOnlyForm, scoped by Project Number and PO Number. Mirrors the Cost Tracker page.",
+  "variables": {
+    "pageTitle": {
+      "type": "string",
+      "defaultValue": "Oracle PO"
+    },
+    "pageSubtitle": {
+      "type": "string",
+      "defaultValue": "Read-only purchase order lines from Oracle"
+    },
+    "planHeader": {
+      "type": "object",
+      "defaultValue": {
+        "projectNumber": ""
+      }
+    },
+    "lastProjectNumber": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "lastPoNumber": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "poLinesArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "poLinesAllArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectNumberArray": {
+      "type": "any[]",
+      "defaultValue": []
+    },
+    "projectNumberADP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "itemType": "any",
+        "keyAttributes": "value",
+        "data": "{{ $page.variables.projectNumberArray }}"
+      }
+    },
+    "filterCriterion": {
+      "type": "any"
+    },
+    "searchConfiguration": {
+      "type": "oj-sp/smart-search/strategies/JsonSearchConfigProviderFactory",
+      "defaultValue": {
+        "url": "[[ $application.path + 'resources/data/oracle-po-search-config.json' ]]"
+      }
+    },
+    "searchContext": {
+      "type": "object",
+      "defaultValue": {
+        "$search": {
+          "filters": {
+            "ProjectNumberFilter": {
+              "label": "Project Number",
+              "options": {
+                "optionsData": "[[ $page.variables.projectNumberADP ]]",
+                "optionsKeys": {
+                  "label": "label",
+                  "value": "value"
+                }
+              }
+            },
+            "PONumberFilter": {
+              "label": "PO Number"
+            }
+          }
+        }
+      }
+    },
+    "poGridData": {
+      "type": "any"
+    },
+    "poSortField": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "poSortDir": {
+      "type": "string",
+      "defaultValue": ""
+    },
+    "poAutoRefresh": {
+      "type": "boolean",
+      "defaultValue": false
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "chains": {},
+  "eventListeners": {
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "vbEnterChain"
+        }
+      ]
+    },
+    "goToParentChain": {
+      "chains": [
+        {
+          "chain": "goToParentChain"
+        }
+      ]
+    },
+    "primaryActionChain": {
+      "chains": [
+        {
+          "chain": "primaryActionChain"
+        }
+      ]
+    },
+    "filterCriterionChanged": {
+      "chains": [
+        {
+          "chain": "filterChain"
+        }
+      ]
+    },
+    "refreshStatus": {
+      "chains": [
+        {
+          "chain": "refreshStatusChain"
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-general-overview-page": {
+        "path": "oj-sp/general-overview-page/loader"
+      },
+      "oj-sp-smart-search": {
+        "path": "oj-sp/smart-search/loader"
+      },
+      "oj-table": {
+        "path": "ojs/ojtable"
+      },
+      "oj-bind-text": {
+        "path": "ojs/ojknockout"
+      },
+      "oj-bind-if": {
+        "path": "ojs/ojknockout"
+      }
+    }
+  }
+}
